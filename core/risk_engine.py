@@ -5,7 +5,7 @@ import re
 from typing import List
 from urllib.parse import urlparse
 
-from core.behavior_rules import behaviour_signals
+from core.behavior_rules import behaviour_signals, neutralize_benign
 
 
 @dataclass
@@ -275,7 +275,7 @@ class RiskEngine:
                 ],
             )
 
-        normalized = self._strip_protective_clauses(text.lower().strip())
+        normalized = neutralize_benign(self._strip_protective_clauses(text.lower().strip()))
         score = 0
         signals: List[str] = []
         reasons: List[str] = []
