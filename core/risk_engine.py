@@ -5,6 +5,8 @@ import re
 from typing import List
 from urllib.parse import urlparse
 
+from core.behavior_rules import behaviour_signals
+
 
 @dataclass
 class RiskResult:
@@ -52,8 +54,8 @@ class RiskEngine:
 
     FINANCIAL_ACTION_PATTERNS = [
         r"\bpay\s+(?:now|immediately|to\s+avoid)\b",
-        r"\bpay\b.{0,50}\b(?:rs\.?|inr|â‚¹|\$)\s*[\d,]+",
-        r"\btransfer\b.{0,60}\b(?:rs\.?|inr|â‚¹|\$)\s*[\d,]+",
+        r"\bpay\b.{0,50}\b(?:rs\.?|inr|₹|\$)\s*[\d,]+",
+        r"\btransfer\b.{0,60}\b(?:rs\.?|inr|₹|\$)\s*[\d,]+",
         r"\btransfer\s+(?:money|funds)\b",
         r"\bsend\s+(?:money|payment|funds)\b",
         r"\bpay\s+(?:a\s+)?(?:processing|verification|release|delivery|activation|joining|registration|advance)\s+fee\b",
@@ -82,7 +84,7 @@ class RiskEngine:
 
     JOB_SCAM_PATTERNS = [
         r"\bwork\s+from\s+home\b",
-        r"\bearn(?:ing)?\s+(?:rs\.?|inr|â‚¹|\$)?\s*[\d,]+\s*(?:daily|per\s+day|a\s+day)\b",
+        r"\bearn(?:ing)?\s+(?:rs\.?|inr|₹|\$)?\s*[\d,]+\s*(?:daily|per\s+day|a\s+day)\b",
         r"\bearn\s+(?:money|income)\s+easily\b",
         r"\bjob\s+(?:registration|joining|processing)\s+fee\b",
         r"\bpay\s+(?:a\s+)?(?:registration|joining|processing)\s+fee\b",
@@ -117,13 +119,13 @@ class RiskEngine:
     DELIVERY_PAYMENT_PATTERNS = [
         r"\b(?:pay|payment)\b.{0,100}\b(?:delivery|parcel|release|processing|handling)\s+fee\b",
         r"\b(?:pay|settle)\s+(?:a\s+)?(?:small\s+)?fee\b",
-        r"\bpay\b.{0,40}\b(?:rs\.?|inr|â‚¹|\$)\s*[\d,]+.{0,120}\b(?:receive|release|complete|get|unlock)\b.{0,50}\b(?:delivery|parcel|package|courier)\b",
-        r"\b(?:delivery|parcel|package|courier)\b.{0,120}\b(?:pay|payment)\b.{0,40}\b(?:rs\.?|inr|â‚¹|\$)\s*[\d,]+",
+        r"\bpay\b.{0,40}\b(?:rs\.?|inr|₹|\$)\s*[\d,]+.{0,120}\b(?:receive|release|complete|get|unlock)\b.{0,50}\b(?:delivery|parcel|package|courier)\b",
+        r"\b(?:delivery|parcel|package|courier)\b.{0,120}\b(?:pay|payment)\b.{0,40}\b(?:rs\.?|inr|₹|\$)\s*[\d,]+",
         r"\bpay\s+(?:a\s+)?small\s+fee\b",
         r"\bpay\b.{0,80}\bfee\b.{0,100}\b(?:delivery|parcel|package)\b",
         r"\b(?:pay|payment)\b.{0,80}\b(?:address|package|parcel)\b",
-        r"\b(?:pay|payment)\b.{0,45}\b(?:rs\.?|inr|â‚¹|\$)\s*[\d,]+.{0,80}\b(?:reschedule|re\s*schedule|redeliver|re\s*deliver)\b.{0,40}\b(?:delivery|package|parcel|courier)\b",
-        r"\b(?:reschedule|re\s*schedule|redeliver|re\s*deliver)\b.{0,50}\b(?:delivery|package|parcel|courier)\b.{0,80}\b(?:pay|payment)\b.{0,35}\b(?:rs\.?|inr|â‚¹|\$)\s*[\d,]+",
+        r"\b(?:pay|payment)\b.{0,45}\b(?:rs\.?|inr|₹|\$)\s*[\d,]+.{0,80}\b(?:reschedule|re\s*schedule|redeliver|re\s*deliver)\b.{0,40}\b(?:delivery|package|parcel|courier)\b",
+        r"\b(?:reschedule|re\s*schedule|redeliver|re\s*deliver)\b.{0,50}\b(?:delivery|package|parcel|courier)\b.{0,80}\b(?:pay|payment)\b.{0,35}\b(?:rs\.?|inr|₹|\$)\s*[\d,]+",
     ]
 
     UPI_SCAM_PATTERNS = [
@@ -160,7 +162,7 @@ class RiskEngine:
         r"\b(?:your\s+)?account\s+(?:will|shall|may)\s+be\s+(?:blocked|suspended|deactivated|closed)\b",
         r"\b(?:legal\s+action|arrest\s+warrant|police\s+case)\b",
         r"\b(?:pay|respond|verify)\s+or\s+(?:face|risk)\b",
-        r"\b(?:penalty|fine)\s+(?:will\s+be\s+imposed|of\s+(?:â‚¹\s*)?[\d,]+)\b",
+        r"\b(?:penalty|fine)\s+(?:will\s+be\s+imposed|of\s+(?:₹\s*)?[\d,]+)\b",
         r"\bservice\s+will\s+be\s+(?:blocked|suspended|terminated)\b",
         r"\b(?:account|card|banking)\b.{0,60}\b(?:permanently\s+)?(?:blocked|suspended|terminated)\b",
         r"\b(?:permanently\s+)?suspended\b",
@@ -216,6 +218,15 @@ class RiskEngine:
         re.IGNORECASE,
     )
 
+    # Whole-sentence warnings such as "Do not share this code with anyone." or
+    # "We will never ask for your OTP." State a rule; they never ask for a secret.
+    GENERIC_WARNING_SENTENCE = re.compile(
+        r"^\W*(?:please\s+)?(?:do\s*n[o']?t|never)\s+(?:share|disclose|reveal|give|send)\b[^.!?]*[.!?]?\W*$"
+        r"|^[^.!?]*\b(?:will|would|shall)\s+(?:never|not)\s+ask\b[^.!?]*[.!?]?\W*$"
+        r"|^[^.!?]*\bnever\s+asks?\s+for\b[^.!?]*[.!?]?\W*$",
+        re.IGNORECASE,
+    )
+
     @classmethod
     def _strip_protective_clauses(cls, text: str) -> str:
         """Remove protective clauses without masking separate risky clauses.
@@ -236,6 +247,8 @@ class RiskEngine:
         )
         cleaned_pieces: list[str] = []
         for piece in pieces:
+            if cls.GENERIC_WARNING_SENTENCE.match(piece):
+                continue
             cleaned = piece
             for pattern in protective_patterns:
                 cleaned = pattern.sub(" ", cleaned)
@@ -329,7 +342,7 @@ class RiskEngine:
             normalized, re.IGNORECASE,
         ))
         unrealistic_earnings = bool(re.search(
-            r"\b(?:earn|paying)\s+(?:rs\.?|inr|â‚¹|\$)?\s*[\d,]+\s*(?:daily|per\s+day|a\s+day)\b",
+            r"\b(?:earn|paying)\s+(?:rs\.?|inr|₹|\$)?\s*[\d,]+\s*(?:daily|per\s+day|a\s+day)\b",
             normalized, re.IGNORECASE,
         ))
         if (job_offer or re.search(r"\b(?:job|worker|worker id|onboarding)\b", normalized)) and (job_fee or unrealistic_earnings):
@@ -432,6 +445,10 @@ class RiskEngine:
                 "possible_impersonation", 8,
                 "A recognizable organization is mentioned alongside a suspicious request. The sender's identity has not been verified.",
             )
+
+        # 11b. Behaviour-level rules (what the sender wants you to do).
+        for name, points, reason in behaviour_signals(normalized):
+            add_signal(name, points, reason)
 
         # 12. URL structure. The external URL analyzer is weighted below.
         urls = self._extract_urls(text)
@@ -559,7 +576,7 @@ class RiskEngine:
 if __name__ == "__main__":
     engine = RiskEngine()
     examples = {
-        "UPI refund request": "A payment request of â‚¹18,750 is waiting in your UPI app. Approve it to receive your refund.",
+        "UPI refund request": "A payment request of ₹18,750 is waiting in your UPI app. Approve it to receive your refund.",
         "Confidential vendor payment": "The director has approved an urgent vendor payment. Use these new bank details and keep the transfer confidential until I confirm.",
         "Crypto recovery phrase": "Connect your wallet to claim the crypto airdrop and enter your wallet recovery phrase.",
         "Legitimate UPI warning": "Never approve a collect request you don't recognise. You do not need to share your UPI PIN to receive money.",

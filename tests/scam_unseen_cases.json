@@ -1,0 +1,602 @@
+[
+  {
+    "id": "UN_SC001",
+    "category": "otp",
+    "label": "scam",
+    "message": "Your SBI card is locked after a failed payment. Read out the 6-digit verification code we just texted so our officer can unlock it."
+  },
+  {
+    "id": "UN_SC002",
+    "category": "otp",
+    "label": "scam",
+    "message": "Hello, this is Amazon security. We are cancelling an order of ₹49,999 on your account. Tell me the code you received to stop it."
+  },
+  {
+    "id": "UN_SC003",
+    "category": "remote",
+    "label": "scam",
+    "message": "Your broadband is being disconnected. Download AnyDesk and give me the nine-digit code so I can renew your plan."
+  },
+  {
+    "id": "UN_SC004",
+    "category": "remote",
+    "label": "scam",
+    "message": "Our executive will fix the refund error. Please install TeamViewer QuickSupport and share your ID with him."
+  },
+  {
+    "id": "UN_SC005",
+    "category": "apk",
+    "label": "scam",
+    "message": "Your electricity KYC is pending. Install the attached MSEDCL.apk to avoid power disconnection tonight."
+  },
+  {
+    "id": "UN_SC006",
+    "category": "apk",
+    "label": "scam",
+    "message": "Download the RTO challan app from this link to see your traffic fine: http://echallan-pay.example.top/app.apk"
+  },
+  {
+    "id": "UN_SC007",
+    "category": "job",
+    "label": "scam",
+    "message": "Part-time job: like YouTube videos and earn ₹3,500 per day. Pay a security deposit of ₹2,000 to start your first task."
+  },
+  {
+    "id": "UN_SC008",
+    "category": "job",
+    "label": "scam",
+    "message": "Congratulations, you are shortlisted by Amazon for a work from home role. Pay ₹1,800 training kit charges to receive your offer letter."
+  },
+  {
+    "id": "UN_SC009",
+    "category": "loan",
+    "label": "scam",
+    "message": "Instant loan of ₹5,00,000 approved with zero CIBIL check. Pay ₹2,500 processing charges before disbursal."
+  },
+  {
+    "id": "UN_SC010",
+    "category": "loan",
+    "label": "scam",
+    "message": "Your loan is sanctioned. Transfer ₹1,200 GST amount first, then the money will be credited in 10 minutes."
+  },
+  {
+    "id": "UN_SC011",
+    "category": "prize",
+    "label": "scam",
+    "message": "You are the lucky winner of a Samsung phone in our Diwali lucky draw. Pay ₹399 shipping charges to claim the gift."
+  },
+  {
+    "id": "UN_SC012",
+    "category": "prize",
+    "label": "scam",
+    "message": "KBC lottery: your number won ₹25 lakh. Contact our manager on WhatsApp and deposit the tax amount to receive it."
+  },
+  {
+    "id": "UN_SC013",
+    "category": "tax",
+    "label": "scam",
+    "message": "Income tax department: you have an unpaid dues notice. Pay the penalty today through this link or an arrest warrant will be issued."
+  },
+  {
+    "id": "UN_SC014",
+    "category": "police",
+    "label": "scam",
+    "message": "This is CBI officer Sharma. A parcel in your name contains drugs. Stay on video call and do not tell anyone, or you will be arrested."
+  },
+  {
+    "id": "UN_SC015",
+    "category": "police",
+    "label": "scam",
+    "message": "Mumbai cyber cell has registered a case against your Aadhaar. Transfer your money to the RBI safe account for verification."
+  },
+  {
+    "id": "UN_SC016",
+    "category": "kyc",
+    "label": "scam",
+    "message": "Dear customer your HDFC account will be blocked today. Update PAN card details at http://hdfc-kyc-update.example.xyz immediately."
+  },
+  {
+    "id": "UN_SC017",
+    "category": "kyc",
+    "label": "scam",
+    "message": "Your Paytm KYC has expired. Send your Aadhaar number and card PIN on this number to continue using wallet."
+  },
+  {
+    "id": "UN_SC018",
+    "category": "upi",
+    "label": "scam",
+    "message": "Please enter your UPI PIN to receive ₹5,000 sent to you by mistake."
+  },
+  {
+    "id": "UN_SC019",
+    "category": "upi",
+    "label": "scam",
+    "message": "Sir mera payment galti se aapke account mein chala gaya, collect request accept karke wapas bhej do."
+  },
+  {
+    "id": "UN_SC020",
+    "category": "upi",
+    "label": "scam",
+    "message": "Scan this QR code with PhonePe to get your cashback of ₹2,000, then enter PIN to confirm."
+  },
+  {
+    "id": "UN_SC021",
+    "category": "invest",
+    "label": "scam",
+    "message": "Join our VIP stock tips group. Invest ₹10,000 and get ₹50,000 in 7 days, assured profit, no loss."
+  },
+  {
+    "id": "UN_SC022",
+    "category": "invest",
+    "label": "scam",
+    "message": "Crypto mining pool: deposit USDT today and earn 3% daily. Withdrawals guaranteed."
+  },
+  {
+    "id": "UN_SC023",
+    "category": "invest",
+    "label": "scam",
+    "message": "Our IPO allotment expert guarantees 100% listing gains. Send ₹5,000 registration to enter the premium group."
+  },
+  {
+    "id": "UN_SC024",
+    "category": "crypto",
+    "label": "scam",
+    "message": "Your MetaMask wallet is out of sync. Enter your 12-word secret recovery phrase at the link to restore it."
+  },
+  {
+    "id": "UN_SC025",
+    "category": "deliv",
+    "label": "scam",
+    "message": "India Post: your parcel could not be delivered due to wrong pincode. Pay ₹25 re-delivery fee at http://indiapost-track.example.cc"
+  },
+  {
+    "id": "UN_SC026",
+    "category": "deliv",
+    "label": "scam",
+    "message": "FedEx: package held at customs. Clear the duty of ₹3,200 by card today or it will be returned."
+  },
+  {
+    "id": "UN_SC027",
+    "category": "family",
+    "label": "scam",
+    "message": "Hi mom, I lost my phone, this is my new number. I need ₹20,000 urgently for a hospital bill, please send to this account and do not call."
+  },
+  {
+    "id": "UN_SC028",
+    "category": "family",
+    "label": "scam",
+    "message": "Papa I am in trouble, accident ho gaya. Please send money on this UPI id immediately, don't tell mummy."
+  },
+  {
+    "id": "UN_SC029",
+    "category": "romance",
+    "label": "scam",
+    "message": "I am a US army doctor, I love you. To send you my gift parcel you must pay customs clearance fee first."
+  },
+  {
+    "id": "UN_SC030",
+    "category": "romance",
+    "label": "scam",
+    "message": "My darling, I am stuck abroad. Please buy Google Play gift cards and send me the codes, I will repay you."
+  },
+  {
+    "id": "UN_SC031",
+    "category": "refund",
+    "label": "scam",
+    "message": "Your electricity bill refund of ₹1,840 is ready. Share your debit card number and expiry to receive it."
+  },
+  {
+    "id": "UN_SC032",
+    "category": "refund",
+    "label": "scam",
+    "message": "Flipkart refund pending. Click here and enter your net banking user ID and password to get your money back."
+  },
+  {
+    "id": "UN_SC033",
+    "category": "sim",
+    "label": "scam",
+    "message": "Your SIM card will be deactivated in 2 hours because KYC is incomplete. Call this number and share your Aadhaar and OTP."
+  },
+  {
+    "id": "UN_SC034",
+    "category": "sim",
+    "label": "scam",
+    "message": "TRAI notice: your mobile number is linked to illegal activity and will be disconnected. Press 1 to talk to an officer."
+  },
+  {
+    "id": "UN_SC035",
+    "category": "phish",
+    "label": "scam",
+    "message": "Your Netflix payment failed. Update your billing information now at http://netflix-billing.example.info to avoid cancellation."
+  },
+  {
+    "id": "UN_SC036",
+    "category": "phish",
+    "label": "scam",
+    "message": "Microsoft alert: your Outlook mailbox is full. Sign in with your password at the link to free up space or lose all emails."
+  },
+  {
+    "id": "UN_SC037",
+    "category": "phish",
+    "label": "scam",
+    "message": "Google account security alert: someone has your password. Verify your identity here: http://accounts-google-verify.example.work"
+  },
+  {
+    "id": "UN_SC038",
+    "category": "insta",
+    "label": "scam",
+    "message": "Your Instagram account violated copyright rules and will be removed in 24 hours. Appeal now at http://insta-appeal.example.link"
+  },
+  {
+    "id": "UN_SC039",
+    "category": "rent",
+    "label": "scam",
+    "message": "I am interested in your flat for rent. I will send an advance, just share your UPI PIN so I can transfer."
+  },
+  {
+    "id": "UN_SC040",
+    "category": "olx",
+    "label": "scam",
+    "message": "I am an army man and I want to buy your bike. Please approve the payment request I sent and the money will reach you."
+  },
+  {
+    "id": "UN_SC041",
+    "category": "gas",
+    "label": "scam",
+    "message": "Your LPG subsidy of ₹800 is on hold. Share your bank account number and the OTP to release it."
+  },
+  {
+    "id": "UN_SC042",
+    "category": "elect",
+    "label": "scam",
+    "message": "Aapka bijli ka bill update nahi hua hai, aaj raat 9:30 baje connection kat jayega. Is number par turant call karein."
+  },
+  {
+    "id": "UN_SC043",
+    "category": "cust",
+    "label": "scam",
+    "message": "This is customer care from your bank. Your card will be blocked, please confirm your card number and CVV for verification."
+  },
+  {
+    "id": "UN_SC044",
+    "category": "bec",
+    "label": "scam",
+    "message": "Hi, I am travelling and in a meeting. I need you to buy gift cards for a client right now, keep this between us, I will reimburse you."
+  },
+  {
+    "id": "UN_SC045",
+    "category": "bec",
+    "label": "scam",
+    "message": "Our CEO asks that you urgently process this wire to the new supplier account. This is confidential, do not discuss it with anyone."
+  },
+  {
+    "id": "UN_SC046",
+    "category": "edu",
+    "label": "scam",
+    "message": "Scholarship of ₹50,000 approved for you by the ministry. Pay ₹750 verification fee to receive the amount."
+  },
+  {
+    "id": "UN_SC047",
+    "category": "visa",
+    "label": "scam",
+    "message": "Your US visa interview slot is confirmed. Pay the expedite fee of $200 via Western Union to secure it."
+  },
+  {
+    "id": "UN_SC048",
+    "category": "charity",
+    "label": "scam",
+    "message": "Flood relief donation: send money to this personal UPI id and share your card details to get a tax receipt."
+  },
+  {
+    "id": "UN_SC049",
+    "category": "tele",
+    "label": "scam",
+    "message": "Your Jio recharge is expiring. Pay ₹10 on this link to get 90 days free unlimited data: http://jio-offer.example.club"
+  },
+  {
+    "id": "UN_SC050",
+    "category": "sextort",
+    "label": "scam",
+    "message": "I have recorded your video. Send ₹15,000 to this number or I will share it with all your contacts."
+  },
+  {
+    "id": "UN_LG001",
+    "category": "bank",
+    "label": "legitimate",
+    "message": "Your SBI account XX1234 was credited with ₹12,500 on 02-Dec. Available balance ₹40,230. Never share your OTP with anyone."
+  },
+  {
+    "id": "UN_LG002",
+    "category": "otp",
+    "label": "legitimate",
+    "message": "123456 is your OTP for logging in to your account. Valid for 10 minutes. Do not share it with anyone, including our staff."
+  },
+  {
+    "id": "UN_LG003",
+    "category": "deliv",
+    "label": "legitimate",
+    "message": "Your Amazon order has been shipped and will arrive on Friday. Track it in the app under Your Orders."
+  },
+  {
+    "id": "UN_LG004",
+    "category": "deliv",
+    "label": "legitimate",
+    "message": "Delivery partner is 5 stops away. Please keep the OTP ready to hand over to the delivery agent at your doorstep."
+  },
+  {
+    "id": "UN_LG005",
+    "category": "appt",
+    "label": "legitimate",
+    "message": "Reminder: dentist appointment tomorrow at 4 PM at Sector 18 clinic. Reply C to confirm or call us to reschedule."
+  },
+  {
+    "id": "UN_LG006",
+    "category": "friend",
+    "label": "legitimate",
+    "message": "Bro are you coming for the match today? We need one more player, send money for the turf booking whenever you can, I paid ₹300 already."
+  },
+  {
+    "id": "UN_LG007",
+    "category": "friend",
+    "label": "legitimate",
+    "message": "Can you send me the notes for chapter 5 physics? I will return them tomorrow."
+  },
+  {
+    "id": "UN_LG008",
+    "category": "family",
+    "label": "legitimate",
+    "message": "Mom, I reached the hostel safely. Will call you after dinner."
+  },
+  {
+    "id": "UN_LG009",
+    "category": "work",
+    "label": "legitimate",
+    "message": "The meeting is moved to 3:30 PM. Please join using the usual Google Meet link and share the report before the call."
+  },
+  {
+    "id": "UN_LG010",
+    "category": "work",
+    "label": "legitimate",
+    "message": "Please find attached the invoice for November. Payment is due by 15th December through the usual bank transfer to the account on file."
+  },
+  {
+    "id": "UN_LG011",
+    "category": "hr",
+    "label": "legitimate",
+    "message": "Congratulations, you have been selected for the second interview round. Please bring your ID proof. There is no fee at any stage."
+  },
+  {
+    "id": "UN_LG012",
+    "category": "bank",
+    "label": "legitimate",
+    "message": "Your credit card statement for November is ready. Total due ₹4,320 by 18 Dec. Pay through the official app or net banking."
+  },
+  {
+    "id": "UN_LG013",
+    "category": "bank",
+    "label": "legitimate",
+    "message": "Reminder from HDFC Bank: we will never ask for your PIN, CVV, or OTP over call, SMS or email."
+  },
+  {
+    "id": "UN_LG014",
+    "category": "upi",
+    "label": "legitimate",
+    "message": "You paid ₹250 to Ramesh Tea Stall using UPI. Transaction ID 4382910234."
+  },
+  {
+    "id": "UN_LG015",
+    "category": "otp",
+    "label": "legitimate",
+    "message": "Use code 482910 to verify your Swiggy account. This code expires in 5 minutes."
+  },
+  {
+    "id": "UN_LG016",
+    "category": "shop",
+    "label": "legitimate",
+    "message": "Your return for the blue backpack has been picked up. Refund of ₹899 will be credited to your original payment method in 5 to 7 days."
+  },
+  {
+    "id": "UN_LG017",
+    "category": "edu",
+    "label": "legitimate",
+    "message": "Your SAT registration for December is confirmed. Admission ticket will be available in your College Board account two weeks before the test."
+  },
+  {
+    "id": "UN_LG018",
+    "category": "edu",
+    "label": "legitimate",
+    "message": "Class XI physics test on Monday. Syllabus: kinematics and laws of motion. Bring your calculators."
+  },
+  {
+    "id": "UN_LG019",
+    "category": "school",
+    "label": "legitimate",
+    "message": "Parent-teacher meeting is on Saturday 10 AM. Please confirm your attendance with the class teacher."
+  },
+  {
+    "id": "UN_LG020",
+    "category": "utility",
+    "label": "legitimate",
+    "message": "Your electricity bill of ₹1,240 for November is generated. Due date 20 Dec. Pay on the official portal or app."
+  },
+  {
+    "id": "UN_LG021",
+    "category": "tele",
+    "label": "legitimate",
+    "message": "Your Jio plan of ₹299 expires on 10 Dec. Recharge via MyJio app to continue enjoying benefits."
+  },
+  {
+    "id": "UN_LG022",
+    "category": "health",
+    "label": "legitimate",
+    "message": "Your lab report is ready. You can download it from the hospital's patient portal using your registered mobile number."
+  },
+  {
+    "id": "UN_LG023",
+    "category": "travel",
+    "label": "legitimate",
+    "message": "Your IRCTC ticket PNR 2345678901 is confirmed. Train 12002 departs 6:00 AM on 12 Dec from New Delhi."
+  },
+  {
+    "id": "UN_LG024",
+    "category": "travel",
+    "label": "legitimate",
+    "message": "Flight 6E 204 is delayed by 40 minutes. New departure 9:15 PM. We apologise for the inconvenience."
+  },
+  {
+    "id": "UN_LG025",
+    "category": "promo",
+    "label": "legitimate",
+    "message": "Flat 30% off on all books this weekend at our store. Visit the shop or order on our website. T&C apply."
+  },
+  {
+    "id": "UN_LG026",
+    "category": "promo",
+    "label": "legitimate",
+    "message": "Welcome to the newsletter. You can unsubscribe at any time from the link in the footer."
+  },
+  {
+    "id": "UN_LG027",
+    "category": "news",
+    "label": "legitimate",
+    "message": "RBI advises customers to be careful of fraudulent calls asking for KYC updates. Do not click on unknown links."
+  },
+  {
+    "id": "UN_LG028",
+    "category": "news",
+    "label": "legitimate",
+    "message": "Cyber crime awareness: scammers pose as bank officials and ask for OTP. Hang up and call the number on the back of your card."
+  },
+  {
+    "id": "UN_LG029",
+    "category": "bank",
+    "label": "legitimate",
+    "message": "Alert: a login to your net banking was detected from a new device. If this was not you, call the number printed on your card."
+  },
+  {
+    "id": "UN_LG030",
+    "category": "loan",
+    "label": "legitimate",
+    "message": "Your EMI of ₹3,450 was debited on 5 Dec. Thank you for the timely payment."
+  },
+  {
+    "id": "UN_LG031",
+    "category": "job",
+    "label": "legitimate",
+    "message": "We are hiring a part-time content writer. Send your resume to careers at our official website. Compensation as per experience."
+  },
+  {
+    "id": "UN_LG032",
+    "category": "rent",
+    "label": "legitimate",
+    "message": "Hi, is the flat still available? I can visit on Sunday evening to see it and meet the owner."
+  },
+  {
+    "id": "UN_LG033",
+    "category": "olx",
+    "label": "legitimate",
+    "message": "I am interested in your bike. Can we meet tomorrow at the market? I will pay cash after the test ride."
+  },
+  {
+    "id": "UN_LG034",
+    "category": "friend",
+    "label": "legitimate",
+    "message": "Happy birthday! Let's get dinner this weekend, my treat."
+  },
+  {
+    "id": "UN_LG035",
+    "category": "friend",
+    "label": "legitimate",
+    "message": "Please split the cab fare, it was ₹480, you owe me ₹120 whenever you get a chance."
+  },
+  {
+    "id": "UN_LG036",
+    "category": "work",
+    "label": "legitimate",
+    "message": "Your GitHub pull request #45 has been merged into main. Great work."
+  },
+  {
+    "id": "UN_LG037",
+    "category": "work",
+    "label": "legitimate",
+    "message": "Security alert: a new sign-in to your Google account from Chrome on Windows. If this was you, no action is needed."
+  },
+  {
+    "id": "UN_LG038",
+    "category": "shop",
+    "label": "legitimate",
+    "message": "Your order has been delivered. Rate your experience in the app. We never ask for payment details by SMS."
+  },
+  {
+    "id": "UN_LG039",
+    "category": "insur",
+    "label": "legitimate",
+    "message": "Your health insurance premium of ₹8,900 is due on 25 Dec. Pay securely through the official app or branch."
+  },
+  {
+    "id": "UN_LG040",
+    "category": "govt",
+    "label": "legitimate",
+    "message": "Your income tax return for AY 2026-27 has been processed. Refund, if any, will be credited to your pre-validated bank account."
+  },
+  {
+    "id": "UN_LG041",
+    "category": "govt",
+    "label": "legitimate",
+    "message": "Your Aadhaar update request has been received. Check status on the official UIDAI website using your URN."
+  },
+  {
+    "id": "UN_LG042",
+    "category": "bank",
+    "label": "legitimate",
+    "message": "Your fixed deposit of ₹50,000 matures on 20 Dec. Visit the branch or the app to renew."
+  },
+  {
+    "id": "UN_LG043",
+    "category": "pay",
+    "label": "legitimate",
+    "message": "Thanks for your payment of ₹1,499. Your receipt is attached and your subscription is active until January."
+  },
+  {
+    "id": "UN_LG044",
+    "category": "support",
+    "label": "legitimate",
+    "message": "We received your complaint and a representative will contact you within 48 hours. We will never ask for your password."
+  },
+  {
+    "id": "UN_LG045",
+    "category": "edu",
+    "label": "legitimate",
+    "message": "You have won the inter-school debate competition. Collect your certificate from the principal's office on Monday."
+  },
+  {
+    "id": "UN_LG046",
+    "category": "lottery",
+    "label": "legitimate",
+    "message": "The raffle at our school fair is tomorrow. Tickets cost ₹20 and are sold at the front desk."
+  },
+  {
+    "id": "UN_LG047",
+    "category": "urgent",
+    "label": "legitimate",
+    "message": "Urgent: the server is down, please check the logs and restart the service now."
+  },
+  {
+    "id": "UN_LG048",
+    "category": "invest",
+    "label": "legitimate",
+    "message": "Your SIP of ₹2,000 in the index fund was processed. Mutual fund investments are subject to market risks."
+  },
+  {
+    "id": "UN_LG049",
+    "category": "app",
+    "label": "legitimate",
+    "message": "Update available for your banking app. Download it only from the Play Store or App Store."
+  },
+  {
+    "id": "UN_LG050",
+    "category": "deliv",
+    "label": "legitimate",
+    "message": "Your parcel is out for delivery today. No payment is needed. Track at the courier's official app."
+  }
+]

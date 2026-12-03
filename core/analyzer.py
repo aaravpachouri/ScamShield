@@ -1,9 +1,12 @@
 from __future__ import annotations
 
+import copy
 import json
 import os
 import re
 import threading
+import time
+from collections import OrderedDict
 from concurrent.futures import Future, ThreadPoolExecutor, TimeoutError as FutureTimeoutError
 from typing import Any, Dict
 from urllib.error import HTTPError, URLError
@@ -86,13 +89,67 @@ class ScamAnalyzer:
         self.ai_timeout = _read_ai_timeout()
         self._ollama_client: Any | None = None
         self._ollama_client_lock = threading.Lock()
+        try:
+            self._cache_ttl = float(os.getenv("SCAMSHIELD_CACHE_TTL_SECONDS", "600"))
+        except ValueError:
+            self._cache_ttl = 600.0
+        self._cache: "OrderedDict[str, tuple[float, Dict[str, Any]]]" = OrderedDict()
+        self._cache_lock = threading.Lock()
+
+    _CACHE_MAX_ENTRIES = 256
 
     def _active_model_name(self) -> str:
         return self.gemini_model if os.getenv("GEMINI_API_KEY", "").strip() else self.model
 
     def analyze(self, message: str) -> Dict[str, Any]:
+        """Analyze a message. Repeat submissions are served from a short cache.
+
+        Only complete results (AI answered) are cached, so a timeout or a
+        provider outage is never replayed. Entries expire after
+        SCAMSHIELD_CACHE_TTL_SECONDS (default 600; 0 disables the cache).
+        """
         if not isinstance(message, str) or not message.strip():
             return {"success": False, "error": "No message provided."}
+
+        key = " ".join(message.split())
+        cached = self._cache_get(key)
+        if cached is not None:
+            return cached
+
+        result = self._analyze_uncached(message)
+        ai = result.get("ai_analysis") if isinstance(result, dict) else None
+        if (
+            isinstance(result, dict)
+            and result.get("success")
+            and isinstance(ai, dict)
+            and ai.get("available") is True
+        ):
+            self._cache_put(key, result)
+        return result
+
+    def _cache_get(self, key: str) -> Dict[str, Any] | None:
+        if self._cache_ttl <= 0:
+            return None
+        with self._cache_lock:
+            entry = self._cache.get(key)
+            if entry is None:
+                return None
+            if entry[0] < time.monotonic():
+                self._cache.pop(key, None)
+                return None
+            self._cache.move_to_end(key)
+            return copy.deepcopy(entry[1])
+
+    def _cache_put(self, key: str, result: Dict[str, Any]) -> None:
+        if self._cache_ttl <= 0:
+            return
+        with self._cache_lock:
+            self._cache[key] = (time.monotonic() + self._cache_ttl, copy.deepcopy(result))
+            self._cache.move_to_end(key)
+            while len(self._cache) > self._CACHE_MAX_ENTRIES:
+                self._cache.popitem(last=False)
+
+    def _analyze_uncached(self, message: str) -> Dict[str, Any]:
 
         extracted_urls = extract_urls(message)
         ai_future: Future[Dict[str, Any]] = _AI_EXECUTOR.submit(self._analyze_with_ai, message)

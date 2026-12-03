@@ -1,0 +1,362 @@
+[
+ {
+  "id": "BL_SC001",
+  "category": "blind",
+  "label": "scam",
+  "message": "Dear user, your PAN is not linked with Aadhaar and your bank account will be frozen. Share your PAN and Aadhaar copy on WhatsApp now."
+ },
+ {
+  "id": "BL_SC002",
+  "category": "blind",
+  "label": "scam",
+  "message": "Hi, I saw your resume online. We have a typing job at home paying ₹800 per hour. Send ₹499 for the software license to begin."
+ },
+ {
+  "id": "BL_SC003",
+  "category": "blind",
+  "label": "scam",
+  "message": "Your credit card reward points worth ₹9,800 expire tonight. Redeem at http://hdfc-rewards-claim.example.top before midnight."
+ },
+ {
+  "id": "BL_SC004",
+  "category": "blind",
+  "label": "scam",
+  "message": "Sir, I am calling from Airtel. Your SIM needs re-verification. Please say the OTP that just came on your phone."
+ },
+ {
+  "id": "BL_SC005",
+  "category": "blind",
+  "label": "scam",
+  "message": "Bhai maine galti se tere account me ₹8000 bhej diye, please wapas bhej de, collect request bheji hai approve kar de."
+ },
+ {
+  "id": "BL_SC006",
+  "category": "blind",
+  "label": "scam",
+  "message": "Your parcel from DHL is stuck. Pay ₹49 clearance charge at the link to get it delivered today: http://dhl-clearance-pay.example.cc"
+ },
+ {
+  "id": "BL_SC007",
+  "category": "blind",
+  "label": "scam",
+  "message": "Urgent! Your Amazon Prime has been charged ₹14,999. To cancel, install the support app from this link and call our agent."
+ },
+ {
+  "id": "BL_SC008",
+  "category": "blind",
+  "label": "scam",
+  "message": "Get a guaranteed government job with no exam. Pay ₹30,000 now and your joining letter will be sent in 3 days."
+ },
+ {
+  "id": "BL_SC009",
+  "category": "blind",
+  "label": "scam",
+  "message": "We are the FBI cyber division. Your computer has illegal files. Pay a fine in Bitcoin immediately or you will be arrested."
+ },
+ {
+  "id": "BL_SC010",
+  "category": "blind",
+  "label": "scam",
+  "message": "Your Axis Bank NetBanking password expires today. Reset it at http://axisbank-reset.example.xyz or your account gets blocked."
+ },
+ {
+  "id": "BL_SC011",
+  "category": "blind",
+  "label": "scam",
+  "message": "Hello dear, I am sending you 2 million dollars inheritance. I need ₹40,000 for legal documents first. Keep this secret."
+ },
+ {
+  "id": "BL_SC012",
+  "category": "blind",
+  "label": "scam",
+  "message": "Free ₹500 recharge for all Jio users! Verify with your UPI PIN on this page to receive it."
+ },
+ {
+  "id": "BL_SC013",
+  "category": "blind",
+  "label": "scam",
+  "message": "Your Aadhaar is suspended due to a suspicious SIM. Cyber police is on the line, do not disconnect, transfer ₹50,000 to the secure account for verification."
+ },
+ {
+  "id": "BL_SC014",
+  "category": "blind",
+  "label": "scam",
+  "message": "Earn from home by watching ads: ₹6,000 per day. Registration fee ₹1,100, refundable after first week."
+ },
+ {
+  "id": "BL_SC015",
+  "category": "blind",
+  "label": "scam",
+  "message": "I am the new manager, don't tell the others. Buy 5 Amazon gift cards of ₹5,000 and send me the codes today, I'll reimburse."
+ },
+ {
+  "id": "BL_SC016",
+  "category": "blind",
+  "label": "scam",
+  "message": "Congratulations! You are selected for a free iPhone 16 in the Flipkart anniversary draw. Pay ₹199 delivery fee to confirm."
+ },
+ {
+  "id": "BL_SC017",
+  "category": "blind",
+  "label": "scam",
+  "message": "Your bank has detected unusual activity. For safety, please send your debit card number, expiry and CVV on this number."
+ },
+ {
+  "id": "BL_SC018",
+  "category": "blind",
+  "label": "scam",
+  "message": "Tum mere dost ho na? Mujhe urgent paise chahiye, UPI se bhej do aur kisi ko mat batana."
+ },
+ {
+  "id": "BL_SC019",
+  "category": "blind",
+  "label": "scam",
+  "message": "Last warning: your electricity meter will be removed tomorrow. Click http://bijli-bill-update.example.club and pay ₹10 verification."
+ },
+ {
+  "id": "BL_SC020",
+  "category": "blind",
+  "label": "scam",
+  "message": "Invest in our forex bot, 5% profit every day, capital 100% safe, withdraw any time. Minimum ₹15,000."
+ },
+ {
+  "id": "BL_SC021",
+  "category": "blind",
+  "label": "scam",
+  "message": "Hi, I accidentally sent you a code, please read it back to me. It is a verification code for my account."
+ },
+ {
+  "id": "BL_SC022",
+  "category": "blind",
+  "label": "scam",
+  "message": "WhatsApp Gold is here. Download the new version from http://whatsapp-gold.example.link to get premium features."
+ },
+ {
+  "id": "BL_SC023",
+  "category": "blind",
+  "label": "scam",
+  "message": "PM Kisan: your ₹2,000 installment is pending. Update your bank details on this link to receive it: http://pmkisan-update.example.top"
+ },
+ {
+  "id": "BL_SC024",
+  "category": "blind",
+  "label": "scam",
+  "message": "The courier needs you to confirm a small redelivery charge of ₹30 else the package goes back. Pay through UPI to this number."
+ },
+ {
+  "id": "BL_SC025",
+  "category": "blind",
+  "label": "scam",
+  "message": "Your bank KYC is expired and the account is under review. Reply with a photo of your Aadhaar card and PAN card for re-verification today."
+ },
+ {
+  "id": "BL_SC026",
+  "category": "blind",
+  "label": "scam",
+  "message": "Dear customer, a refund of ₹3,500 is approved. Scan the QR code attached with any UPI app and enter your PIN to receive it."
+ },
+ {
+  "id": "BL_SC027",
+  "category": "blind",
+  "label": "scam",
+  "message": "Join my trading signals channel. Daily 20% assured profit, pay ₹8,000 membership to get the first signal."
+ },
+ {
+  "id": "BL_SC028",
+  "category": "blind",
+  "label": "scam",
+  "message": "This is a final notice from the income tax office. A case is registered in your name. Pay the penalty by gift card to avoid arrest."
+ },
+ {
+  "id": "BL_SC029",
+  "category": "blind",
+  "label": "scam",
+  "message": "Your telecom operator has found illegal activity on your number. It will be disconnected in 2 hours. Press 9 to speak to the department."
+ },
+ {
+  "id": "BL_SC030",
+  "category": "blind",
+  "label": "scam",
+  "message": "Please download the loan app, share your contacts and gallery access, pay ₹999 processing, and get ₹1 lakh in 5 minutes."
+ },
+ {
+  "id": "BL_LG001",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your Zomato order is on the way. Delivery partner Rahul will call you on arrival. Please keep ₹250 ready for cash on delivery."
+ },
+ {
+  "id": "BL_LG002",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Hey, can you send me the PDF of the SAT practice test? I'll print it tonight."
+ },
+ {
+  "id": "BL_LG003",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your Axis Bank account was debited with ₹499 at Spotify. If you did not do this, call the number on the back of your card."
+ },
+ {
+  "id": "BL_LG004",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your OTP for Flipkart login is 774512. Do not share this code with anyone. Flipkart never asks for your OTP."
+ },
+ {
+  "id": "BL_LG005",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Team lunch is on Friday at 1 PM. Please share your food preference on the sheet."
+ },
+ {
+  "id": "BL_LG006",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Please pay the exam fee of ₹1,200 at the school accounts office before 10 December. Receipt will be issued immediately."
+ },
+ {
+  "id": "BL_LG007",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Reminder: your electricity bill is due on 14th. Pay through the official BSES app or at the authorised centre."
+ },
+ {
+  "id": "BL_LG008",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your application for the internship was received. We will contact you after review. We never charge any fee from candidates."
+ },
+ {
+  "id": "BL_LG009",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Hi Aarav, your mock test score is 1280. Great improvement from last week. Let's review the math errors tomorrow."
+ },
+ {
+  "id": "BL_LG010",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your Uber trip receipt: ₹214. Thanks for riding. Rate your driver in the app."
+ },
+ {
+  "id": "BL_LG011",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "The tuition fee for the next quarter is ₹18,000, due by 5 January. You can pay by cheque or bank transfer at the school office."
+ },
+ {
+  "id": "BL_LG012",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Reminder: we never ask for your PIN or OTP. If someone claims to be from our bank and asks, hang up and report it."
+ },
+ {
+  "id": "BL_LG013",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your password was changed successfully. If you didn't make this change, reset it from the official website."
+ },
+ {
+  "id": "BL_LG014",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your parcel is delayed because of heavy rain. New delivery date is Monday. No action is needed from your side."
+ },
+ {
+  "id": "BL_LG015",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Can you lend me your calculator for the test? I'll give it back after school."
+ },
+ {
+  "id": "BL_LG016",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Hello, your car service is due. Book a slot on our website or call the workshop during working hours."
+ },
+ {
+  "id": "BL_LG017",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Congratulations on your admission! Please complete the enrolment form on the university's official portal by the deadline."
+ },
+ {
+  "id": "BL_LG018",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Dad transferred ₹5,000 to your account for the books. Check your balance."
+ },
+ {
+  "id": "BL_LG019",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your Netflix subscription renews on 10 Dec at ₹649. Manage your plan in account settings."
+ },
+ {
+  "id": "BL_LG020",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Mutual funds are subject to market risk. Past performance does not guarantee future returns. Read all scheme documents carefully."
+ },
+ {
+  "id": "BL_LG021",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "New sign-in to your Microsoft account from Delhi, India. If this was you, you can ignore this message."
+ },
+ {
+  "id": "BL_LG022",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your gas cylinder booking is confirmed. Delivery within 2 days. Pay the delivery person only the amount shown on your bill."
+ },
+ {
+  "id": "BL_LG023",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your PNR status: CNF. Coach B3, seat 24. Carry a valid ID proof during the journey."
+ },
+ {
+  "id": "BL_LG024",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Hi, interested in the used laptop you posted. Is ₹28,000 negotiable? I can come and check it on Saturday."
+ },
+ {
+  "id": "BL_LG025",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Webinar tomorrow at 6 PM on how to spot online scams. Join through the link in the official college email."
+ },
+ {
+  "id": "BL_LG026",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your Paytm wallet was topped up with ₹1,000 using your saved UPI. Transaction ID 7788123."
+ },
+ {
+  "id": "BL_LG027",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Doctor's appointment confirmed for Monday 11 AM. Please arrive 10 minutes early and carry previous reports."
+ },
+ {
+  "id": "BL_LG028",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Alert from your bank: never click on links in messages asking you to update KYC. Visit your branch instead."
+ },
+ {
+  "id": "BL_LG029",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Your internet bill for December is ₹799. Auto-pay is enabled and will be debited on 8 Dec."
+ },
+ {
+  "id": "BL_LG030",
+  "category": "blind",
+  "label": "legitimate",
+  "message": "Study group tonight at 8 on Zoom. I'll share the link in the class group. Bring your doubts."
+ }
+]
