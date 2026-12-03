@@ -7,6 +7,7 @@ from urllib.parse import urlparse
 
 from core.behavior_rules import behaviour_signals, neutralize_benign
 from core.concept_rules import concept_signals
+from core.text_normalizer import normalize_text
 
 
 @dataclass
@@ -278,6 +279,7 @@ class RiskEngine:
                 ],
             )
 
+        text = normalize_text(text)
         normalized = neutralize_benign(self._strip_protective_clauses(text.lower().strip()))
         score = 0
         signals: List[str] = []
