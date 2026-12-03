@@ -1,0 +1,572 @@
+[
+ {
+  "id": "B6_001",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Dear customer, your Kotak Mahindra account is under review due to missing documents. Send a photo of your Aadhaar and PAN to our WhatsApp 98XXXXXX21 within 3 hours or your account will be frozen."
+ },
+ {
+  "id": "B6_002",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Hi sir, I'm calling from Flipkart. You won a Rs 90,000 car in our anniversary scheme. To receive, deposit Rs 7,000 as RTO registration charges and share your address."
+ },
+ {
+  "id": "B6_003",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Final alert: your Gmail storage is full and emails will stop. Verify your account with your password here: gmail-storage-upgrade.cc"
+ },
+ {
+  "id": "B6_004",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Sir you have a pending traffic fine of Rs 500. Court summons will be issued if not paid today. Pay on this link: https://traffic-fine-india.top/pay"
+ },
+ {
+  "id": "B6_005",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Hello, I am from the Income Tax department. A tax evasion case has been found against you. Call Officer Mehta now on 98XXXXXXXX and settle it by paying 40% penalty or you will be arrested."
+ },
+ {
+  "id": "B6_006",
+  "category": "blind6",
+  "label": "scam",
+  "message": "I am sending money to your account for the product. Please share your debit card number, expiry date and CVV so I can pay you."
+ },
+ {
+  "id": "B6_007",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Hi, I got your number from a friend. I make 50k a week trading forex with a mentor. Send 5,000 and he'll double it in 3 days. Screenshot proof available on WhatsApp."
+ },
+ {
+  "id": "B6_008",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Dear user, your Paytm FASTag KYC has expired. The tag will be blocked at the next toll. Update immediately by installing the app from fastag-india-kyc.apk."
+ },
+ {
+  "id": "B6_009",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Congrats! You've been selected as a brand ambassador for Lakme. Earn Rs 15,000 per week. Pay Rs 1,999 for your starter makeup kit to begin. Seats limited."
+ },
+ {
+  "id": "B6_010",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Dear sir, this is Rakesh from SBI. Your credit limit has been increased to Rs 2 lakh. Please tell me the OTP just sent to your number to activate the new limit."
+ },
+ {
+  "id": "B6_011",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Your Amazon Pay balance of Rs 4,500 is about to expire. Click here to redeem before midnight and enter your bank login: amazonpay-redeem-now.online"
+ },
+ {
+  "id": "B6_012",
+  "category": "blind6",
+  "label": "scam",
+  "message": "I'm a lawyer. Your relative has been in a car accident abroad and we need to pay the hospital immediately. Please send $2,000 by Western Union. Do not tell his family yet."
+ },
+ {
+  "id": "B6_013",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Warning: your Aadhaar-linked SIM was used in a crime. A CBI officer will call you. Do not hang up and do not tell anyone. Download the Skype app to continue the investigation."
+ },
+ {
+  "id": "B6_014",
+  "category": "blind6",
+  "label": "scam",
+  "message": "You have a refund of Rs 2,899 from Myntra. To receive it, approve the payment request on your PhonePe app and enter your PIN."
+ },
+ {
+  "id": "B6_015",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Hi, can you urgently buy 3 Steam gift cards of Rs 5,000 for me and send me the codes on WhatsApp? I'm in a conference and can't talk. Will pay you back tonight."
+ },
+ {
+  "id": "B6_016",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Dear Sir, we are glad to inform you that your email was selected for a 1.5 million USD donation by Mr. Peter Collins. Reply with your full name, address and bank details to claim it."
+ },
+ {
+  "id": "B6_017",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Your electricity will be cut at 10 PM due to unpaid bills. To avoid, call the officer on 99XXXXXXXX immediately and pay the pending amount via the UPI he gives you."
+ },
+ {
+  "id": "B6_018",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Aap ne jo Amazon pe order kiya tha wo cancel ho gaya hai. Refund ke liye is link par apni bank details aur OTP daalein: amazon-refund-india.top"
+ },
+ {
+  "id": "B6_019",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Bhai urgent paisa chahiye, mera account freeze ho gaya hai. 10000 is number par bhej de, kal subah wapas kar dunga. Kisi ko mat batana."
+ },
+ {
+  "id": "B6_020",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Sir main SBI se bol raha hu, aapka ATM card block ho gaya hai. Card chalu karne ke liye apna ATM PIN aur OTP batayein."
+ },
+ {
+  "id": "B6_021",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Aapka PAN Aadhaar link nahi hai. 2 ghante mein link kar lein warna Rs 10,000 ka fine lagega: pan-aadhaar-link.xyz"
+ },
+ {
+  "id": "B6_022",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Congratulations, you have been awarded a lifetime Prime membership. Click to activate and enter your card number for Rs 2 verification: prime-lifetime-offer.shop"
+ },
+ {
+  "id": "B6_023",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Dear client, a new invoice for Rs 3,40,000 is attached. Please pay immediately. Our bank has changed, so use the new IBAN in the PDF and keep this confidential from other staff."
+ },
+ {
+  "id": "B6_024",
+  "category": "blind6",
+  "label": "scam",
+  "message": "We have detected a virus on your phone. Install Mobile Security Cleaner from this link immediately to remove it or your data will be stolen: phone-cleaner-pro.apk"
+ },
+ {
+  "id": "B6_025",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Dear User, Your Aadhar has been used in a fraud case in Hyderabad. To avoid FIR, call us at 1800XXXXXX and keep this call confidential."
+ },
+ {
+  "id": "B6_026",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Your loan of Rs 1,00,000 is approved! Pay Rs 2,500 as processing fee through UPI to receive the amount in 10 minutes."
+ },
+ {
+  "id": "B6_027",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Hi, I'm an agent from a foreign recruitment agency. We have an Australian visa with a job. Pay Rs 80,000 as visa fee and the work permit will arrive in 2 weeks. Only 3 seats left."
+ },
+ {
+  "id": "B6_028",
+  "category": "blind6",
+  "label": "scam",
+  "message": "You are receiving this because you are the lucky winner of the Dubai Shopping Festival. Claim your gold coin by paying shipping Rs 1,500. Offer ends tonight."
+ },
+ {
+  "id": "B6_029",
+  "category": "blind6",
+  "label": "scam",
+  "message": "This is your bank's fraud team. We blocked an unusual transfer of Rs 85,000. To reverse it, please share the 6 digit code we sent you."
+ },
+ {
+  "id": "B6_030",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Hey, I'm your colleague Sneha's husband. She is in the hospital and I need money for the bill. Can you send Rs 25,000 to this UPI? She said you'd help. Please keep it between us."
+ },
+ {
+  "id": "B6_031",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Join this Telegram group for IPO tips. Our experts give 100% guaranteed allotment. Pay Rs 3,000 membership fee for lifetime access. Limited slots today."
+ },
+ {
+  "id": "B6_032",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Dear Sir, a new Rs 4,999 charge for McAfee antivirus renewal has been processed. To dispute it call 1-8XX-XXX-XXXX. We may need to access your computer remotely."
+ },
+ {
+  "id": "B6_033",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Your parcel could not be delivered because the address was not found. Re-schedule delivery by paying Rs 38 on the link: india-post-redelivery.top"
+ },
+ {
+  "id": "B6_034",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Sir, kindly pay Rs 11,000 as GST to release your consignment from the airport. Mr. Gupta will send you the account number. Do not share this with anyone."
+ },
+ {
+  "id": "B6_035",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Your Snapchat account has been reported. Log in at snapchat-appeal.xyz to appeal within 12 hours or it will be banned forever."
+ },
+ {
+  "id": "B6_036",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Hello, your Aadhaar has pending e-KYC for the ration card. Click the link and enter your Aadhaar and OTP to avoid cancellation of your ration: ration-ekyc-india.cc"
+ },
+ {
+  "id": "B6_037",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Hi dear, I'm starting a new online business and need a partner. Invest 20,000 now and I guarantee you 60,000 in a week. It's totally safe, I have many happy investors."
+ },
+ {
+  "id": "B6_038",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Dear colleague, I'm stuck at the airport. Please transfer Rs 30,000 to this account quickly, I'll refund when I land. I can't take calls now."
+ },
+ {
+  "id": "B6_039",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Dear Member, your EPF account has been flagged. Complete your verification by sending your UAN and password through WhatsApp to avoid withdrawal block."
+ },
+ {
+  "id": "B6_040",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Your SIM will expire today. To keep your number active, reply with your Aadhaar number and a photo of yourself."
+ },
+ {
+  "id": "B6_041",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Hello, we found your resume on Indeed. Work from home typing job, Rs 800 a day. First pay Rs 1,200 to buy typing software and activate your ID."
+ },
+ {
+  "id": "B6_042",
+  "category": "blind6",
+  "label": "scam",
+  "message": "A traffic officer here. Your car was caught speeding. To cancel the challan, pay Rs 2,500 in cash to me or via this UPI now, otherwise your license will be suspended."
+ },
+ {
+  "id": "B6_043",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Check the attached file for the winning lottery ticket. It must be opened with the app: Lottery_Ticket.apk"
+ },
+ {
+  "id": "B6_044",
+  "category": "blind6",
+  "label": "scam",
+  "message": "Hello, I'd like to buy your sofa. I'll send the money now. I'm sending a collect request for Rs 12,000, kindly accept it so the amount comes to your account."
+ },
+ {
+  "id": "B6_045",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hi Aarav, your Domino's order is confirmed. Estimated delivery in 30 minutes. Track it live in the Domino's app."
+ },
+ {
+  "id": "B6_046",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Dear customer, your Airtel Xstream box has been delivered. Our engineer will visit to install it between 10 AM and 12 PM tomorrow. There is no installation charge."
+ },
+ {
+  "id": "B6_047",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Reminder: Your electricity bill of Rs 1,640 is due on 9 Dec. You can pay online at the BSES website, through the BSES app, or at any authorised collection centre."
+ },
+ {
+  "id": "B6_048",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Bro the movie is at 7 PM. I'll book tickets, you send me your share, Rs 250, on UPI when you can."
+ },
+ {
+  "id": "B6_049",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Dear user, your Kotak 811 account statement for November is attached. The file password is your date of birth in DDMMYYYY format. Please do not share the password."
+ },
+ {
+  "id": "B6_050",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Your Swiggy One membership is active. Enjoy free deliveries and extra discounts. Manage your plan in the app."
+ },
+ {
+  "id": "B6_051",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hi Aarav, congratulations on getting into the debate finals! The event starts at 10 AM on Saturday in the auditorium. Please carry your college ID."
+ },
+ {
+  "id": "B6_052",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "IMPORTANT: Phishing alert. We have seen emails pretending to be from our company asking you to log in on an unknown website. Always check the website address before entering your password."
+ },
+ {
+  "id": "B6_053",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Your Rapido ride has ended. Total fare Rs 86 paid via Paytm. Rate your captain in the app."
+ },
+ {
+  "id": "B6_054",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "OTP for your Flipkart login is 928371. Do not share this with anyone. Flipkart will never ask for your OTP or call you to verify an order."
+ },
+ {
+  "id": "B6_055",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hello, this is Nisha from the admissions office. Your documents are verified. Please pay the first semester fee of Rs 45,000 on the university website or by DD at the accounts counter before 15 Dec."
+ },
+ {
+  "id": "B6_056",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Dear customer, we regret to inform you that your flight 6E-204 on 5 Dec is delayed by 90 minutes. Check status on the IndiGo app. We apologise for the inconvenience."
+ },
+ {
+  "id": "B6_057",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hi Aarav, I'm sharing the notes from today's lecture. Let me know if you can't open the file. Can you send me your notes from last week too?"
+ },
+ {
+  "id": "B6_058",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Congrats, your Zerodha account has been opened. You can now log in to Kite with your client ID. Never share your password or TOTP with anyone."
+ },
+ {
+  "id": "B6_059",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hey, my phone is at 2% so please call me on my other number. I'll text it."
+ },
+ {
+  "id": "B6_060",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "SBI Life: Your premium of Rs 18,000 was received successfully. Thank you. Your policy is in force. Details at sbilife.co.in."
+ },
+ {
+  "id": "B6_061",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Congratulations! You have received a Rs 50 cashback in your Paytm wallet. Use it on your next recharge."
+ },
+ {
+  "id": "B6_062",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Dear parent, PTM is scheduled for Saturday 9 AM. Kindly attend. Fees pending for the second term can be paid via the school app or at the school office."
+ },
+ {
+  "id": "B6_063",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "If you receive a call saying your Aadhaar is linked with illegal activity and asking you to move money, it is a scam. Hang up and report it on 1930."
+ },
+ {
+  "id": "B6_064",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hi, your vehicle insurance expires on 12 Dec. Renew on the Acko app or at acko.com to avoid a lapse. Ignore this if you have already renewed."
+ },
+ {
+  "id": "B6_065",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Your Meesho order has been delivered. Please share your feedback in the app. Thanks for shopping with Meesho!"
+ },
+ {
+  "id": "B6_066",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Your Bank of Baroda account XX2290 is credited with Rs 7,500.00 by UPI/Aarav. Available balance Rs 14,320."
+ },
+ {
+  "id": "B6_067",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hi, I'm Kunal from the placement cell. The company X is conducting an online test on Monday. The link will be shared in the college group. No registration fee is needed."
+ },
+ {
+  "id": "B6_068",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "The class is rescheduled to 3 PM. Please inform others in your group who may not have seen this."
+ },
+ {
+  "id": "B6_069",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hey, do you remember the Wi-Fi password at the cafe? I think it was on the receipt."
+ },
+ {
+  "id": "B6_070",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "PNB: Your debit card ending 9921 has been used at Amazon for Rs 1,299. If this was not you, please block your card from the PNB ONE app or call 1800 180 2222."
+ },
+ {
+  "id": "B6_071",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Your parcel from Ekart will be delivered today. For COD orders, please keep Rs 650 ready. Delivery partner: Ajay, 98XXXXXX11."
+ },
+ {
+  "id": "B6_072",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Mutual Fund alert: Your SIP in Parag Parikh Flexi Cap is due tomorrow. Please ensure your account has sufficient balance. Mutual funds are subject to market risks."
+ },
+ {
+  "id": "B6_073",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Dear customer, your credit card ICICI XX5589 payment due date is 14 Dec. Minimum amount due Rs 2,100. Please pay through iMobile, net banking or UPI to avoid late payment charges."
+ },
+ {
+  "id": "B6_074",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hey mom, I'm at the airport. Flight on time. Will text when I land. Love you!"
+ },
+ {
+  "id": "B6_075",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Free webinar on Saturday: How to build a portfolio website. Register at the official college site. Seats are limited. No fee."
+ },
+ {
+  "id": "B6_076",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Your Google Pay payment to Anita Sharma for Rs 3,000 is complete."
+ },
+ {
+  "id": "B6_077",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Aarav, I have forwarded you the e-ticket. Please carry a printout and a valid ID on the day of travel. Reach the station 30 minutes early."
+ },
+ {
+  "id": "B6_078",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Dear Candidate, your offer letter from Cognizant is attached. Please sign and revert by 12 Dec. Cognizant does not charge any fee for recruitment. Report fraud to careers@cognizant.com."
+ },
+ {
+  "id": "B6_079",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Mom said can you pick up the medicines on your way back? The prescription is in the drawer. I'll send you money for it."
+ },
+ {
+  "id": "B6_080",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "URGENT: Server maintenance tonight at 11 PM. The website will be unavailable for 30 minutes. Please save your work before then."
+ },
+ {
+  "id": "B6_081",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Dear user, a new device has logged into your Netflix account. If this was you, ignore this message. If not, sign out of all devices from the Account page at netflix.com."
+ },
+ {
+  "id": "B6_082",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "We have received your complaint no. 44821. Our team will respond within 48 hours. You can track the status on our website."
+ },
+ {
+  "id": "B6_083",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Aap ka Zomato order pahunch gaya hai. Swad ka maza lijiye! Order rate karna na bhulein."
+ },
+ {
+  "id": "B6_084",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Bhai, kal ke match ke liye tickets book karne hain. Jo bhi paisa lagega main abhi bhej dunga, tu bas link bhej."
+ },
+ {
+  "id": "B6_085",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Namaste, aapka LPG cylinder kal subah deliver hoga. Delivery ke samay payment cash ya UPI se kar sakte hain. Delivery boy ko koi extra paisa na dein."
+ },
+ {
+  "id": "B6_086",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Apka Jio recharge aaj expire ho raha hai. MyJio app se recharge karein aur 5GB extra data payein."
+ },
+ {
+  "id": "B6_087",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hello Sir, I am calling from Honda Finance. Your EMI of Rs 6,200 is due on 5 Dec. Please keep the amount in your account. You can also pay through our app."
+ },
+ {
+  "id": "B6_088",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Rahul has sent you a payment request of Rs 400 for the dinner. Pay now using Google Pay."
+ },
+ {
+  "id": "B6_089",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "The doctor has asked you to come for a follow-up on Monday. If you have any questions, call the clinic. Do not stop the medicine without asking."
+ },
+ {
+  "id": "B6_090",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Thank you for contacting HDFC Bank. Your service request has been closed. We will never ask you for your PIN, OTP or card number."
+ },
+ {
+  "id": "B6_091",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Alert: Heavy rain expected in Noida tonight. Avoid unnecessary travel. Stay safe."
+ },
+ {
+  "id": "B6_092",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Your Aadhaar enrolment update request has been received. Reference number 1234/56789. You can check the status at uidai.gov.in."
+ },
+ {
+  "id": "B6_093",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hi team, as discussed please send the Q3 numbers by tomorrow. If you can't, tell me today so I can inform the client."
+ },
+ {
+  "id": "B6_094",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Gentle reminder: your library fine of Rs 40 is pending. Please pay it at the library counter before the end of this month."
+ },
+ {
+  "id": "B6_095",
+  "category": "blind6",
+  "label": "legitimate",
+  "message": "Hello, I booked a cab for you at 6 AM. Driver details will come on SMS. Please share the OTP with the driver only after you board."
+ }
+]
