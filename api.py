@@ -3,11 +3,14 @@ from __future__ import annotations
 import io
 import logging
 import os
+import time
+from collections import defaultdict, deque
 from datetime import datetime, timezone
 from functools import lru_cache
 from typing import Literal
 
-from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi import FastAPI, File, HTTPException, Request, UploadFile
+from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
@@ -45,6 +48,41 @@ app.add_middleware(
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["Content-Type"],
 )
+
+
+# ============================================================
+# RATE LIMITING (in-memory, per client IP; per process)
+# ============================================================
+
+RATE_LIMIT_PER_MINUTE = int(os.getenv("SCAMSHIELD_RATE_LIMIT_PER_MINUTE", "60"))
+_hits: dict[str, deque] = defaultdict(deque)
+
+
+def _client_ip(request: Request) -> str:
+    forwarded = request.headers.get("x-forwarded-for", "")
+    if forwarded:
+        return forwarded.split(",")[0].strip()
+    return request.client.host if request.client else "unknown"
+
+
+@app.middleware("http")
+async def rate_limit(request: Request, call_next):
+    if RATE_LIMIT_PER_MINUTE > 0 and request.url.path.startswith("/api/analyze"):
+        now = time.monotonic()
+        window = _hits[_client_ip(request)]
+        while window and now - window[0] > 60:
+            window.popleft()
+        if len(window) >= RATE_LIMIT_PER_MINUTE:
+            return JSONResponse(
+                status_code=429,
+                content={"detail": "Too many requests. Please wait a minute and try again."},
+                headers={"Retry-After": "60"},
+            )
+        window.append(now)
+        if len(_hits) > 5000:
+            for key in [k for k, v in _hits.items() if not v or now - v[-1] > 60]:
+                _hits.pop(key, None)
+    return await call_next(request)
 
 
 # ============================================================
