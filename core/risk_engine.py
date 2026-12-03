@@ -224,7 +224,9 @@ class RiskEngine:
     GENERIC_WARNING_SENTENCE = re.compile(
         r"^\W*(?:please\s+)?(?:do\s*n[o']?t|never)\s+(?:share|disclose|reveal|give|send)\b[^.!?]*[.!?]?\W*$"
         r"|^[^.!?]*\b(?:will|would|shall)\s+(?:never|not)\s+ask\b[^.!?]*[.!?]?\W*$"
-        r"|^[^.!?]*\bnever\s+asks?\s+for\b[^.!?]*[.!?]?\W*$",
+        r"|^[^.!?]*\bnever\s+asks?\s+for\b[^.!?]*[.!?]?\W*$"
+        r"|^[^.!?]*\b(?:no|zero|without)\s+(?:\w+\s+){0,2}(?:fee|fees|charges?|payment|deposit)\b[^.!?]*[.!?]?\W*$"
+        r"|^[^.!?]*\b(?:does|do)\s+not\s+charge\b[^.!?]*[.!?]?\W*$",
         re.IGNORECASE,
     )
 
@@ -422,9 +424,11 @@ class RiskEngine:
             )
 
         # 11. Brand impersonation.
+        brand_text = re.sub(
+            r"\b(?:using|via|on|through|with|in)\s+(?:the\s+)?(?:google\s+pay|paytm|phonepe|amazon\s+pay)\b", " ", normalized)
         brand_matches = [
             brand for brand in self.BRAND_KEYWORDS
-            if re.search(r"(?<!\w)" + re.escape(brand) + r"(?!\w)", normalized)
+            if re.search(r"(?<!\w)" + re.escape(brand) + r"(?!\w)", brand_text)
         ]
         account_impersonation_link = bool(self.ACCOUNT_IMPERSONATION_LINK_PATTERN.search(normalized))
         if account_impersonation_link:

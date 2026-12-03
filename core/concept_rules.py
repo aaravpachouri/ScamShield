@@ -19,7 +19,7 @@ _AMT = (r"(?:(?:rs\.?|inr|₹|\$|usd|gbp|eur|us\$)\s*[\d,.]+|[\d,]+\s*(?:rupees|
         r"|\b\d+(?:\.\d+)?\s*million\b|bitcoin|btc|usdt|crypto)")
 AMOUNT = re.compile(_AMT, re.I)
 PAY_VERB = re.compile(
-    r"\b(?:pay|paying|send|transfer|deposit|remit|bhej\w*|jama\s+kar\w*|settle|clear|"
+    r"\b(?:pay|paying|invest|send|transfer|deposit|remit|bhej\w*|jama\s+kar\w*|settle|clear|"
     r"send\s+back|return\s+(?:it|the\s+money|the\s+amount)|wapas\s+kar\w*)\b", re.I)
 FEE_WORD = re.compile(
     r"\b(?:fee|fees|charges?|deposit|advance|tax|duty|penalty|fine|token|clearance|processing|registration|booking)\b", re.I)
@@ -43,7 +43,7 @@ LURE = re.compile(
     r"mila\s+hai|mil\s+raha|jeeta|jeeti)\b", re.I)
 SECRET = re.compile(
     r"\b(?:do\s*n[o']?t|don'?t|dont|never|mat)\s+(?:tell|inform|discuss|mention|disclose|share\s+this|call\s+anyone|batana|bata)\b|"
-    r"\bkeep\s+(?:this|it)\s+(?:secret|confidential|quiet|between\s+us)\b|\bkisi\s+ko\s+mat\b|\bstrictly\s+confidential\b|"
+    r"\bkeep\s+(?:this|it)(?:\s+call|\s+matter)?\s+(?:secret|confidential|quiet|between\s+us)\b|\bkisi\s+ko\s+mat\b|\bstrictly\s+confidential\b|"
     r"\bdo\s+not\s+(?:call|contact)\s+(?:anyone|your\s+(?:bank|family|parents))\b|\bwill\s+explain\s+later\b|\bbaad\s+mein\s+batat\w*\b", re.I)
 EMERGENCY = re.compile(
     r"\b(?:accident|hospital|surgery|custody|arrested|stranded|stuck\s+(?:in|at)|lost\s+(?:my\s+)?(?:wallet|phone)|"
@@ -51,11 +51,11 @@ EMERGENCY = re.compile(
 CALL_BACK = re.compile(
     r"\bcall\b.{0,50}\b(?:immediately|now|this\s+number|urgent\w*|helpline|officer|toll)\b|\bpress\s+\d\b|"
     r"\bcontact\b.{0,40}\b(?:officer|executive|agent|number|whatsapp|telegram)\b|\b(?:whatsapp|telegram|message)\s+(?:us|me|him|her|our)\b|"
-    r"\bcall\s+karein\b|\bcall\s+kar\w+\b|\bvideo\s+call\b", re.I)
+    r"\bcall\s+karein\b|\bcall\s+kar\w+\b|\bvideo\s+call\b|\bcall\s+(?:us|me)\b", re.I)
 IMPERSONATED_BODY = re.compile(
     r"\b(?:bank|sbi|hdfc|icici|axis|paytm|phonepe|rbi|police|customs|cyber|trai|dot|electricity|gas|income\s+tax|"
     r"customer\s+care|support|department|officer|inspector|amazon|flipkart|jio|airtel|vodafone|lic|epfo|army|court|"
-    r"microsoft|apple|google|netflix|aadhaar|uidai|pan\b|hr\b|recruit\w*|manager|accounts\s+office)\b", re.I)
+    r"microsoft|apple|google|netflix|aadhaar|aadhar|uidai|pan\b|hr\b|recruit\w*|manager|accounts\s+office)\b", re.I)
 OFFICIAL_CHANNEL = re.compile(
     r"\b(?:official\s+(?:app|website|site|portal|channel)|authori[sz]ed\s+(?:centre|center|branch|dealer)|"
     r"(?:school|college|student|university|company|erp|employee)\s+portal|nearest\s+(?:branch|centre|center)|"
@@ -69,7 +69,7 @@ UNOFFICIAL_DEST = re.compile(
     r"personal\s+(?:account|number|upi)|this\s+(?:upi|gpay|phonepe)\s+number|is\s+upi\s+par|account\s+(?:number|no\.?)\s*:?\s*\d{6,}|"
     r"\b(?:in|to)\s+(?:his|her|mr\.?\s+\w+'?s?|officer'?s?)\s+(?:personal\s+)?(?:account|upi))\b", re.I)
 TECH_SUPPORT = re.compile(
-    r"\b(?:virus|malware|hackers?|infected|computer\s+(?:has\s+been\s+|is\s+)?locked|licen[cs]e\s+(?:has\s+)?expired|"
+    r"\b(?:charged|renewal|subscription|renewed)\b.{0,60}\b(?:norton|mcafee|antivirus|geek\s+squad)\b|\b(?:virus|malware|hackers?|infected|computer\s+(?:has\s+been\s+|is\s+)?locked|licen[cs]e\s+(?:has\s+)?expired|"
     r"technical\s+support|tech\s+support|windows\s+(?:support|defender)|your\s+(?:pc|computer|device)\s+(?:is|has))\b", re.I)
 RECEIVE_VIA_SCAN = re.compile(
     r"\bto\s+receive\b.{0,60}\bscan\b.{0,40}\b(?:qr|code)\b|\bscan\b.{0,40}\b(?:qr|code)\b.{0,60}\b(?:credit(?:ed)?|receive|refund)\b", re.I)
@@ -90,6 +90,16 @@ PIN_ASK = re.compile(r"\b(?:enter|share|give|dalo|batao|batayein)\b.{0,40}\b(?:u
 CODE_FROM_PERSON = re.compile(r"\b(?:otp|code)\b.{0,15}\b(?:from|of)\s+the\s+(?:delivery|courier|driver|cab)", re.I)
 
 
+PAY_NUM = re.compile(r"\b(?:bhej\w*|send|transfer|pay|invest)\b.{0,20}\b\d[\d,]{3,8}\b|\b\d[\d,]{3,8}\b.{0,25}\b(?:bhej\w*|send|transfer)\b", re.I)
+DOUBLE_PITCH = re.compile(
+    r"\b(?:double|triple|multiply)\w*\b.{0,30}\b(?:in|within)\s+\d+\s+(?:days?|hours?|weeks?)\b|\bi\s+guarantee\s+you\b|\bguarantee\w*\b.{0,20}\b(?:in|within)\s+a\s+week\b", re.I)
+
+
+DETAILS_ASK = re.compile(
+    r"\b(?:email|e-mail|send|share|provide|submit|reply)\b.{0,60}\b(?:bank\s+account|passport|aadhaar|aadhar|pan\b|account\s+number|bank\s+details|full\s+name)", re.I)
+RELEASE_WORDS = re.compile(r"\b(?:released?|customs|consignment|parcel|scooter|delivery|courier|shipment)\b", re.I)
+
+
 def _any(p: re.Pattern, t: str) -> bool:
     return p.search(t) is not None
 
@@ -101,7 +111,7 @@ def concept_signals(text: str, full_text: str | None = None) -> List[Rule]:
     def add(name: str, points: int, reason: str) -> None:
         out.append((name, points, reason))
 
-    pay_ask = _any(PAY_VERB, text) and (_any(AMOUNT, text) or _any(FEE_WORD, text))
+    pay_ask = _any(PAY_VERB, text) and (_any(AMOUNT, text) or _any(FEE_WORD, text) or _any(PAY_NUM, text))
     urgent = _any(URGENT, text)
     threat = _any(THREAT, text)
     lure = _any(LURE, text)
@@ -142,6 +152,18 @@ def concept_signals(text: str, full_text: str | None = None) -> List[Rule]:
         if a > 0 and b >= a * 2:
             add("multiply_money_pitch", 35,
                 "The message promises to turn a small deposit into a much larger payout. Real investments cannot promise this.")
+    if lure and _any(DETAILS_ASK, text):
+        add("prize_details_request", 32,
+            "The message dangles a prize or windfall and asks for your bank, passport or ID details.")
+    if pay_ask and unofficial_dest and _any(RELEASE_WORDS, text):
+        add("pay_personal_to_release", 32,
+            "The message asks you to pay a person's UPI ID before an item, parcel or consignment is released.")
+    if pay_ask and secret:
+        add("secret_payment_request", 32,
+            "The message asks for money and asks you to keep it quiet. Scammers do this so nobody can warn you.")
+    if pay_ask and _any(DOUBLE_PITCH, text):
+        add("multiply_money_pitch", 35,
+            "The message promises to double or multiply your money fast. Real investments cannot promise this.")
     if _any(WRONG_TRANSFER, text):
         add("mistaken_transfer_claim", 30, "The message claims money was sent by mistake and asks you to send it back.")
     if _any(DANGEROUS_FILE, text) and _any(FILE_VERB, text):
