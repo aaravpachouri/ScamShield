@@ -12,6 +12,7 @@ SETS = {
     "scam_blind_cases_4.json": 0.95,
     "scam_blind_cases_5.json": 0.95,
     "scam_blind_cases_6.json": 0.95,
+    "scam_blind_cases_7.json": 0.95,
 }
 
 

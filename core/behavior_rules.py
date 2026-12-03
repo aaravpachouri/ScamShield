@@ -203,6 +203,7 @@ BENIGN_CONTEXT = re.compile(
     r"|\b(?:wi-?fi|router|hotspot)\s+password\b|\bpassword\s+(?:of|for)\s+(?:the\s+)?(?:wi-?fi|lab|router|hotspot|group|class|whatsapp|projector)\b"
     r"|\b(?:log\s*in|login|sign\s+in)\s+(?:with|using)\s+your\s+(?:office|company|work|college|school|student|employee)\s+(?:credentials|password|id)\b"
     r"|\b(?:otp|code)\s+(?:from|of)\s+the\s+(?:delivery|courier|driver|cab)\b"
+    r"|\b(?:bank\s+transfer\s+|bank\s+|account\s+)?details\s+(?:mentioned|given|provided|listed|shown)\s+(?:on|in)\s+(?:it|the\s+(?:invoice|email|mail|bill|letter))\b"
     r"|\b(?:whatsapp\s+)?group\s+(?:link\s+)?password\b|\bpassword\s+for\s+the\s+(?:class\s+)?(?:whatsapp\s+)?group\b", re.I)
 
 

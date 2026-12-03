@@ -90,7 +90,7 @@ PIN_ASK = re.compile(r"\b(?:enter|share|give|dalo|batao|batayein)\b.{0,40}\b(?:u
 CODE_FROM_PERSON = re.compile(r"\b(?:otp|code)\b.{0,15}\b(?:from|of)\s+the\s+(?:delivery|courier|driver|cab)", re.I)
 
 
-PAY_NUM = re.compile(r"\b(?:bhej\w*|send|transfer|pay|invest)\b.{0,20}\b\d[\d,]{3,8}\b|\b\d[\d,]{3,8}\b.{0,25}\b(?:bhej\w*|send|transfer)\b", re.I)
+PAY_NUM = re.compile(r"\b(?:bhej\w*|send|transfer|pay|invest)\b.{0,20}\b\d[\d,]{3,8}\b|\b\d[\d,]{3,8}\b.{0,45}\b(?:bhej\w*|send|transfer)\b", re.I)
 DOUBLE_PITCH = re.compile(
     r"\b(?:double|triple|multiply)\w*\b.{0,30}\b(?:in|within)\s+\d+\s+(?:days?|hours?|weeks?)\b|\bi\s+guarantee\s+you\b|\bguarantee\w*\b.{0,20}\b(?:in|within)\s+a\s+week\b", re.I)
 
@@ -98,6 +98,15 @@ DOUBLE_PITCH = re.compile(
 DETAILS_ASK = re.compile(
     r"\b(?:email|e-mail|send|share|provide|submit|reply)\b.{0,60}\b(?:bank\s+account|passport|aadhaar|aadhar|pan\b|account\s+number|bank\s+details|full\s+name)", re.I)
 RELEASE_WORDS = re.compile(r"\b(?:released?|customs|consignment|parcel|scooter|delivery|courier|shipment)\b", re.I)
+
+LOTTERY_WIN = re.compile(r"\b(?:won|winner|selected|jeet\w*)\b.{0,50}\b(?:lottery|lucky\s+draw|kbc|jackpot|prize|cruise)\b", re.I)
+WIN_DETAILS = re.compile(r"\b(?:aadhaar|aadhar|bank\s+details|account\s+number|pan\s+card|taxes|tax|customs)\b", re.I)
+ROMANCE = re.compile(r"\b(?:lonely|serious\s+relationship|looking\s+for\s+(?:a\s+)?(?:partner|love|someone)|my\s+dear|dear\s+friend)\b", re.I)
+INVEST_TEACH = re.compile(r"\b(?:investment|invest|crypto|trading|bitcoin)\b.{0,60}\b(?:platform|teach|rich|profit|returns?|made\s+me)\b", re.I)
+RENT_ACCOUNT_CHANGE = re.compile(r"\b(?:rent|payment|salary|invoice)\s+account\b.{0,30}\b(?:changed|new|updated)\b|\b(?:account|bank)\b.{0,25}\b(?:has|have)\s+changed\b.{0,60}\b(?:send|pay|transfer)\b|\b(?:ignore|disregard)\s+(?:the\s+)?(?:earlier|previous|old)\s+(?:details|account)", re.I)
+TELECOM_PRESS = re.compile(r"\b(?:trai|dot|telecom\s+department)\b.{0,80}\b(?:disconnect\w*|block\w*|suspend\w*)\b|\bpress\s+(?:1|9)\b.{0,40}\b(?:officer|executive|speak)\b", re.I)
+ADVANCE_HOLD = re.compile(r"\b(?:advance|booking\s+amount|token\s+amount)\b.{0,40}\b(?:hold|reserve|book|confirm)\b.{0,25}\b(?:order|item|gold|stock|piece)\b|\bhalf\s+(?:the\s+)?market\s+price\b|\b(?:pay|paying)\b.{0,25}\b(?:upi|first)\b.{0,60}\bno\s+(?:cash\s+on\s+delivery|cod|returns?)\b|\bno\s+(?:cash\s+on\s+delivery|cod)\b.{0,30}\bno\s+returns?\b", re.I)
+UNUSUAL_LOGIN_CALL = re.compile(r"\b(?:unusual|suspicious|unauthori[sz]ed)\s+(?:login|sign-?in|activity)\b.{0,80}\b(?:call|contact)\b.{0,60}\b(?:support|helpline|number|\d[\d\- ]{7,})", re.I)
 
 
 def _any(p: re.Pattern, t: str) -> bool:
@@ -174,4 +183,16 @@ def concept_signals(text: str, full_text: str | None = None) -> List[Rule]:
     if _any(SELLER, text) and _any(PREPAY, text) and pay_ask:
         add("prepaid_marketplace_deal", 32,
             "A buyer or seller wants money or a payment approval before you can see or receive the item.")
+    if _any(LOTTERY_WIN, text) and _any(WIN_DETAILS, text) and not official:
+        add("prize_claim_details", 34, "The message says you won a prize and asks for ID, bank details or taxes to claim it. Real prizes never need this.")
+    if _any(ROMANCE, text) and _any(INVEST_TEACH, text):
+        add("romance_investment_lure", 35, "A stranger builds a personal connection and steers you to an investment platform. This is a common long-con.")
+    if _any(RENT_ACCOUNT_CHANGE, text) and (pay_ask or _any(PAY_VERB, text)):
+        add("payee_account_change", 34, "The message says the payee account changed and asks you to pay the new one. Confirm by calling a known number first.")
+    if _any(TELECOM_PRESS, text):
+        add("telecom_authority_ivr", 34, "A telecom regulator notice that asks you to press a key or speak to an officer is a known scam format.")
+    if _any(ADVANCE_HOLD, text) and (pay_ask or _any(PAY_VERB, text)):
+        add("too_good_prepaid_goods", 32, "Goods far below market price that need payment up front, with no returns, are a classic fake-shop pattern.")
+    if _any(UNUSUAL_LOGIN_CALL, text):
+        add("login_alert_call_support", 34, "An account alert telling you to call a number is a common tech-support scam. Use the official site or app instead.")
     return out
