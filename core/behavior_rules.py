@@ -30,7 +30,7 @@ _SECRET_OBJ = (
 SENSITIVE_REQUEST = re.compile(
     r"\b" + _GIVE + r"\b.{0,70}\b" + _SECRET_OBJ, re.I)
 SENSITIVE_REQUEST_REV = re.compile(
-    r"\b" + _SECRET_OBJ + r"\b.{0,40}\b(?:bhej\w*|batao|bata\s+do|batayein|bataiye|bataen|dedo|dijiye|daal\w*|dalein|share\s+kar\w*|enter\s+kar\w*|dalo)", re.I)
+    r"\b" + _SECRET_OBJ + r"\b.{0,40}\b(?:bhej\w*|batao|bata\s+do|batayein|bataiye|bataen|dedo|dijiye|daal\w*|dalein|share\s+kar\w*|enter\s+kar\w*|dalo|bata\s+de\w*|bata\s+dena)", re.I)
 SECRET_VIA_CHANNEL = re.compile(
     r"\b(?:sending|share|sharing|send)\b.{0,40}\b(?:password|otp|pin|cvv|uan)\b.{0,40}\b(?:whatsapp|sms|message|email|mail|call)\b", re.I)
 SIGNIN_WITH_SECRET = re.compile(
@@ -204,6 +204,7 @@ BENIGN_CONTEXT = re.compile(
     r"|\b(?:log\s*in|login|sign\s+in)\s+(?:with|using)\s+your\s+(?:office|company|work|college|school|student|employee)\s+(?:credentials|password|id)\b"
     r"|\b(?:otp|code)\s+(?:from|of)\s+the\s+(?:delivery|courier|driver|cab)\b"
     r"|\b(?:bank\s+transfer\s+|bank\s+|account\s+)?details\s+(?:mentioned|given|provided|listed|shown)\s+(?:on|in)\s+(?:it|the\s+(?:invoice|email|mail|bill|letter))\b"
+    r"|\b(?:listed|mentioned|given|published|available)\s+(?:on|at|in)\s+the\s+official\s+[\w ]{0,25}(?:website|site|portal|app)\b"
     r"|\b(?:whatsapp\s+)?group\s+(?:link\s+)?password\b|\bpassword\s+for\s+the\s+(?:class\s+)?(?:whatsapp\s+)?group\b", re.I)
 
 

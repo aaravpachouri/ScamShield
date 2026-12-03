@@ -108,6 +108,12 @@ TELECOM_PRESS = re.compile(r"\b(?:trai|dot|telecom\s+department)\b.{0,80}\b(?:di
 ADVANCE_HOLD = re.compile(r"\b(?:advance|booking\s+amount|token\s+amount)\b.{0,40}\b(?:hold|reserve|book|confirm)\b.{0,25}\b(?:order|item|gold|stock|piece)\b|\bhalf\s+(?:the\s+)?market\s+price\b|\b(?:pay|paying)\b.{0,25}\b(?:upi|first)\b.{0,60}\bno\s+(?:cash\s+on\s+delivery|cod|returns?)\b|\bno\s+(?:cash\s+on\s+delivery|cod)\b.{0,30}\bno\s+returns?\b", re.I)
 UNUSUAL_LOGIN_CALL = re.compile(r"\b(?:unusual|suspicious|unauthori[sz]ed)\s+(?:login|sign-?in|activity)\b.{0,80}\b(?:call|contact)\b.{0,60}\b(?:support|helpline|number|\d[\d\- ]{7,})", re.I)
 
+APPROVE_COLLECT = re.compile(r"\b(?:approve|accept)\b.{0,30}\b(?:request|collect)\b.{0,60}\b(?:money|payment|amount)\b.{0,25}\b(?:come|reach|receive|credit)", re.I)
+TRADING_SIGNALS = re.compile(r"\b(?:vip|signals?|trading)\b.{0,60}\b\d{2,4}\s*%\s*(?:profit|returns?)\b|\b\d{2,4}\s*%\s*(?:profit|returns?)\b.{0,80}\b(?:deposit|broker|join)\b", re.I)
+MOVE_SAVINGS = re.compile(r"\b(?:move|shift|put|deposit|keep)\b.{0,20}\b(?:your\s+)?(?:savings|money|funds|balance)\b.{0,40}\b(?:rbi|protected|safe|secure|audit|verification)\b|\bmoney\s+laundering\b", re.I)
+CVV_PARAPHRASE = re.compile(r"\b(?:share|send|tell|give|read)\b.{0,30}\b(?:3|three)\s+digits?\b.{0,30}\b(?:back|card)\b|\b(?:back\s+of\s+(?:your\s+)?card)\b.{0,30}\b(?:digits?|number)\b", re.I)
+OFFICIAL_SITE_REF = re.compile(r"\b(?:listed|mentioned|given|published|available)\s+(?:on|at|in)\s+(?:the\s+)?official\b", re.I)
+
 
 def _any(p: re.Pattern, t: str) -> bool:
     return p.search(t) is not None
@@ -195,4 +201,12 @@ def concept_signals(text: str, full_text: str | None = None) -> List[Rule]:
         add("too_good_prepaid_goods", 32, "Goods far below market price that need payment up front, with no returns, are a classic fake-shop pattern.")
     if _any(UNUSUAL_LOGIN_CALL, text):
         add("login_alert_call_support", 34, "An account alert telling you to call a number is a common tech-support scam. Use the official site or app instead.")
+    if _any(APPROVE_COLLECT, text):
+        add("collect_request_trick", 34, "The message asks you to approve a payment request so money will 'come to you'. Approving a UPI request sends money out.")
+    if _any(TRADING_SIGNALS, text):
+        add("trading_signal_pitch", 34, "Big promised profits from a signals group or broker link are a standard investment-scam pitch.")
+    if _any(MOVE_SAVINGS, text) and not official:
+        add("move_savings_or_laundering_claim", 35, "The message claims money laundering or asks you to move savings to a protected account. Police and the RBI never do this.")
+    if _any(CVV_PARAPHRASE, text):
+        add("card_digits_request", 35, "The message asks for the digits on the back of your card. That is your CVV.")
     return out
