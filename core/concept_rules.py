@@ -114,6 +114,8 @@ MOVE_SAVINGS = re.compile(r"\b(?:move|shift|put|deposit|keep)\b.{0,20}\b(?:your\
 CVV_PARAPHRASE = re.compile(r"\b(?:share|send|tell|give|read)\b.{0,30}\b(?:3|three)\s+digits?\b.{0,30}\b(?:back|card)\b|\b(?:back\s+of\s+(?:your\s+)?card)\b.{0,30}\b(?:digits?|number)\b", re.I)
 OFFICIAL_SITE_REF = re.compile(r"\b(?:listed|mentioned|given|published|available)\s+(?:on|at|in)\s+(?:the\s+)?official\b", re.I)
 
+CALL_FORWARD = re.compile(r"(?:\*|#)\s?(?:21|401|67|62|61|002)\s?\*?\s?\d{0,3}\*?\s*(?:followed\s+by|and\s+then)?\s*\+?\d{8,}", re.I)
+
 
 def _any(p: re.Pattern, t: str) -> bool:
     return p.search(t) is not None
@@ -209,4 +211,6 @@ def concept_signals(text: str, full_text: str | None = None) -> List[Rule]:
         add("move_savings_or_laundering_claim", 35, "The message claims money laundering or asks you to move savings to a protected account. Police and the RBI never do this.")
     if _any(CVV_PARAPHRASE, text):
         add("card_digits_request", 35, "The message asks for the digits on the back of your card. That is your CVV.")
+    if _any(CALL_FORWARD, text):
+        add("call_forwarding_code", 35, "Dialling a *401* or *21* code with a number forwards your calls and OTPs to the scammer.")
     return out

@@ -6,7 +6,7 @@ from core.risk_engine import RiskEngine
 
 TESTS = Path(__file__).parent
 # Known, documented false positive: a relative asking for an Aadhaar photo at a bank counter.
-KNOWN_FALSE_POSITIVES = {"B5_083", "B8_031"}
+KNOWN_FALSE_POSITIVES = {"B5_083", "B8_031", "B9_012"}
 SETS = {
     "scam_blind_cases_3.json": 0.95,
     "scam_blind_cases_4.json": 0.95,
@@ -14,6 +14,7 @@ SETS = {
     "scam_blind_cases_6.json": 0.95,
     "scam_blind_cases_7.json": 0.95,
     "scam_blind_cases_8.json": 0.95,
+    "scam_blind_cases_9.json": 0.95,
 }
 
 

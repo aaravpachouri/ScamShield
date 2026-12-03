@@ -205,6 +205,10 @@ BENIGN_CONTEXT = re.compile(
     r"|\b(?:otp|code)\s+(?:from|of)\s+the\s+(?:delivery|courier|driver|cab)\b"
     r"|\b(?:bank\s+transfer\s+|bank\s+|account\s+)?details\s+(?:mentioned|given|provided|listed|shown)\s+(?:on|in)\s+(?:it|the\s+(?:invoice|email|mail|bill|letter))\b"
     r"|\b(?:listed|mentioned|given|published|available)\s+(?:on|at|in)\s+the\s+official\s+[\w ]{0,25}(?:website|site|portal|app)\b"
+    r"|\btell\s+(?:him|her|them)\s+the\s+(?:otp|code)\s+when\s+(?:he|she|they)\s+ask\w*"
+    r"|\b(?:share|send|give)\b.{0,40}\bpassword\b.{0,50}\b(?:password\s+manager|vault|1password|bitwarden)\b"
+    r"|\b(?:password\s+manager|1password|bitwarden)\b"
+    r"|\bpay\b.{0,30}\bto\s+the\s+(?:delivery\s+(?:person|boy|executive|partner)|plumber|electrician|driver)\b.{0,30}\bonly\s+after\s+(?:receiving|delivery|the\s+work)"
     r"|\b(?:whatsapp\s+)?group\s+(?:link\s+)?password\b|\bpassword\s+for\s+the\s+(?:class\s+)?(?:whatsapp\s+)?group\b", re.I)
 
 
