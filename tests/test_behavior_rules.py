@@ -99,3 +99,17 @@ class AnalysisCacheTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CategoryTests(unittest.TestCase):
+    def test_flagged_messages_get_a_specific_category(self):
+        engine = RiskEngine()
+        result = engine.analyze("Tell me the OTP you just received so I can cancel the suspicious transaction.")
+        self.assertGreaterEqual(result.score, 30)
+        self.assertNotEqual(result.category, "No Strong Rule Indicators")
+        for name in SETS:
+            for case in json.loads((TESTS / name).read_text(encoding="utf-8")):
+                if case["label"] == "scam":
+                    r = engine.analyze(case["message"])
+                    if r.score >= 30:
+                        self.assertNotEqual(r.category, "No Strong Rule Indicators", case["id"])

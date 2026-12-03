@@ -542,6 +542,27 @@ class RiskEngine:
     def _determine_category(signals: List[str]) -> str:
         if "crypto_secret_request" in signals:
             return "Crypto Wallet Credential Theft"
+        has = lambda *names: any(n in signals for n in names)
+        if has("safe_account_transfer", "authority_impersonation", "authority_impersonation_telecom", "extortion_threat"):
+            return "Authority Impersonation / Coercion"
+        if has("remote_access_or_app_install"):
+            return "Remote Access / Malicious App"
+        if has("upi_pin_to_receive", "qr_for_receiving", "collect_request_trap", "mistaken_transfer_claim"):
+            return "Possible UPI / Refund Scam"
+        if has("sensitive_data_request", "credential_signin_request", "signin_link_with_threat", "lookalike_or_cheap_domain_link"):
+            return "Phishing / Credential Theft"
+        if has("guaranteed_returns"):
+            return "Suspicious Investment Offer"
+        if has("easy_earnings_offer"):
+            return "Suspicious Job Offer"
+        if has("lottery_lure"):
+            return "Prize / Reward Scam Indicators"
+        if has("advance_fee_demand", "loan_fee_lure"):
+            return "Advance-Fee Scam Indicators"
+        if has("gift_card_request", "confidential_wire_request", "secrecy_with_payment"):
+            return "Possible Payment Fraud / Impersonation"
+        if has("service_cutoff_threat", "hinglish_threat"):
+            return "Threat / Account Scam Indicators"
         if "upi_refund_manipulation" in signals or "suspicious_upi_request" in signals:
             return "Possible UPI / Refund Scam"
         if "confidential_bank_change" in signals:
