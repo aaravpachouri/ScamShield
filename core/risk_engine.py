@@ -6,6 +6,7 @@ from typing import List
 from urllib.parse import urlparse
 
 from core.behavior_rules import behaviour_signals, neutralize_benign
+from core.concept_rules import concept_signals
 
 
 @dataclass
@@ -449,6 +450,8 @@ class RiskEngine:
         # 11b. Behaviour-level rules (what the sender wants you to do).
         for name, points, reason in behaviour_signals(normalized):
             add_signal(name, points, reason)
+        for name, points, reason in concept_signals(normalized, text.lower()):
+            add_signal(name, points, reason)
 
         # 12. URL structure. The external URL analyzer is weighted below.
         urls = self._extract_urls(text)
@@ -545,16 +548,25 @@ class RiskEngine:
         has = lambda *names: any(n in signals for n in names)
         if has("safe_account_transfer", "authority_impersonation", "authority_impersonation_telecom", "extortion_threat"):
             return "Authority Impersonation / Coercion"
-        if has("remote_access_or_app_install"):
+        if has("remote_access_or_app_install", "tech_support_scam", "dangerous_attachment"):
             return "Remote Access / Malicious App"
         if has("upi_pin_to_receive", "qr_for_receiving", "collect_request_trap", "mistaken_transfer_claim"):
             return "Possible UPI / Refund Scam"
-        if has("sensitive_data_request", "credential_signin_request", "signin_link_with_threat", "lookalike_or_cheap_domain_link"):
+        if has("sensitive_data_request", "credential_signin_request", "signin_link_with_threat", "lookalike_or_cheap_domain_link",
+               "code_back_trick", "shortened_link_bait"):
             return "Phishing / Credential Theft"
-        if has("guaranteed_returns"):
+        if has("guaranteed_returns", "multiply_money_pitch"):
             return "Suspicious Investment Offer"
-        if has("easy_earnings_offer"):
+        if has("easy_earnings_offer", "job_fee_demand"):
             return "Suspicious Job Offer"
+        if has("payment_redirect_secrecy"):
+            return "Possible Business Email Compromise"
+        if has("emergency_money_request", "urgent_payment_to_personal_account"):
+            return "Possible Payment Fraud / Impersonation"
+        if has("impersonated_threat_callback", "pay_or_face_threat"):
+            return "Threat / Account Scam Indicators"
+        if has("pay_to_receive", "prepaid_marketplace_deal"):
+            return "Advance-Fee Scam Indicators"
         if has("lottery_lure"):
             return "Prize / Reward Scam Indicators"
         if has("advance_fee_demand", "loan_fee_lure"):
