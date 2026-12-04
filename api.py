@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hmac
 import io
 import logging
 import os
@@ -24,9 +25,11 @@ MAX_IMAGE_BYTES = 8 * 1024 * 1024
 
 logger = logging.getLogger(__name__)
 
+# Default is local development only. Set SCAMSHIELD_CORS_ORIGINS in the
+# deployment (comma-separated) to allow the real frontend origin(s).
 origins_env = os.getenv(
     "SCAMSHIELD_CORS_ORIGINS",
-    "http://localhost:5173,http://127.0.0.1:5173,http://192.168.0.110:5173",
+    "http://localhost:5173,http://127.0.0.1:5173",
 )
 
 allowed_origins = [
@@ -41,13 +44,35 @@ app = FastAPI(
     description="API adapter for the existing ScamShield analysis pipeline.",
 )
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=allowed_origins,
-    allow_credentials=False,
-    allow_methods=["GET", "POST", "OPTIONS"],
-    allow_headers=["Content-Type"],
-)
+
+
+# ============================================================
+# OPTIONAL API KEY
+# ============================================================
+# If SCAMSHIELD_API_KEY is set, /api/analyze* requires a matching
+# X-API-Key header. If it is unset or empty, the API stays open
+# (current behavior). /api/health is never gated. CORS preflight
+# (OPTIONS) is never gated.
+
+def _api_key_required() -> str:
+    return os.getenv("SCAMSHIELD_API_KEY", "").strip()
+
+
+@app.middleware("http")
+async def api_key_guard(request: Request, call_next):
+    expected = _api_key_required()
+    if (
+        expected
+        and request.method != "OPTIONS"
+        and request.url.path.startswith("/api/analyze")
+    ):
+        provided = request.headers.get("x-api-key", "")
+        if not hmac.compare_digest(provided.encode(), expected.encode()):
+            return JSONResponse(
+                status_code=401,
+                content={"detail": "Missing or invalid API key."},
+            )
+    return await call_next(request)
 
 
 # ============================================================
@@ -83,6 +108,17 @@ async def rate_limit(request: Request, call_next):
             for key in [k for k, v in _hits.items() if not v or now - v[-1] > 60]:
                 _hits.pop(key, None)
     return await call_next(request)
+
+
+# CORS is added last so it is the outermost layer: 401/429 responses
+# also carry CORS headers and the browser can read the error.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=allowed_origins,
+    allow_credentials=False,
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type", "X-API-Key"],
+)
 
 
 # ============================================================
