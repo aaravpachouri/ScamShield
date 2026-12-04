@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-04",
+ "seed": 739954,
+ "sets": [
+  {
+   "file": "tests/scam_blind_cases_1.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 60,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 60,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 1.215
+  },
+  {
+   "file": "tests/scam_blind_cases_10.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 123,
+    "accuracy": 96.7,
+    "recall": 95.1,
+    "specificity": 98.4,
+    "fp": 1,
+    "fn": 3,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 123,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 1.044
+  },
+  {
+   "file": "tests/scam_blind_cases_2.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 60,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 60,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 0.915
+  },
+  {
+   "file": "tests/scam_blind_cases_3.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 157,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 157,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 1.138
+  },
+  {
+   "file": "tests/scam_blind_cases_4.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 127,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 127,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 1.177
+  },
+  {
+   "file": "tests/scam_blind_cases_5.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 97,
+    "accuracy": 99.0,
+    "recall": 100.0,
+    "specificity": 97.9,
+    "fp": 1,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 97,
+    "accuracy": 99.0,
+    "recall": 100.0,
+    "specificity": 97.9,
+    "fp": 1,
+    "fn": 0
+   },
+   "ms_per_msg": 1.337
+  },
+  {
+   "file": "tests/scam_blind_cases_6.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 95,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 95,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 1.179
+  },
+  {
+   "file": "tests/scam_blind_cases_7.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 75,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 75,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 1.002
+  },
+  {
+   "file": "tests/scam_blind_cases_8.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 55,
+    "accuracy": 98.2,
+    "recall": 100.0,
+    "specificity": 96.7,
+    "fp": 1,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 55,
+    "accuracy": 98.2,
+    "recall": 100.0,
+    "specificity": 96.7,
+    "fp": 1,
+    "fn": 0
+   },
+   "ms_per_msg": 0.961
+  },
+  {
+   "file": "tests/scam_blind_cases_9.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 65,
+    "accuracy": 98.5,
+    "recall": 100.0,
+    "specificity": 97.8,
+    "fp": 1,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 65,
+    "accuracy": 98.5,
+    "recall": 100.0,
+    "specificity": 97.8,
+    "fp": 1,
+    "fn": 0
+   },
+   "ms_per_msg": 0.96
+  },
+  {
+   "file": "tests/scam_holdout_cases.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 40,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 40,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 1.021
+  },
+  {
+   "file": "tests/scam_obfuscation_cases.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 161,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 161,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 0.639
+  },
+  {
+   "file": "tests/scam_robustness_cases.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 72,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 72,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 0.944
+  },
+  {
+   "file": "tests/scam_test_cases.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 100,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 100,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 0.737
+  },
+  {
+   "file": "tests/scam_unseen_cases.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 100,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 100,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0
+   },
+   "ms_per_msg": 0.929
+  },
+  {
+   "file": "tests/scam_blind_cases_11.json",
+   "status": "fresh_heldout",
+   "first_run": {
+    "n": 108,
+    "accuracy": 95.4,
+    "recall": 90.4,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 5,
+    "date": "2026-12-04"
+   },
+   "rules_now": {
+    "n": 108,
+    "accuracy": 95.4,
+    "recall": 90.4,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 5
+   },
+   "ms_per_msg": 0.999
+  }
+ ],
+ "synthetic_fresh": {
+  "rules": {
+   "n": 200,
+   "accuracy": 93.0,
+   "recall": 86.0,
+   "specificity": 100.0,
+   "fp": 0,
+   "fn": 14
+  },
+  "with_model": {
+   "n": 200,
+   "accuracy": 100.0,
+   "recall": 100.0,
+   "specificity": 100.0,
+   "fp": 0,
+   "fn": 0
+  }
+ },
+ "loso": {
+  "n": 1387,
+  "rules": {
+   "n": 1387,
+   "accuracy": 99.8,
+   "recall": 100.0,
+   "specificity": 99.5,
+   "fp": 3,
+   "fn": 0
+  },
+  "hybrid": {
+   "threshold": 0.95,
+   "n": 1387,
+   "accuracy": 99.8,
+   "recall": 100.0,
+   "specificity": 99.5,
+   "fp": 3,
+   "fn": 0,
+   "added_fp": 0,
+   "gained_tp": 0
+  },
+  "options": [
+   {
+    "threshold": 0.6,
+    "n": 1387,
+    "accuracy": 98.8,
+    "recall": 100.0,
+    "specificity": 97.4,
+    "fp": 17,
+    "fn": 0,
+    "added_fp": 14,
+    "gained_tp": 0
+   },
+   {
+    "threshold": 0.7,
+    "n": 1387,
+    "accuracy": 99.1,
+    "recall": 100.0,
+    "specificity": 98.2,
+    "fp": 12,
+    "fn": 0,
+    "added_fp": 9,
+    "gained_tp": 0
+   },
+   {
+    "threshold": 0.8,
+    "n": 1387,
+    "accuracy": 99.5,
+    "recall": 100.0,
+    "specificity": 98.9,
+    "fp": 7,
+    "fn": 0,
+    "added_fp": 4,
+    "gained_tp": 0
+   },
+   {
+    "threshold": 0.85,
+    "n": 1387,
+    "accuracy": 99.6,
+    "recall": 100.0,
+    "specificity": 99.1,
+    "fp": 6,
+    "fn": 0,
+    "added_fp": 3,
+    "gained_tp": 0
+   },
+   {
+    "threshold": 0.9,
+    "n": 1387,
+    "accuracy": 99.7,
+    "recall": 100.0,
+    "specificity": 99.4,
+    "fp": 4,
+    "fn": 0,
+    "added_fp": 1,
+    "gained_tp": 0
+   },
+   {
+    "threshold": 0.95,
+    "n": 1387,
+    "accuracy": 99.8,
+    "recall": 100.0,
+    "specificity": 99.5,
+    "fp": 3,
+    "fn": 0,
+    "added_fp": 0,
+    "gained_tp": 0
+   },
+   {
+    "threshold": 0.98,
+    "n": 1387,
+    "accuracy": 99.8,
+    "recall": 100.0,
+    "specificity": 99.5,
+    "fp": 3,
+    "fn": 0,
+    "added_fp": 0,
+    "gained_tp": 0
+   }
+  ]
+ },
+ "fresh_heldout": [
+  {
+   "file": "tests/scam_blind_cases_11.json",
+   "rules": {
+    "n": 108,
+    "accuracy": 95.4,
+    "recall": 90.4,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 5
+   },
+   "with_model": {
+    "n": 108,
+    "accuracy": 99.1,
+    "recall": 98.1,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 1
+   }
+  }
+ ],
+ "decision": {
+  "publish": false,
+  "reason": "Candidate is no better than the published model on unseen sets, so nothing changes."
+ },
+ "threshold": 0.95
+}

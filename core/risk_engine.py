@@ -7,7 +7,11 @@ from urllib.parse import urlparse
 
 from core.behavior_rules import behaviour_signals, neutralize_benign
 from core.concept_rules import concept_signals
+from core.learned_model import load_model
 from core.text_normalizer import normalize_text
+
+
+_COMPILED: dict = {}  # pattern string -> compiled regex, built once per process
 
 
 @dataclass
@@ -293,7 +297,13 @@ class RiskEngine:
                 reasons.append(reason)
 
         def matches(patterns: List[str]) -> bool:
-            return any(re.search(pattern, normalized, re.IGNORECASE) for pattern in patterns)
+            for pattern in patterns:
+                rx = _COMPILED.get(pattern)
+                if rx is None:
+                    rx = _COMPILED[pattern] = re.compile(pattern, re.IGNORECASE)
+                if rx.search(normalized):
+                    return True
+            return False
 
         try:
             external_url_score = max(0, min(100, int(url_risk)))
@@ -504,6 +514,18 @@ class RiskEngine:
                 signals.append(signal)
 
         score = max(0, min(100, int(score)))
+        # Learned advisory: a very confident classifier can lift a LOW RISK message to SUSPICIOUS.
+        # It never lowers a rule score and never produces HIGH RISK on its own.
+        model = load_model()
+        if model is not None and score < 30:
+            prob = model.probability(text)
+            if prob >= model.threshold:
+                score = 30
+                signals.append("learned_model_suspicious")
+                reasons.append(
+                    f"A small statistical model trained on labelled scam and legitimate messages rated this message {prob:.0%} likely to be a scam, "
+                    "although no single rule fired strongly."
+                )
         if score >= 60:
             level = "HIGH RISK"
         elif score >= 30:
@@ -558,12 +580,12 @@ class RiskEngine:
             return "Remote Access / Malicious App"
         if has("upi_pin_to_receive", "qr_for_receiving", "collect_request_trap", "mistaken_transfer_claim"):
             return "Possible UPI / Refund Scam"
-        if has("sensitive_data_request", "credential_signin_request", "signin_link_with_threat", "lookalike_or_cheap_domain_link",
+        if has("otp_to_staff", "sensitive_data_request", "credential_signin_request", "signin_link_with_threat", "lookalike_or_cheap_domain_link",
                "code_back_trick", "shortened_link_bait"):
             return "Phishing / Credential Theft"
         if has("guaranteed_returns", "multiply_money_pitch"):
             return "Suspicious Investment Offer"
-        if has("easy_earnings_offer", "job_fee_demand"):
+        if has("easy_earnings_offer", "job_fee_demand", "task_commission_scam"):
             return "Suspicious Job Offer"
         if has("payment_redirect_secrecy"):
             return "Possible Business Email Compromise"
@@ -573,7 +595,7 @@ class RiskEngine:
             return "Threat / Account Scam Indicators"
         if has("pay_to_receive", "prepaid_marketplace_deal"):
             return "Advance-Fee Scam Indicators"
-        if has("lottery_lure"):
+        if has("gift_customs_fee", "inheritance_lawyer", "lottery_lure"):
             return "Prize / Reward Scam Indicators"
         if has("advance_fee_demand", "loan_fee_lure"):
             return "Advance-Fee Scam Indicators"
@@ -601,6 +623,8 @@ class RiskEngine:
             return "Financial Scam Indicators"
         if "threat_or_pressure" in signals:
             return "Threat / Account Scam Indicators"
+        if "learned_model_suspicious" in signals and len(signals) == 1:
+            return "Statistical Model Flag"
         if "url_risk_elevated" in signals or any(signal in signals for signal in (
             "ip_address_host", "insecure_http", "hyphen_heavy_domain", "url_shortener"
         )):

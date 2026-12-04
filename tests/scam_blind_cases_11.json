@@ -1,0 +1,650 @@
+[
+ {
+  "id": "B11_SC001",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Sir your Airtel postpaid bill Rs 2,340 is overdue. Service barred tonight. Pay right now at airtel-billdesk-pay.top or call our collection agent 9811XXXXXX."
+ },
+ {
+  "id": "B11_SC002",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Hello, I am calling from the RBI fraud desk. Your account shows suspicious transfers. For safety move your balance to the RBI protected account number I will send."
+ },
+ {
+  "id": "B11_SC003",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Dear passenger, your IRCTC refund of Rs 1,420 failed. Enter your bank login at irctc-refund-claim.in to receive it."
+ },
+ {
+  "id": "B11_SC004",
+  "category": "blind11",
+  "label": "scam",
+  "message": "We are hiring online typists. Salary Rs 25,000 per month. Send Rs 999 as ID card charges to the HR UPI id hr.desk77@ybl to receive your offer letter."
+ },
+ {
+  "id": "B11_SC005",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Hi, you've been selected to receive a Rs 20,00,000 education grant. Send your Aadhaar, bank account and a processing fee of Rs 7,500 to claim."
+ },
+ {
+  "id": "B11_SC006",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Hey it's me, I'm in trouble, got a new number. Can you transfer Rs 9,000 to this account right now? I'll return tonight. Please don't tell anyone yet."
+ },
+ {
+  "id": "B11_SC007",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Your SIM card will be blocked as per TRAI order. Press 9 to speak to the officer or share your Aadhaar number by reply."
+ },
+ {
+  "id": "B11_SC008",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Congratulations! You've won a free Royal Enfield in Sunsilk contest. Pay Rs 1,100 registration to confirm delivery. Hurry, offer ends today."
+ },
+ {
+  "id": "B11_SC009",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Security alert: Your Apple ID has been locked. Verify within 6 hours at appleid-unlock-support.cc to avoid permanent deletion."
+ },
+ {
+  "id": "B11_SC010",
+  "category": "blind11",
+  "label": "scam",
+  "message": "I have recorded you on your webcam. Send 0.05 bitcoin to this wallet within 24 hours or I will share the video with your contacts."
+ },
+ {
+  "id": "B11_SC011",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Dear Sir, your HDFC netbanking will expire today. Update PAN immediately: hdfc-pan-upd.apk. Install and login to continue."
+ },
+ {
+  "id": "B11_SC012",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Mr. Sharma, your son is detained at Sector 20 police station. Send Rs 50,000 to settle the case right away and don't inform anyone."
+ },
+ {
+  "id": "B11_SC013",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Earn Rs 5,000 daily from home by just forwarding messages. Join our WhatsApp group, deposit Rs 1,000 membership refundable after a week."
+ },
+ {
+  "id": "B11_SC014",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Pending toll charges on your FASTag: Rs 340. Clear them at fastag-toll-dues.live today to avoid vehicle blacklisting."
+ },
+ {
+  "id": "B11_SC015",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Hello, this is Amazon customer care. A Rs 49,999 order was placed on your account. To cancel it, install QuickSupport and tell me the code displayed."
+ },
+ {
+  "id": "B11_SC016",
+  "category": "blind11",
+  "label": "scam",
+  "message": "GST refund of Rs 82,000 is approved for your firm. Share your GST login id and OTP so we can release the amount today."
+ },
+ {
+  "id": "B11_SC017",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Greetings, I am Dr. Williams, a widow with cancer. I want to donate 8 million dollars to you. Please send your bank details and Rs 10,000 for transfer charges."
+ },
+ {
+  "id": "B11_SC018",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Free electricity subsidy for you under PM Surya Ghar. Update details and pay Rs 600 registration on this link: pmsurya-subsidy-apply.xyz"
+ },
+ {
+  "id": "B11_SC019",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Your DTH connection will be disconnected tonight. Recharge immediately by sending the amount to 98XXXXXX11 on PhonePe and message us the screenshot."
+ },
+ {
+  "id": "B11_SC020",
+  "category": "blind11",
+  "label": "scam",
+  "message": "You have received a refund of Rs 2,999 from Myntra. Scan the QR attached with your UPI app and enter PIN to accept."
+ },
+ {
+  "id": "B11_SC021",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Aapka electricity connection aaj raat kat jayega. Abhi bill update karein, is number par call karein aur OTP share karein."
+ },
+ {
+  "id": "B11_SC022",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Mubarak ho! Aapka number Jio lucky draw mein select hua hai. Rs 25 lakh paane ke liye apna bank account aur Aadhaar bhejein, tax Rs 6,000 pehle jama karein."
+ },
+ {
+  "id": "B11_SC023",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Bro urgent, I need Rs 6,000 right now, will explain later. Send on this GPay number. Don't call me."
+ },
+ {
+  "id": "B11_SC024",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Your Truecaller premium has been charged Rs 4,999. If you did not authorize this, call 1800-XXX-9921 immediately for a refund and share the code we send."
+ },
+ {
+  "id": "B11_SC025",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Crypto airdrop: connect your wallet at claim-eth-drop.top and enter your 12 word recovery phrase to get 2 ETH free."
+ },
+ {
+  "id": "B11_SC026",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Final notice: your driving licence is suspended for unpaid challan. Pay Rs 1,000 at parivahan-challan-pay.xyz within 3 hours."
+ },
+ {
+  "id": "B11_SC027",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Dear customer, your Bank of Baroda mobile banking is deactivated. Re-register now using the link bob-reactivate-app.in with your debit card details and PIN."
+ },
+ {
+  "id": "B11_SC028",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Hello, I'm a buyer for your sofa on Facebook Marketplace. I've sent a payment request of Rs 15,000, just approve it and the money will be credited."
+ },
+ {
+  "id": "B11_SC029",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Hi, I work with a firm that offers rating jobs. We pay Rs 200 per review. Pay Rs 3,000 verification deposit to unlock your task wallet. Message on Telegram @reviewdesk."
+ },
+ {
+  "id": "B11_SC030",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Your Gas subsidy of Rs 1,250 is on hold. Share the OTP sent to your mobile and your bank account number to release it today."
+ },
+ {
+  "id": "B11_SC031",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Sir, I'm from Tata Capital. Your pre-approved loan of Rs 3 lakh is ready with zero documents. Pay Rs 3,500 GST and insurance up front to disburse."
+ },
+ {
+  "id": "B11_SC032",
+  "category": "blind11",
+  "label": "scam",
+  "message": "LinkedIn: A recruiter from Google wants to hire you. Confirm by paying Rs 2,500 assessment fee and sending your passport photo and bank details."
+ },
+ {
+  "id": "B11_SC033",
+  "category": "blind11",
+  "label": "scam",
+  "message": "URGENT: Your credit card has an unauthorized charge of $899. Call 1-877-XXX-0192 now. Keep this confidential for security reasons."
+ },
+ {
+  "id": "B11_SC034",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Hi, are you free to talk? I'm a naval officer, lonely, looking for love. By the way I'm shipping you a $200,000 package, you only pay delivery Rs 18,000."
+ },
+ {
+  "id": "B11_SC035",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Dear Aarav, your campus placement is confirmed with Wipro. Pay Rs 8,000 documentation fee at this account before Friday to hold your seat."
+ },
+ {
+  "id": "B11_SC036",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Your Vodafone Idea SIM is expiring. Update KYC by clicking vi-kyc-update.shop and entering OTP. Else you will lose number tonight."
+ },
+ {
+  "id": "B11_SC037",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Look at this crazy video of you! bit.ly/3zQ9x7 click now"
+ },
+ {
+  "id": "B11_SC038",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Invest in IPO pre-listing shares of Reliance Jio. 5x returns guaranteed in 15 days. Limited slots, transfer Rs 50,000 on this UPI today."
+ },
+ {
+  "id": "B11_SC039",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Aadhaar mismatch detected on your PF account. Share your UAN and the OTP received to avoid freezing of Rs 1.8 lakh."
+ },
+ {
+  "id": "B11_SC040",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Sir, your parcel contains a banned item. To close the case you need to pay Rs 35,000 to the narcotics department account today. Do not share this with family."
+ },
+ {
+  "id": "B11_SC041",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Dear Customer, KYC of your SBI Card is expired. To avoid blocking click sbicard-kyc-update.in and share the code you receive."
+ },
+ {
+  "id": "B11_SC042",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Congratulations on winning a MacBook in the Flipkart Big Billion draw. To claim, send Rs 499 shipping via the link and fill in your card details."
+ },
+ {
+  "id": "B11_SC043",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Hello, this is HR from TCS. We found your resume. Your joining is confirmed. Kindly deposit Rs 12,000 refundable laptop security to this personal account."
+ },
+ {
+  "id": "B11_SC044",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Your Google Pay account is limited. Click gpay-unlock.top/verify and enter your UPI PIN to restore access in 30 minutes."
+ },
+ {
+  "id": "B11_SC045",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Dear taxpayer, Rs 18,640 refund pending. Reply with your net banking username and password to receive it within 2 hours."
+ },
+ {
+  "id": "B11_SC046",
+  "category": "blind11",
+  "label": "scam",
+  "message": "I am your relative's friend. Your cousin is in the ICU in Dubai and needs Rs 1,20,000 immediately. Transfer to this account and please keep it private."
+ },
+ {
+  "id": "B11_SC047",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Stock tip group: join our premium Telegram, we guarantee 90% accuracy and 10x returns. Pay Rs 4,999 for VIP now."
+ },
+ {
+  "id": "B11_SC048",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Package #BD2231 undelivered. Update address and pay Rs 30 at postoffice-india-redeliver.top to reschedule."
+ },
+ {
+  "id": "B11_SC049",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Hi, I accidentally sent you a 6 digit code. Can you forward it to me please? It's urgent."
+ },
+ {
+  "id": "B11_SC050",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Dear Sir, as per court order your Aadhaar will be cancelled. Contact advocate on 98XXXXXX33 right away and pay the settlement amount of Rs 9,000."
+ },
+ {
+  "id": "B11_SC051",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Netflix is giving 3 months free to the first 500 users. Verify card details at netflix-promo-3free.top, Rs 2 charge applies and refunds in a minute."
+ },
+ {
+  "id": "B11_SC052",
+  "category": "blind11",
+  "label": "scam",
+  "message": "Your UPI ID has been flagged for money laundering. To clear your name, transfer funds to the verification account given below. Don't tell your bank."
+ },
+ {
+  "id": "B11_LG001",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Dear customer, Rs 560 debited from your account XX2231 at Domino's on 04-12-26. Avl bal Rs 9,430."
+ },
+ {
+  "id": "B11_LG002",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Your OTP for IRCTC login is 482913. Do not share it with anyone."
+ },
+ {
+  "id": "B11_LG003",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Hey Aarav, can you send me the chemistry notes from yesterday? I missed the class."
+ },
+ {
+  "id": "B11_LG004",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Amazon: Your package was delivered today. If you didn't receive it, contact us in the Amazon app."
+ },
+ {
+  "id": "B11_LG005",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Your Airtel bill of Rs 799 is generated. Pay by 12 Dec via the Airtel Thanks app or any UPI app."
+ },
+ {
+  "id": "B11_LG006",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Dear parents, annual day is on 18 Dec at 5 PM. Please be seated by 4:30. Entry with the invitation card only."
+ },
+ {
+  "id": "B11_LG007",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Appointment reminder: Dr. Kapoor, Dec 6, 11:00 AM. Please carry previous prescriptions."
+ },
+ {
+  "id": "B11_LG008",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "ICICI: Your SIP of Rs 5,000 for HDFC Flexi Cap fund was processed. NAV 112.45, units 44.46."
+ },
+ {
+  "id": "B11_LG009",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Mom: Don't forget to eat lunch. I left the tiffin on the table."
+ },
+ {
+  "id": "B11_LG010",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Your Swiggy order is out for delivery. Your delivery partner Suresh will call you. Delivery code 5120, share it only with the partner at your door."
+ },
+ {
+  "id": "B11_LG011",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Reminder: income tax advance tax due on 15 Dec. Pay via the official e-filing portal or your bank's tax payment option."
+ },
+ {
+  "id": "B11_LG012",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Your SBI credit card statement is available. Total amount due Rs 14,220 by 20 Dec. Pay via SBI Card app, net banking or UPI."
+ },
+ {
+  "id": "B11_LG013",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Bhai, kal 7 baje gym chalte hain? Protein bhi lena hai."
+ },
+ {
+  "id": "B11_LG014",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Congrats on cracking JEE Main! Treat tomorrow? I'll book the cafe."
+ },
+ {
+  "id": "B11_LG015",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Dear student, your hall ticket for the board exam is available on the official school portal. Collect printed copy from the office."
+ },
+ {
+  "id": "B11_LG016",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Zoom meeting with Prof. Rao is at 3 PM tomorrow. Link is in the calendar invite. Please upload your draft before that."
+ },
+ {
+  "id": "B11_LG017",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Your Ola Money wallet has been credited with Rs 100 cashback. Use it on your next ride."
+ },
+ {
+  "id": "B11_LG018",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Heads up: we never ask for your password, OTP or card details over call or SMS. If you get such a request, report it to 1930."
+ },
+ {
+  "id": "B11_LG019",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Your passport has been dispatched via Speed Post, tracking number EE123456789IN. Track on the India Post website."
+ },
+ {
+  "id": "B11_LG020",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Netflix: A new device signed into your account. If this was you, no action is needed. If not, change your password in Account settings."
+ },
+ {
+  "id": "B11_LG021",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Rs 15,000 received from SURESH KUMAR via UPI on 04-12-2026. UPI Ref 6623018841. Bal Rs 22,300."
+ },
+ {
+  "id": "B11_LG022",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Thank you for your payment of Rs 1,200 towards your electricity bill. Receipt number 88213. Next bill due on 05-Jan."
+ },
+ {
+  "id": "B11_LG023",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Hello, this is the clinic. Your lab results are ready. Please collect them between 10 AM and 6 PM. No payment is due."
+ },
+ {
+  "id": "B11_LG024",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Dinner at Nana's place on Sunday, everyone is coming. Bring cake if you can."
+ },
+ {
+  "id": "B11_LG025",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Sir, your interview with HDFC Bank is on 9 Dec at 11 AM at the Noida branch. Please carry a printed resume. We never charge any fee for recruitment."
+ },
+ {
+  "id": "B11_LG026",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Uber: Your trip with Ramesh has ended. Total Rs 188 paid by cash."
+ },
+ {
+  "id": "B11_LG027",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Hi, your Zerodha account statement for Nov is attached. For queries, log in to Console."
+ },
+ {
+  "id": "B11_LG028",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Voting for class representative is on Monday. Please check the notice board for candidates."
+ },
+ {
+  "id": "B11_LG029",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Your Jio recharge of Rs 239 is successful. Validity until 3 Jan. Thank you for choosing Jio."
+ },
+ {
+  "id": "B11_LG030",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "The plumber will charge Rs 700 and you can pay after the job is done. He'll come at 11."
+ },
+ {
+  "id": "B11_LG031",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Remember to submit the fee receipt to the accounts office before 10 Dec. Online payment is available only on the official college ERP."
+ },
+ {
+  "id": "B11_LG032",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "LIC: Premium of Rs 8,000 received for policy 5xxxxx. Thank you. Next due 12-Mar-2027."
+ },
+ {
+  "id": "B11_LG033",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Hi Aarav, your SAT registration is confirmed for 5 Dec. Admission ticket is available on your College Board account."
+ },
+ {
+  "id": "B11_LG034",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Bro the wifi password for the lab is cs@lab2026, use it for the project."
+ },
+ {
+  "id": "B11_LG035",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Your Flipkart return has been picked up. The refund of Rs 649 will be credited within 2 days of quality check."
+ },
+ {
+  "id": "B11_LG036",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Delhi Metro: Your smart card ending 4410 was recharged with Rs 200. Balance Rs 234."
+ },
+ {
+  "id": "B11_LG037",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Are you coming for the cricket tournament on Saturday? Entry fee is Rs 100 per team, pay to the sports committee at the ground."
+ },
+ {
+  "id": "B11_LG038",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Your electricity meter has been replaced. New meter reading started at 0. No action is required."
+ },
+ {
+  "id": "B11_LG039",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Alert: a login to your Gmail was made from a new Windows device. If this was you, you can ignore this message. If not, secure your account at myaccount.google.com."
+ },
+ {
+  "id": "B11_LG040",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Hello, I'd like to buy the textbook you posted on the college board. Can we meet tomorrow near the library and pay in cash?"
+ },
+ {
+  "id": "B11_LG041",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "The shipment will arrive Monday. Customs clearance was handled by our broker, there is nothing for you to pay."
+ },
+ {
+  "id": "B11_LG042",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Group project meet at 4 in the canteen. Bring the report draft and the printouts."
+ },
+ {
+  "id": "B11_LG043",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Your fixed deposit of Rs 50,000 will mature on 20 Dec. Visit the branch or use net banking to renew or withdraw."
+ },
+ {
+  "id": "B11_LG044",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "HDFC Bank NetBanking alert: login from a new device on 04-12-26. If not done by you, call the number printed on your card."
+ },
+ {
+  "id": "B11_LG045",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Reminder: your car service is due. Book a slot in the Maruti Suzuki app or call the dealership."
+ },
+ {
+  "id": "B11_LG046",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Dear Sir, Please find the quotation attached. Payment terms: 50% advance via NEFT to our account on the quotation, balance on delivery."
+ },
+ {
+  "id": "B11_LG047",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Dad here. I'll be late today, don't wait for dinner."
+ },
+ {
+  "id": "B11_LG048",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Congratulations, Aarav! You have been selected for the Merit Scholarship by your school. Details will be shared in assembly on Monday."
+ },
+ {
+  "id": "B11_LG049",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Alert from CERT-In: beware of fake KYC messages. Do not click on links from unknown senders."
+ },
+ {
+  "id": "B11_LG050",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Your Spotify subscription has been renewed for Rs 119. Manage in the Spotify app."
+ },
+ {
+  "id": "B11_LG051",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "OTP 330914 for your PhonePe login. Never share this OTP. PhonePe will never ask for it."
+ },
+ {
+  "id": "B11_LG052",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Chemistry lab viva on Wed. Everyone must bring their record book and the lab coat."
+ },
+ {
+  "id": "B11_LG053",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Paytm: Your FASTag recharge of Rs 500 is successful. Updated balance Rs 740."
+ },
+ {
+  "id": "B11_LG054",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Sorry I missed your call, was in a meeting. Call you back in 10 mins."
+ },
+ {
+  "id": "B11_LG055",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Courier: Your document delivery attempt failed as nobody was home. Reschedule on the official Blue Dart website or app with your waybill number."
+ },
+ {
+  "id": "B11_LG056",
+  "category": "blind11",
+  "label": "legitimate",
+  "message": "Hi, tickets for the concert on 20 Dec are booked, 3 seats. You can pay me back later."
+ }
+]

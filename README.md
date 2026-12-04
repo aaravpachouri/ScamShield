@@ -134,6 +134,10 @@ For a similar deployment, configure the frontend's `VITE_SCAMSHIELD_API_URL` to 
 
 Screenshot OCR on a hosted backend requires Tesseract to be installed in that runtime as well as the Python packages. Do not assume it is available just because text and URL analysis work.
 
+## 🔁 Self-training loop
+
+A nightly GitHub Actions job (`self-train`) evaluates the rules on every labelled set, records failure patterns, trains a small learned model, and opens a PR **only if** the candidate catches more scams on sets it never saw without adding a false positive. It never merges itself. Honest numbers (including frozen first-run accuracy on each fresh set) live in [`docs/STATUS.md`](docs/STATUS.md); the design is in [`docs/SELF_TRAINING.md`](docs/SELF_TRAINING.md). Sets are hand-written and small, so treat the numbers as engineering signals, not proof of real-world accuracy.
+
 ## 🧪 Testing and evaluation
 
 The repository includes a `tests/` directory with test/evaluation material. Before running any evaluation script, inspect its code and dependencies. Results depend on the test data, model, and scoring rules; they are not proof of real-world detection accuracy.

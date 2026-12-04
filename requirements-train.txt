@@ -1,0 +1,4 @@
+# Only needed by scripts/selftrain.py (training and evaluation). The app itself does not need these.
+scikit-learn==1.7.2
+scipy>=1.11
+numpy>=1.26

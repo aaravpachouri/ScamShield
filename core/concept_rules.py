@@ -120,6 +120,15 @@ CALL_FORWARD = re.compile(r"(?:\*|#)\s?(?:21|401|67|62|61|002)\s?\*?\s?\d{0,3}\*
 def _any(p: re.Pattern, t: str) -> bool:
     return p.search(t) is not None
 
+# Rules added after the first run on blind set 10 (see eval/manifest.json).
+TASK_EARN = re.compile(r"\b(?:complete|finish|do|perform)\b.{0,40}\btasks?\b|\b(?:for|per)\s+(?:each|every)\s+task\b|\bprepaid\s+tasks?\b|\bhiring\b.{0,30}\b(?:likers|raters|reviewers)\b", re.I)
+TASK_PAYOFF = re.compile(r"\b(?:earn|commission|returns?|profit|payout)\b", re.I)
+TASK_HOOK = re.compile(r"\b(?:telegram|whatsapp|deposit|prepaid|first\s+task|add\s+me|join\s+(?:our|my)\s+group)\b", re.I)
+GIFT_ABROAD = re.compile(r"\b(?:gift|parcel|package|consignment|box)\b.{0,60}\b(?:from\s+(?:uk|usa|us|london|dubai|canada|abroad|australia)|customs?)\b", re.I)
+GIFT_FEE = re.compile(r"\b(?:customs?\s+(?:duty|fee|charges?|clearance)|clearance\s+(?:fee|charges?)|duty)\b.{0,60}\b(?:you|paid\s+by|to\s+be\s+paid|needs?\s+to\s+be\s+paid|pay)\b|\b(?:you|pay)\b.{0,60}\bcustoms?\s+(?:duty|fee|charges?)\b", re.I)
+OTP_TO_STAFF = re.compile(r"\b(?:technician|executive|agent|officer|engineer|representative|our\s+team)\b.{0,40}\bneeds?\b.{0,25}\b(?:the\s+|your\s+)?(?:otp|code|pin)\b", re.I)
+LAWYER_WINDFALL = re.compile(r"\b(?:lawyer|barrister|attorney|solicitor|bank\s+manager|executor)\b.{0,100}\b(?:late|deceased|died|death)\b.{0,80}(?:\bmillion\b|\$\s?\d|\busd\b|inherit|\bestate\b|\bfunds?\b)", re.I)
+
 
 def concept_signals(text: str, full_text: str | None = None) -> List[Rule]:
     full = full_text or text
@@ -213,4 +222,12 @@ def concept_signals(text: str, full_text: str | None = None) -> List[Rule]:
         add("card_digits_request", 35, "The message asks for the digits on the back of your card. That is your CVV.")
     if _any(CALL_FORWARD, text):
         add("call_forwarding_code", 35, "Dialling a *401* or *21* code with a number forwards your calls and OTPs to the scammer.")
+    if _any(TASK_EARN, text) and _any(TASK_PAYOFF, text) and _any(TASK_HOOK, text):
+        add("task_commission_scam", 34, "Paid-for-simple-tasks offers that move you to Telegram/WhatsApp or ask for a deposit are a known job scam.")
+    if _any(GIFT_ABROAD, text) and _any(GIFT_FEE, text) and not official:
+        add("gift_customs_fee", 34, "A gift or parcel from abroad that needs you to pay customs duty first is an advance-fee scam.")
+    if _any(OTP_TO_STAFF, text) and "at your door" not in text:
+        add("otp_to_staff", 35, "The message says someone needs your OTP or code. Genuine staff never need it.")
+    if _any(LAWYER_WINDFALL, text):
+        add("inheritance_lawyer", 35, "A lawyer or banker offering a dead relative's money is a classic inheritance scam.")
     return out

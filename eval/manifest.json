@@ -1,0 +1,245 @@
+{
+ "about": "Status: tuned = failures were used to improve rules; fresh_heldout = never trained on or tuned against, used to report honest numbers. first_run is frozen once recorded.",
+ "sets": [
+  {
+   "file": "tests/scam_blind_cases_1.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 60,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_blind_cases_10.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 123,
+    "accuracy": 96.7,
+    "recall": 95.1,
+    "specificity": 98.4,
+    "fp": 1,
+    "fn": 3,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "first run (96.7%) measured before any fix; the 4 misses/FPs were then used to add rules, so Now is optimistic"
+  },
+  {
+   "file": "tests/scam_blind_cases_2.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 60,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_blind_cases_3.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 157,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_blind_cases_4.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 127,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_blind_cases_5.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 97,
+    "accuracy": 99.0,
+    "recall": 100.0,
+    "specificity": 97.9,
+    "fp": 1,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_blind_cases_6.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 95,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_blind_cases_7.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 75,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_blind_cases_8.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 55,
+    "accuracy": 98.2,
+    "recall": 100.0,
+    "specificity": 96.7,
+    "fp": 1,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_blind_cases_9.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 65,
+    "accuracy": 98.5,
+    "recall": 100.0,
+    "specificity": 97.8,
+    "fp": 1,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_holdout_cases.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 40,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_obfuscation_cases.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 161,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_robustness_cases.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 72,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_test_cases.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 100,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_unseen_cases.json",
+   "status": "tuned",
+   "first_run": {
+    "n": 100,
+    "accuracy": 100.0,
+    "recall": 100.0,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 0,
+    "date": "2026-12-04"
+   },
+   "kind": "hand-written",
+   "note": "legacy set; first run recorded at loop setup (rules had already been tuned on it)"
+  },
+  {
+   "file": "tests/scam_blind_cases_11.json",
+   "status": "fresh_heldout",
+   "kind": "hand-written",
+   "first_run": {
+    "n": 108,
+    "accuracy": 95.4,
+    "recall": 90.4,
+    "specificity": 100.0,
+    "fp": 0,
+    "fn": 5,
+    "date": "2026-12-04"
+   },
+   "note": "fresh hand-written blind set (written by the same assistant that tuned the rules, so not fully independent); never tuned against"
+  }
+ ]
+}
