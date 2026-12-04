@@ -209,6 +209,7 @@ BENIGN_CONTEXT = re.compile(
     r"|\b(?:share|send|give)\b.{0,40}\bpassword\b.{0,50}\b(?:password\s+manager|vault|1password|bitwarden)\b"
     r"|\b(?:password\s+manager|1password|bitwarden)\b"
     r"|\bpay\b.{0,30}\bto\s+the\s+(?:delivery\s+(?:person|boy|executive|partner)|plumber|electrician|driver)\b.{0,30}\bonly\s+after\s+(?:receiving|delivery|the\s+work)"
+    r"|\bpay\s+(?:in\s+)?cash\s+on\s+delivery\b.{0,40}\bto\s+the\s+delivery\s+(?:person|boy|executive|partner)\b(?:\s+only\s+against\s+(?:a\s+)?receipt)?"
     r"|\b(?:whatsapp\s+)?group\s+(?:link\s+)?password\b|\bpassword\s+for\s+the\s+(?:class\s+)?(?:whatsapp\s+)?group\b", re.I)
 
 

@@ -1,0 +1,66 @@
+name: self-train
+# Nightly loop: evaluate, find failure patterns, train a candidate model, and open a PR ONLY if the gate passes.
+# It never merges anything. A person reviews and merges.
+on:
+  schedule:
+    - cron: "37 21 * * *"   # about 03:07 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+concurrency:
+  group: self-train
+  cancel-in-progress: false
+jobs:
+  selftrain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt -r requirements-train.txt httpx pytest
+      - name: Evaluate, find failure patterns, train candidate, apply gate
+        run: python scripts/selftrain.py --write
+      - name: Tests must still pass with the candidate
+        run: python -m pytest -q
+      - name: Summary
+        run: |
+          cat docs/STATUS.md >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          cat eval/failure_report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: selftrain-report
+          path: |
+            docs/STATUS.md
+            eval/failure_report.md
+            eval/status.json
+      - name: Keep one issue with the current failure patterns
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q "^## Missed scams" eval/failure_report.md && [ "$(grep -c '^- `' eval/failure_report.md)" -gt 0 ]; then
+            gh label create selftrain-failures --color BFD4F2 --description "Auto: current ScamShield failure patterns" 2>/dev/null || true
+            n=$(gh issue list --label selftrain-failures --state open --json number --jq '.[0].number // empty')
+            if [ -n "$n" ]; then gh issue edit "$n" --body-file eval/failure_report.md
+            else gh issue create --title "Self-train: current failure patterns" --label selftrain-failures --body-file eval/failure_report.md; fi
+          fi
+      - name: Open a PR only if a new model passed the gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(cat eval/.publish)" = "1" ] && ! git diff --quiet -- core/model/learned_weights.json; then
+            branch="selftrain/$(date -u +%Y-%m-%d)"
+            git config user.name "scamshield-selftrain"
+            git config user.email "selftrain@users.noreply.github.com"
+            git checkout -b "$branch"
+            git add core/model/learned_weights.json docs/STATUS.md eval/status.json eval/badge.json eval/manifest.json eval/failure_report.md
+            git commit -m "Self-train: new learned model passed the gate"
+            git push origin "$branch"
+            gh pr create --base main --head "$branch" --title "Self-train: new learned model (gate passed)" --body-file docs/STATUS.md
+          else
+            echo "No new model passed the gate. Nothing to open."
+          fi
