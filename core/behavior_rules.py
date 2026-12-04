@@ -15,8 +15,9 @@ from typing import List, Tuple
 Rule = Tuple[str, int, str]
 
 _AMT = r"(?:rs\.?|inr|₹|\$|usd)\s*[\d,]+"
-_GIVE = (r"(?:tell|say|forward|read(?:\s+out)?|share|send|give|provide|enter|submit|confirm|reply\s+with|"
-         r"bhej(?:o|\s+do)?|batao|bata\s+do|dedo|de\s+do|share\s+karo)")
+_GIVE = (r"(?:tell|say|forward|read(?:\s+out)?|share|sharing|send|give|provide|providing|enter|entering|submit|submitting|confirm|"
+         r"reply(?:ing)?(?:\s+to\s+this\s+(?:message|email|sms|mail))?\s+with|e-?mail|upload|"
+         r"bhej(?:o|\s+do|ein|iye)?|batao|bata\s+do|batayein|bataiye|dedo|de\s+do|dijiye|dein|daal(?:ein|o|iye)|dalein|bataen|share\s+kar(?:o|ein|iye)|bharein|bhariye)")
 
 _SECRET_OBJ = (
     r"(?:otp|one[- ]time\s+password|(?:\d|six|four)[- ]?(?:digit\s+)?(?:verification\s+|security\s+)?code"
@@ -29,22 +30,26 @@ _SECRET_OBJ = (
 SENSITIVE_REQUEST = re.compile(
     r"\b" + _GIVE + r"\b.{0,70}\b" + _SECRET_OBJ, re.I)
 SENSITIVE_REQUEST_REV = re.compile(
-    r"\b" + _SECRET_OBJ + r"\b.{0,40}\b(?:bhej|batao|bata\s+do|dedo|share\s+karo|enter\s+kar\w*|dalo)", re.I)
+    r"\b" + _SECRET_OBJ + r"\b.{0,40}\b(?:bhej\w*|batao|bata\s+do|batayein|bataiye|bataen|dedo|dijiye|daal\w*|dalein|share\s+kar\w*|enter\s+kar\w*|dalo|bata\s+de\w*|bata\s+dena)", re.I)
+SECRET_VIA_CHANNEL = re.compile(
+    r"\b(?:sending|share|sharing|send)\b.{0,40}\b(?:password|otp|pin|cvv|uan)\b.{0,40}\b(?:whatsapp|sms|message|email|mail|call)\b", re.I)
 SIGNIN_WITH_SECRET = re.compile(
     r"\b(?:sign\s*in|log\s*in|login)\s+(?:with|using)\s+your\s+(?:\w+\s+)?(?:password|credentials)\b", re.I)
 CARD_PHOTO = re.compile(r"\bphoto\s+of\s+your\s+(?:debit|credit|atm)\s+card\b", re.I)
 
 REMOTE_ACCESS = re.compile(
     r"\b(?:control|access)\s+your\s+(?:phone|device|computer|mobile)\b|"
-    r"\binstall\b.{0,30}\b(?:support|security|helper|verification|cancel\w*|refund)\s+app\b|"
+    r"\b(?:allow|give|grant)\s+(?:me\s+)?(?:remote\s+)?(?:access|control)\b.{0,40}\b(?:computer|phone|device|pc|laptop|anydesk|teamviewer|remote)\b|"
+    r"\bremote\s+access\b.{0,40}\b(?:anydesk|teamviewer|quick\s*support)\b|\b(?:anydesk|teamviewer|quick\s*support)\b.{0,60}\b(?:allow|give|tell|share|read|id|code|number)\b|"
+    r"\b(?:install|download)\b.{0,40}\b(?:support|security|helper|verification|cancel\w*|refund|protection)\s+(?:app|tool|software|application|apk)\b|"
     r"\b(?:install\w*|download\w*|open|start|enable|turn\s+on|on\s+karo)\b.{0,60}\b(?:anydesk|teamviewer|quick\s*support|"
     r"screen[- ]?shar\w*|remote\s+(?:support|access|desktop)|\.apk|apk\b|rustdesk|airdroid)", re.I)
 SCREEN_SHARE_ASK = re.compile(
     r"\b(?:share|show)\s+(?:your\s+)?screen\b|\bscreen[- ]?shar(?:e|ing)\s+(?:on|karo|app)\b|\bscreen\s+sharing\s+on\b", re.I)
 DISABLE_PROTECT = re.compile(r"\bdisable\s+(?:play\s+protect|antivirus|security)\b", re.I)
 
-FEE_VERB = r"(?:pay|deposit|transfer|send|bhej(?:o|\s+do)?|settle|clear)"
-FEE_NOUN = (r"(?:licen[cs]e|membership|subscription|activation|security\s+deposit|deposit|charges?|tax(?:\s+amount)?|duty|gst|kit|insurance|"
+FEE_VERB = r"(?:pay|(?:after|upon|on|before|against|with|requires?)\s+payment\s+of|deposit|transfer|send|bhej(?:o|\s+do|ein|iye)?|settle|clear|jama\s+kar(?:ein|o))"
+FEE_NOUN = (r"(?:token(?:\s+amount)?|advance|booking(?:\s+amount)?|stamp\s+duty|storage|handling|packers?|transport|licen[cs]e|membership|subscription|activation|security\s+deposit|deposit|charges?|tax(?:\s+amount)?|duty|gst|kit|insurance|"
             r"fee|penalty|shipping|customs|clearance|registration|processing|verification|training)")
 PROMISE = (r"(?:begin|join|joining|receive|claim|release|unlock|disburs\w*|credited|offer\s+letter|appointment\s+letter|"
            r"start|first\s+task|gift|reward|refund|prize|loan|amount|money|returned|payout|winnings|"
@@ -69,24 +74,28 @@ CUSTOMS_DUTY = re.compile(r"\b(?:customs|duty)\b.{0,60}\b(?:pay|clear|card)\b|\b
 
 AUTHORITY = re.compile(
     r"\b(?:court\s+case|case\s+against|cbi|fbi|interpol|ed\s+officer|narcotics|cyber\s+(?:cell|crime\s+(?:branch|police))|police\s+(?:officer|station)|"
-    r"customs\s+officer|digital\s+arrest|arrest(?:ed)?|warrant)\b", re.I)
+    r"customs\s+officer|digital\s+arrest|arrest(?:ed)?|warrant|cyber\s+police|(?:delhi|mumbai|noida|ghaziabad|traffic)\s+police|(?:parcel|package|courier)\b.{0,60}\b(?:drugs|passports?|contraband|illegal\s+items?))\b", re.I)
 SAFE_ACCOUNT = re.compile(
     r"\b(?:safe|secure|rbi|escrow|verification)\s+account\b.{0,80}\b(?:transfer|move|send|deposit)\b"
     r"|\b(?:transfer|move|send|deposit)\b.{0,80}\b(?:safe|secure|rbi)\s+account\b", re.I)
 VIDEO_HOLD = re.compile(r"\b(?:stay|remain)\s+on\s+(?:the\s+)?(?:video\s+)?(?:call|line)\b", re.I)
 SECRECY = re.compile(
-    r"\b(?:do\s*n[o']?t|don'?t|dont|never)\s+(?:tell|call|inform|discuss|contact|talk)\b.{0,40}"
+    r"\b(?:do\s*n[o']?t|don'?t|dont|never)\s+(?:tell|call|inform|discuss|contact|talk|mention|disclose|let)\b.{0,40}"
+    r"|\bstrictly\s+confidential\b|\b(?:confidential|secret)\s+until\b"
     r"|\bkeep\s+(?:this|it)\s+(?:between\s+us|secret|confidential|quiet)\b|\bcall\s+mat\s+karna\b|\bkisi\s+ko\s+mat\b", re.I)
 
 GIFT_CARD = re.compile(r"\b(?:gift\s+cards?|google\s+play\s+(?:cards?|codes?)|itunes\s+cards?|steam\s+cards?)\b", re.I)
-GIFT_CARD_ACTION = re.compile(r"\b(?:buy|purchase|send|share)\b.{0,60}\b(?:gift\s+cards?|play\s+cards?|(?:gift|play|recharge|voucher)\s+codes?)\b", re.I)
-WIRE_SECRECY = re.compile(r"\b(?:process|make|send|initiate)\b.{0,30}\b(?:wire|transfer|payment)\b.{0,100}\b(?:confidential|secret|do\s+not\s+discuss)\b", re.I)
+GIFT_CARD_ACTION = re.compile(r"\b(?:buy|purchase|send|share|pick\s+up|get|grab|need|want|order)\b.{0,60}\b(?:gift\s+cards?|play\s+cards?|(?:gift|play|recharge|voucher)\s+codes?)\b", re.I)
+WIRE_SECRECY = re.compile(r"\b(?:process|make|send|initiate|need|require|want|release|arrange)\b.{0,30}\b(?:wire|transfer|payment)\b.{0,100}\b(?:confidential|secret|do\s+not\s+discuss)\b", re.I)
 
 LOTTERY = re.compile(r"\b(?:lucky\s+(?:winner|draw)|lottery|kbc|lucky\s+draw|you\s+(?:have\s+)?won)\b", re.I)
 LOTTERY_ASK = re.compile(r"\b(?:pay|deposit|contact|whatsapp|send|claim)\b", re.I)
 
 EARN_TASK = re.compile(
-    r"\bearn\b.{0,15}" + _AMT + r".{0,25}\b(?:per\s+day|daily|a\s+day|weekly)\b"
+    r"\bearn\b.{0,15}" + _AMT + r"(?:\s*(?:-|to)\s*[\d,]+)?.{0,25}\b(?:per\s+day|per\s+hour|an\s+hour|daily|a\s+day|weekly)\b"
+    r"|\b(?:withdraw\w*|commission|earnings?)\b.{0,80}\b(?:must\s+)?(?:first\s+)?(?:recharge|deposit|pay|upgrade)\b.{0,30}" + _AMT +
+    r"|\bprepaid\s+task\b|\bearn\b.{0,25}\b(?:for|per)\s+(?:each|every)\s+(?:task|video|like|review)\b"
+    r"|\b(?:deposit|recharge|pay)\b.{0,40}\bunlock\b.{0,40}\b(?:tasks?|higher|level)\b|\b(?:upgrade|unlock)\s+(?:your\s+)?(?:account|level|tasks?)\b.{0,60}\b(?:deposit|recharge|pay)"
     r"|\b(?:like|rate|review)\s+(?:youtube\s+)?(?:videos?|products?|reels?)\b.{0,60}\bearn\b"
     r"|\bearn\b.{0,60}\b(?:like|liking|rating|reviewing)\s+(?:youtube\s+)?(?:videos?|products?)\b", re.I)
 
@@ -102,13 +111,15 @@ LOAN_NO_CHECK = re.compile(r"\b(?:zero|no)\s+(?:cibil|credit)\s+(?:check|score)\
 
 EXTORTION = re.compile(
     r"\b(?:recorded|have)\b.{0,30}\b(?:your\s+)?(?:video|photos?|pictures?)\b.{0,100}\b(?:send|pay|transfer)\b.{0,60}\b(?:or|otherwise)\b"
-    r"|\b(?:share|send|leak|post)\b.{0,40}\b(?:with\s+all\s+your\s+contacts|to\s+your\s+contacts|on\s+social\s+media)\b", re.I)
+    r"|\b(?:share|send|leak|post)\b.{0,40}\b(?:with\s+all\s+your\s+contacts|to\s+your\s+contacts|on\s+social\s+media)\b"
+    r"|\b(?:call|message|inform|contact|text)\s+(?:all\s+)?your\s+(?:contacts|family|relatives|colleagues|friends)\b.{0,80}\b(?:pay|today|unless|if\s+you\s+don)"
+    r"|\bwe\s+have\s+your\s+contact\s+list\b", re.I)
 
 SIM_BLOCK = re.compile(
     r"\b(?:sim|number|connection|mobile\s+number|electricity|power|gas|broadband|wallet|account|card)\b.{0,70}"
     r"\b(?:will\s+be|is\s+being|ho\s+jayega|kat\s+jayega|band\s+ho|block\w*|deactivat\w+|disconnect\w*|suspend\w*|freeze|frozen|removed)\b", re.I)
 HINGLISH_THREAT = re.compile(
-    r"\b(?:warna|varna|nahi\s+to|nahin\s+to)\b.{0,50}\b(?:band|block|freeze|kat|access|account|arrest)\b"
+    r"\b(?:warna|varna|nahi\s+to|nahin\s+to)\b.{0,50}\b(?:band|block|freeze|kat|access|account|arrest|fine|penalty|jurmana|jail)\b"
     r"|\b(?:band|block|freeze|kat)\s+(?:ho\s+)?(?:jayega|jayegi|hone\s+wala|hone\s+wali|ho\s+jaega)\b", re.I)
 TIME_PRESSURE = re.compile(
     r"\b(?:today|tonight|aaj|abhi|turant|jaldi|immediately|within\s+\d+\s*(?:minutes?|hours?)|in\s+\d+\s*(?:minutes?|hours?)|24\s+hours|expir\w+)\b", re.I)
@@ -125,8 +136,10 @@ COLLECT_ACCEPT = re.compile(
     r"\b(?:send|scan)\b.{0,30}\bcollect\s+request\b.{0,60}\b(?:approve|accept)\b|"
     r"\b(?:accept|approve)\b.{0,30}\b(?:collect|payment)\s+request\b.{0,100}\b(?:money|reach|receive|wapas|refund|send\s+back|return|back)\b", re.I)
 
+_TLDS = (r"com|in|net|org|co|xyz|top|cc|icu|club|work|link|buzz|click|live|site|online|info|cfd|sbs|shop|vip|rest|"
+         r"app|me|io|biz|store|tech|fun|pro|cyou|ink|today|help|support|apk|pw|tk|ml|ga|cf|gq")
 SIGNIN_URL_THREAT = re.compile(
-    r"\b(?:sign\s*in|log\s*in|verify|update|restore|renew)\b.{0,25}(?:https?://\S+)", re.I)
+    r"\b(?:sign\s*in|log\s*in|login|verify|update|restore|renew|appeal|submit|confirm)\b.{0,40}(?:https?://\S+|\b[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:" + _TLDS + r")\b)", re.I)
 THREAT_WORD = re.compile(r"\b(?:disabled|blocked|suspend\w*|expire\w*|deactivat\w+|restricted|closed|removed|lose)\b", re.I)
 ILLEGAL_ACTIVITY = re.compile(r"\b(?:illegal\s+activity|illegal\s+activities|money\s+laundering)\b.{0,120}\b(?:disconnect\w*|block\w*|arrest\w*|suspend\w*|press\s+1)\b", re.I)
 SUSPICIOUS_TLD = re.compile(
@@ -139,8 +152,85 @@ OFFICIAL_HOST = re.compile(
     r"netflix\.com|amazon\.in|amazon\.com|flipkart\.com|jio\.com|airtel\.in|indiapost\.gov\.in|instagram\.com|facebook\.com|"
     r"microsoft\.com|apple\.com|incometax\.gov\.in|epfindia\.gov\.in|parivahan\.gov\.in)(?:[/:?\s]|$)", re.I)
 LINK_ACTION = re.compile(
-    r"\b(?:update|verify|sign\s*in|log\s*in|login|pay|appeal|billing|download|claim|restore|confirm|complete|renew|track|re-?delivery|offer)\b", re.I)
+    r"\b(?:update|verify|sign\s*in|log\s*in|login|pay|appeal|billing|download|claim|restore|confirm|complete|renew|track|re-?delivery|offer|"
+    r"redeem|submit|reactivate|unlock|click|open|visit|apply|redelivery|reschedule|register|install|link)\b", re.I)
 URL_ANY = re.compile(r"https?://[^\s]+", re.I)
+
+# Bare domains such as "fastag-kyc-update.top/verify" count as links too.
+LINK_ANY = re.compile(
+    r"(?:https?://|www\.)[^\s<>\"')]+|(?<![\w@.-])(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+(?:" + _TLDS + r")\b(?:/[^\s<>\"')]*)?", re.I)
+HYPHEN_PHISH = re.compile(
+    r"(?:^|[-.])(?:update|verify|verification|login|secure|security|support|kyc|refund|claim|reward\w*|redeem|appeal|reactivate|unlock|"
+    r"payment|billing|recovery|helpdesk|renewal|renew|restore|mailbox|storage|customs|redeliver\w*|fine|challan|echallan|subsidy|netbanking|copyright|winner|gift|survey|voucher)(?=[-.])", re.I)
+GENERIC_OFFICIAL = re.compile(r"\.(?:gov\.in|nic\.in|ac\.in|edu\.in|edu|gov)(?:[/:?\s]|$)", re.I)
+BRAND_TOKENS = re.compile(
+    r"(?:^|[-.])(?:sbi|hdfc|icici|axis|paytm|phonepe|google|gpay|netflix|amazon|flipkart|jio|airtel|indiapost|insta(?:gram)?|"
+    r"facebook|microsoft|apple|echallan|kyc|epfo|incometax|income-?tax|fastag|parivahan|uidai|aadhaar|pan-|usps|dhl|fedex|bluedart|"
+    r"paypal|paypa1|coinbase|binance|whatsapp|telegram|bharatgas|indane|hpcl|lic|gst|rbi|bank|barclays|bob\b|pnb|canara|kotak)", re.I)
+OFFICIAL_BARE = re.compile(
+    r"^(?:[a-z0-9-]+\.)*(?:sbi\.co\.in|hdfcbank\.com|icicibank\.com|axisbank\.com|paytm\.com|phonepe\.com|google\.com|"
+    r"netflix\.com|amazon\.in|amazon\.com|flipkart\.com|jio\.com|airtel\.in|instagram\.com|facebook\.com|"
+    r"microsoft\.com|apple\.com|incometax\.gov\.in|rbi\.org\.in|licindia\.in|bsnl\.co\.in|kotak\.com|"
+    r"bajajfinserv\.in|paypal\.com|whatsapp\.com|telegram\.org|usps\.com|dhl\.com|fedex\.com|bluedart\.com|delhivery\.com|"
+    r"coinbase\.com|binance\.com)$", re.I)
+CHEAP_TLD = re.compile(r"\.(?:xyz|top|cc|icu|club|work|link|buzz|click|live|site|online|info|cfd|sbs|shop|vip|rest|cyou|ink|fun|apk|pw|tk|ml|ga|cf|gq)$", re.I)
+
+
+def _host(link: str) -> str:
+    link = re.sub(r"^(?:https?://)", "", link, flags=re.I)
+    return re.split(r"[/:?#\s]", link, 1)[0].lower().removeprefix("www.")
+
+
+def _links(text: str) -> List[str]:
+    return [m.group(0).rstrip(".,!?;:") for m in LINK_ANY.finditer(text)]
+
+
+def _suspicious_link(link: str):
+    """Return (brandish, cheap_tld) for a non-official link, or None for an official one."""
+    host = _host(link)
+    if not host or OFFICIAL_BARE.match(host) or GENERIC_OFFICIAL.search(host + " "):
+        return None
+    brandish = bool(BRAND_TOKENS.search(host)) or bool(HYPHEN_PHISH.search(host))
+    return brandish, bool(CHEAP_TLD.search(host))
+
+
+# Short, benign hand-overs: a one-time code the sender already shows (ride/delivery OTPs) and
+# ordinary device or group passwords. These are not requests for a secret.
+BENIGN_CONTEXT = re.compile(
+    r"\b(?:otp|code|pin)\s*(?:is\s*)?\d{3,8}\s+(?:batayein|batao|bataiye|bataen|share\s+kar\w*|dein|dijiye)\b"
+    r"|\b(?:share|sharing|give|giving|tell|say)\s+(?:the\s+)?(?:your\s+)?(?:\d[- ]digit\s+)?(?:ride\s+|delivery\s+)?(?:otp|code|pin)\s*(?:is\s*)?\d{3,8}\b"
+    r"|\b(?:share|give|tell|say|batayein|batao)\b.{0,30}\b(?:otp|code)\b.{0,25}\bwith\s+(?:your\s+|the\s+)?(?:delivery|captain|driver|rider|technician|agent|partner)\b.{0,30}"
+    r"|\b(?:wi-?fi|router|hotspot)\s+password\b|\bpassword\s+(?:of|for)\s+(?:the\s+)?(?:wi-?fi|lab|router|hotspot|group|class|whatsapp|projector)\b"
+    r"|\b(?:log\s*in|login|sign\s+in)\s+(?:with|using)\s+your\s+(?:office|company|work|college|school|student|employee)\s+(?:credentials|password|id)\b"
+    r"|\b(?:otp|code)\s+(?:from|of)\s+the\s+(?:delivery|courier|driver|cab)\b"
+    r"|\b(?:bank\s+transfer\s+|bank\s+|account\s+)?details\s+(?:mentioned|given|provided|listed|shown)\s+(?:on|in)\s+(?:it|the\s+(?:invoice|email|mail|bill|letter))\b"
+    r"|\b(?:listed|mentioned|given|published|available)\s+(?:on|at|in)\s+the\s+official\s+[\w ]{0,25}(?:website|site|portal|app)\b"
+    r"|\btell\s+(?:him|her|them)\s+the\s+(?:otp|code)\s+when\s+(?:he|she|they)\s+ask\w*"
+    r"|\b(?:share|send|give)\b.{0,40}\bpassword\b.{0,50}\b(?:password\s+manager|vault|1password|bitwarden)\b"
+    r"|\b(?:password\s+manager|1password|bitwarden)\b"
+    r"|\bpay\b.{0,30}\bto\s+the\s+(?:delivery\s+(?:person|boy|executive|partner)|plumber|electrician|driver)\b.{0,30}\bonly\s+after\s+(?:receiving|delivery|the\s+work)"
+    r"|\b(?:whatsapp\s+)?group\s+(?:link\s+)?password\b|\bpassword\s+for\s+the\s+(?:class\s+)?(?:whatsapp\s+)?group\b", re.I)
+
+
+def neutralize_benign(text: str) -> str:
+    return BENIGN_CONTEXT.sub(" ", text)
+
+
+DONT_REPLY = re.compile(r"\b(?:do\s*n[o']?t|don'?t)\s+(?:reply|respond|forward)\b.{0,40}\b(?:old|previous|earlier|email)|\bcall\s+me\s+only\b", re.I)
+CODE_BACK = re.compile(
+    r"\b(?:accidentally|by\s+mistake|galti\s+se|mistakenly|wrongly)\b.{0,80}\b(?:code|otp)\b.{0,80}\b(?:send|forward|share|return|read)\b.{0,15}\b(?:back|it|again|me)\b"
+    r"|\b(?:code|otp)\b.{0,40}\b(?:by\s+mistake|accidentally)\b.{0,60}\b(?:send|forward|share)\b", re.I)
+JOB_FEE = re.compile(
+    r"\b(?:deposit|fee)\s+(?:of\s+)?(?:rs\.?\s*)?[\d,]{3,}\b.{0,40}\b(?:activate|unlock|start|confirm|verify|reviewer|account|slot)\b"
+    r"|\b(?:deposit|fee)\b.{0,15}" + _AMT + r".{0,40}\b(?:activate|unlock|start|confirm|verify|reviewer|account|slot)\b"
+    r"|\b(?:initial|activation)\s+(?:deposit|fee)\b"
+    r"|\b(?:registration|joining|training|security|processing|onboarding|refundable)\b.{0,30}\b(?:fee|deposit|charges?|kit)\b.{0,30}" + _AMT +
+    r"|" + _AMT + r".{0,30}\b(?:registration|joining|training|onboarding|id\s+card|work\s+kit|kit|security)\b.{0,20}\b(?:fee|deposit|charges?|amount)?\b", re.I)
+JOB_CONTEXT = re.compile(r"\b(?:job|hiring|hr\b|selected|shortlisted|work\s+from\s+home|part[- ]time|tasks?|offer\s+letter|joining\s+letter|delivery\s+partner|recruit\w*)\b", re.I)
+BANK_CHANGE_PAY = re.compile(
+    r"\b(?:bank(?:ing)?\s+(?:account|details)|account\s+details)\b.{0,40}\b(?:(?:has|have)\s+(?:been\s+)?(?:changed|updated)|updated|changed|new)\b.{0,100}\b(?:pay|use|transfer|send|payment|beneficiary|attached)\b"
+    r"|\b(?:bank\s+account|account\s+details|bank\s+details)\b.{0,40}\b(?:has\s+changed|have\s+changed|changed|new)\b.{0,100}\b(?:pay|transfer|send|payment|attached)\b"
+    r"|\b(?:pay|transfer|send|use)\b.{0,50}\bnew\s+(?:bank\s+)?(?:account|iban)\b|\bbank\s+(?:has|have)\s+changed\b", re.I)
 
 
 def _any(pattern: re.Pattern, text: str) -> bool:
@@ -150,9 +240,11 @@ def _any(pattern: re.Pattern, text: str) -> bool:
 _AWARE_SENTENCE = re.compile(
     r"^(?:.*\b(?:scammers?|fraudsters?|awareness|beware|be\s+careful|be\s+cautious|warning)\b.*"
     r"|\s*(?:please\s+)?(?:do\s*n[o']?t|don'?t|never|avoid|decline)\b.*"
-    r"|.*\b(?:will|would)\s+never\s+ask\b.*|.*\bdo\s+not\s+share\b.*"
+    r"|^\s*(?:always|make\s+sure|ensure|remember\s+to|check)\b.*|.*\b(?:will|would)\s+never\s+ask\b.*|.*\bdo\s+not\s+share\b.*"
     r"|.*\b(?:does|do)\s+not\s+guarantee\b.*|.*\bsubject\s+to\s+market\s+risks?\b.*"
-    r"|.*\b(?:learn\s+how\s+to|how\s+to\s+(?:spot|identify|recogni[sz]e)|tips?\s+to\s+(?:spot|avoid))\b.*)$", re.I)
+    r"|.*\b(?:learn\s+how\s+to|how\s+to\s+(?:spot|identify|recogni[sz]e)|tips?\s+to\s+(?:spot|avoid))\b.*"
+    r"|(?!.*\b(?:not|no|isn'?t)\s+(?:a\s+)?scam)(?=.*\b(?:scams?|fraudsters?|phishing)\b)(?!.*\b(?:pay|send|transfer)\b.{0,30}" + _AMT + r").*"
+    r"|.*\b(?:is|are)\s+(?:a\s+)?scams?\b.*|^\s*(?:security\s+)?tip\b.*|.*\b(?:pretending\s+to\s+be|impersonat\w+|fraudulent)\b.*|.*\bif\s+(?:someone|anyone|a\s+caller|a\s+stranger)\s+asks\b.*)$", re.I)
 
 
 def _drop_awareness_sentences(text: str) -> str:
@@ -170,7 +262,8 @@ def behaviour_signals(text: str) -> List[Rule]:
     def add(name: str, points: int, reason: str) -> None:
         out.append((name, points, reason))
 
-    secret = _any(SENSITIVE_REQUEST, text) or _any(SENSITIVE_REQUEST_REV, text) or _any(CARD_PHOTO, text)
+    secret = (_any(SENSITIVE_REQUEST, text) or _any(SENSITIVE_REQUEST_REV, text) or _any(CARD_PHOTO, text)
+              or _any(SECRET_VIA_CHANNEL, text))
     if secret:
         add("sensitive_data_request", 35,
             "The message asks you to hand over a code, PIN, password, card or identity detail.")
@@ -178,10 +271,12 @@ def behaviour_signals(text: str) -> List[Rule]:
         add("credential_signin_request", 35, "The message asks you to sign in with your password or credentials through a message.")
     if _any(ILLEGAL_ACTIVITY, text):
         add("authority_impersonation_telecom", 35, "The message claims illegal activity on your number or account and threatens a cut-off. Regulators do not do this by message.")
-    for _u in URL_ANY.findall(text):
-        if not _any(OFFICIAL_HOST, _u + " ") and _any(SIGNIN_URL_THREAT, text) and _any(THREAT_WORD, text):
-            add("signin_link_with_threat", 30, "The message pushes you to sign in or verify at an unfamiliar link, with a threat of losing access.")
-            break
+    if _any(SIGNIN_URL_THREAT, text) and _any(THREAT_WORD, text):
+        for _u in _links(text):
+            _v = _suspicious_link(_u)
+            if _v is not None and (_v[0] or _v[1]):
+                add("signin_link_with_threat", 30, "The message pushes you to sign in or verify at an unfamiliar link, with a threat of losing access.")
+                break
     if _any(REMOTE_ACCESS, text) or _any(SCREEN_SHARE_ASK, text) or _any(DISABLE_PROTECT, text):
         add("remote_access_or_app_install", 35,
             "The message asks you to install an app, enable remote access, or share your screen. Scammers use this to take over devices and bank apps.")
@@ -198,7 +293,8 @@ def behaviour_signals(text: str) -> List[Rule]:
         add("authority_impersonation", 35,
             "The message uses police, agency or arrest language to scare you. Real agencies do not demand money or secrecy by message or call.")
     if _any(SECRECY, full_text) and (_any(GIFT_CARD, text) or _any(WIRE_SECRECY, text) or "upi" in text
-                                or "send money" in text or "paise" in text or "send" in text or "wire" in text):
+                                or "send money" in text or "paise" in text or "send" in text or "wire" in text
+                                or "payment" in text or "transfer" in text or "beneficiary" in text):
         add("secrecy_with_payment", 30,
             "The message asks you to keep a payment request secret or avoid verifying it by calling.")
     if _any(GIFT_CARD_ACTION, text):
@@ -233,14 +329,23 @@ def behaviour_signals(text: str) -> List[Rule]:
         add("hinglish_threat", 20, "The message threatens to block or close your access unless you comply.")
 
     # Links: a brand name in a domain that is not that brand's, or a cheap TLD, plus an action.
-    for url in URL_ANY.findall(text):
-        official = _any(OFFICIAL_HOST, url + " ")
-        if official:
+    for url in _links(text):
+        verdict = _suspicious_link(url)
+        if verdict is None:
             continue
-        brand = _any(BRAND_IN_HOST, url + " ")
-        tld = _any(SUSPICIOUS_TLD, url + " ")
+        brand, tld = verdict
         if (brand or tld) and _any(LINK_ACTION, text):
             add("lookalike_or_cheap_domain_link", 30 if brand and tld else 25,
                 "The link uses a look-alike or low-cost domain and asks you to act on it.")
             break
+
+    # Accidental-code trick: "I sent you a code by mistake, send it back".
+    if _any(CODE_BACK, text):
+        add("code_back_trick", 35, "The message asks you to send back a verification code 'sent by mistake'. That code lets the sender take over an account.")
+    # Pay-to-work: a fee, deposit or kit price for a job or tasks.
+    if _any(JOB_FEE, text) and _any(JOB_CONTEXT, text):
+        add("job_fee_demand", 32, "The message asks for a registration fee or deposit for a job or tasks. Real employers do not charge to hire you.")
+    # Invoice/bank change pushed with secrecy.
+    if _any(BANK_CHANGE_PAY, text) and (_any(SECRECY, full_text) or _any(DONT_REPLY, full_text)):
+        add("payment_redirect_secrecy", 35, "The message redirects a payment to new account details and asks you not to discuss it. This is a common business-email fraud.")
     return out

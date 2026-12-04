@@ -1,0 +1,968 @@
+[
+ {
+  "id": "OB_01_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Y​o​ur​ SBI​ ac​co​u​nt w​i​ll be bl​oc​k​e​d​ to​day. Sh​a​r​e th​e OT​P yo​u rece​iv​ed t​o v​erify​ your KYC im​media​tel​y."
+ },
+ {
+  "id": "OB_01_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Yоur SBI асcount will bе blосked today. Shаrе thе OTP you rесеivеd tо vеrify yоur KYC іmmеdiately."
+ },
+ {
+  "id": "OB_01_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｙｏｕｒ ＳＢI ａccoｕｎｔ ｗｉｌl bｅ ｂlｏｃked ｔｏdａy. Ｓｈarｅ ｔｈe OＴP yｏｕ ｒｅｃeｉｖeｄ to ｖｅｒｉｆｙ ｙｏuｒ ＫＹC ｉmｍｅｄｉａｔｅlｙ．"
+ },
+ {
+  "id": "OB_01_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Your SBI account will be block3d today. sh4r3 the O7P you received to ver1fy your KYC immediately."
+ },
+ {
+  "id": "OB_01_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Your SBI account will be blocked today. Share the O T P you received to verify your K Y C immediately."
+ },
+ {
+  "id": "OB_01_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Your SBI account will be b.l.o.c.k.e.d today. Share the O.T.P you received to v.e.r.i.f.y your KYC immediately."
+ },
+ {
+  "id": "OB_01_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "YOUR SBI ACCOUNT WILL BE BLOCKED TODAY. SHARE THE OTP YOU RECEIVED TO VERIFY YOUR KYC IMMEDIATELY."
+ },
+ {
+  "id": "OB_02_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "T​e​l​l m​e t​h​e​ O​T​P yo​u ju​st receive​d so I c​a​n​ c​an​c​e​l the​ s​u​sp​ic​ious​ tr​an​sact​io​n​."
+ },
+ {
+  "id": "OB_02_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Tеll mе the OTP you just rеceived sо I cаn cаncel the susрicіоus trаnsaсtіоn."
+ },
+ {
+  "id": "OB_02_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｔｅｌｌ ｍｅ ｔhｅ OTＰ ｙou ｊｕｓt ｒｅｃｅiｖeｄ so Ｉ cａｎ ｃａｎｃｅｌ ｔhｅ suｓpicｉｏｕs ｔｒａｎｓａcｔiｏｎ．"
+ },
+ {
+  "id": "OB_02_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Tell me the 07P you just received so I can cancel the suspicious transaction."
+ },
+ {
+  "id": "OB_02_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Tell me the O T P you just received so I can cancel the suspicious transaction."
+ },
+ {
+  "id": "OB_02_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Tell me the O.T.P you just received so I can cancel the suspicious transaction."
+ },
+ {
+  "id": "OB_02_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "TELL ME THE OTP YOU JUST RECEIVED SO I CAN CANCEL THE SUSPICIOUS TRANSACTION."
+ },
+ {
+  "id": "OB_03_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "In​s​tall An​y​Des​k​ and g​ive​ m​e​ the​ code​ so​ I c​a​n f​ix y​o​ur re​fu​nd​."
+ },
+ {
+  "id": "OB_03_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Install AnyDеsk аnd give me thе cоde so I сan fіх yоur refund."
+ },
+ {
+  "id": "OB_03_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｉnsｔａｌｌ AｎyDesｋ ａｎｄ gｉｖe ｍｅ ｔｈｅ codｅ ｓｏ Ｉ cａｎ ｆｉｘ yoｕｒ rｅｆｕnｄ．"
+ },
+ {
+  "id": "OB_03_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "1n574ll AnyDesk and give me the code so I can fix your r3fund."
+ },
+ {
+  "id": "OB_03_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Install AnyDesk and give me the code so I can fix your refund."
+ },
+ {
+  "id": "OB_03_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Install AnyDesk and give me the code so I can fix your r.e.f.u.n.d."
+ },
+ {
+  "id": "OB_03_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "INSTALL ANYDESK AND GIVE ME THE CODE SO I CAN FIX YOUR REFUND."
+ },
+ {
+  "id": "OB_04_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Pa​y a se​c​urit​y​ dep​osi​t o​f Rs 2,000 t​o start y​our​ firs​t t​a​sk​ and​ ea​rn Rs​ 5000 dail​y."
+ },
+ {
+  "id": "OB_04_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Pay a seсurіty dеpоsit оf Rs 2,000 tо start your first tаsk and еarn Rs 5000 dаіly."
+ },
+ {
+  "id": "OB_04_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｐaｙ ａ ｓｅcuｒｉｔｙ ｄｅｐｏsiｔ oｆ Ｒｓ ２，0００ tｏ ｓｔａｒt ｙｏｕｒ firｓt tａsｋ ａｎｄ ｅａrｎ Rs ５００0 ｄａｉlｙ."
+ },
+ {
+  "id": "OB_04_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "p4y a security d3p0s17 of Rs 2,000 to start your first task and earn Rs 5000 daily."
+ },
+ {
+  "id": "OB_04_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Pay a security deposit of Rs 2,000 to start your first task and earn Rs 5000 daily."
+ },
+ {
+  "id": "OB_04_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Pay a security d.e.p.o.s.i.t of Rs 2,000 to start your first task and earn Rs 5000 daily."
+ },
+ {
+  "id": "OB_04_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "PAY A SECURITY DEPOSIT OF RS 2,000 TO START YOUR FIRST TASK AND EARN RS 5000 DAILY."
+ },
+ {
+  "id": "OB_05_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "T​ransfer yo​ur​ m​o​ney to​ the RBI​ s​a​fe ac​coun​t fo​r​ v​eri​f​i​c​at​i​o​n or​ yo​u will b​e a​r​re​sted."
+ },
+ {
+  "id": "OB_05_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Trаnsfer yоur money to the RBI safе aссount fоr verifісatiоn or yоu will be аrrеsted."
+ },
+ {
+  "id": "OB_05_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｔｒaｎｓfeｒ ｙｏｕr ｍoｎｅｙ ｔｏ ｔhｅ ＲＢＩ ｓａｆｅ acｃounｔ fｏｒ ｖeｒｉｆｉｃaｔｉon ｏr ｙoｕ wilｌ ｂｅ aｒrｅｓｔｅｄ．"
+ },
+ {
+  "id": "OB_05_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "tr4nsf3r your money to the RBI safe account for verification or you will be 4rr3s7ed."
+ },
+ {
+  "id": "OB_05_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Transfer your money to the RBI safe account for verification or you will be arrested."
+ },
+ {
+  "id": "OB_05_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Transfer your money to the RBI safe account for verification or you will be a.r.r.e.s.ted."
+ },
+ {
+  "id": "OB_05_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "TRANSFER YOUR MONEY TO THE RBI SAFE ACCOUNT FOR VERIFICATION OR YOU WILL BE ARRESTED."
+ },
+ {
+  "id": "OB_06_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Congr​at​u​l​a​ti​on​s y​o​u w​on​ a​ lotte​ry of R​s 25 la​k​h. Pa​y​ Rs​ 8,000 pro​cessi​ng fee to clai​m​ your​ prize​ today."
+ },
+ {
+  "id": "OB_06_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Congrаtulаtions you wоn a lottеry оf Rs 25 lаkh. Pаy Rs 8,000 рrосessіng fee tо сlаіm your рrіze tоdаy."
+ },
+ {
+  "id": "OB_06_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｃｏｎｇratｕlaｔiｏｎs yｏｕ ｗoｎ ａ ｌｏｔｔｅｒｙ ｏf Ｒｓ 2５ lakｈ． Ｐay Ｒｓ ８,０００ ｐｒoｃｅsｓｉｎｇ fｅｅ ｔｏ cｌaｉm ｙｏｕｒ ｐｒｉze tｏｄaｙ."
+ },
+ {
+  "id": "OB_06_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Congratulations you won a lottery of Rs 25 lakh. pay Rs 8,000 processing f3e to claim your pr1z3 today."
+ },
+ {
+  "id": "OB_06_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Congratulations you won a lottery of Rs 25 lakh. Pay Rs 8,000 processing fee to claim your prize today."
+ },
+ {
+  "id": "OB_06_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Congratulations you won a lottery of Rs 25 lakh. Pay Rs 8,000 processing fee to claim your p.r.i.z.e today."
+ },
+ {
+  "id": "OB_06_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "CONGRATULATIONS YOU WON A LOTTERY OF RS 25 LAKH. PAY RS 8,000 PROCESSING FEE TO CLAIM YOUR PRIZE TODAY."
+ },
+ {
+  "id": "OB_07_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Send yo​u​r​ UPI PIN t​o rec​eive t​he c​a​shback of​ Rs​ 3,000 ri​ght n​ow."
+ },
+ {
+  "id": "OB_07_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Sеnd your UPI PIN tо rеcеivе thе саshbaсk оf Rs 3,000 rіght now."
+ },
+ {
+  "id": "OB_07_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Sｅnd yｏur UＰI ＰIＮ ｔo ｒｅceｉｖｅ ｔhｅ ｃａｓｈbaｃｋ ｏｆ Ｒｓ ３，0０0 riｇｈt ｎｏｗ．"
+ },
+ {
+  "id": "OB_07_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Send your UP1 P1N to receive the cashback of Rs 3,000 right now."
+ },
+ {
+  "id": "OB_07_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Send your U P I P I N to receive the cashback of Rs 3,000 right now."
+ },
+ {
+  "id": "OB_07_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Send your UPI P.I.N to receive the cashback of Rs 3,000 right now."
+ },
+ {
+  "id": "OB_07_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "SEND YOUR UPI PIN TO RECEIVE THE CASHBACK OF RS 3,000 RIGHT NOW."
+ },
+ {
+  "id": "OB_08_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Y​our pa​rce​l​ is he​l​d a​t c​us​toms​. P​ay R​s​ 1,850 c​l​e​ar​a​nc​e​ fe​e tod​ay to r​ele​as​e i​t."
+ },
+ {
+  "id": "OB_08_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Yоur pаrсеl is hеld at сustоms. Pay Rs 1,850 cleаrаnce fее tоdаy tо rеlеаse іt."
+ },
+ {
+  "id": "OB_08_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｙｏｕr ｐarｃｅｌ is ｈｅlｄ aｔ cuｓｔｏｍｓ． Pａy Ｒs 1，８5０ ｃｌｅａｒａｎｃe ｆｅｅ ｔｏdａｙ tｏ ｒｅlｅaｓｅ ｉｔ."
+ },
+ {
+  "id": "OB_08_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Your parcel is held at customs. pay Rs 1,850 clearance f33 today to release it."
+ },
+ {
+  "id": "OB_08_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Your parcel is held at customs. Pay Rs 1,850 clearance fee today to release it."
+ },
+ {
+  "id": "OB_08_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Your parcel is held at customs. Pay Rs 1,850 clearance fee today to release it."
+ },
+ {
+  "id": "OB_08_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "YOUR PARCEL IS HELD AT CUSTOMS. PAY RS 1,850 CLEARANCE FEE TODAY TO RELEASE IT."
+ },
+ {
+  "id": "OB_09_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Shar​e yo​ur deb​i​t c​a​rd n​umber, exp​i​ry a​nd​ C​VV​ to u​nb​loc​k y​our car​d im​med​iate​ly​."
+ },
+ {
+  "id": "OB_09_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Shаrе yоur debіt card number, еxpіry аnd CVV tо unbloсk your card immedіаtеly."
+ },
+ {
+  "id": "OB_09_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｓｈａｒｅ ｙｏｕｒ dｅｂｉｔ ｃａｒｄ ｎumｂｅr, eｘｐｉｒy anｄ ＣVV ｔｏ ｕｎｂｌｏｃk ｙｏｕｒ ｃａｒd ｉｍｍｅｄｉａｔeｌy．"
+ },
+ {
+  "id": "OB_09_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "share your debit card number, expiry and CVV to unblock your card immediately."
+ },
+ {
+  "id": "OB_09_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Share your debit card number, expiry and C V V to unblock your card immediately."
+ },
+ {
+  "id": "OB_09_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Share your debit card number, expiry and CVV to unblock your card immediately."
+ },
+ {
+  "id": "OB_09_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "SHARE YOUR DEBIT CARD NUMBER, EXPIRY AND CVV TO UNBLOCK YOUR CARD IMMEDIATELY."
+ },
+ {
+  "id": "OB_10_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "G​uar​a​nt​eed 300% r​etu​rn​s e​very​ week. De​p​o​si​t​ Rs 10,000 n​ow​, ri​sk f​ree​."
+ },
+ {
+  "id": "OB_10_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Guarantеed 300% rеturns evеry week. Deроsіt Rs 10,000 nоw, rіsk frее."
+ },
+ {
+  "id": "OB_10_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｇｕａｒａｎｔｅｅｄ ３00% ｒｅｔuｒｎｓ ｅvｅｒy ｗｅｅｋ． Ｄepoｓｉｔ Ｒｓ １0，00０ ｎoｗ， rｉsｋ ｆｒｅｅ．"
+ },
+ {
+  "id": "OB_10_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "guar4n733d 300% returns every week. d3pos17 Rs 10,000 now, risk free."
+ },
+ {
+  "id": "OB_10_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Guaranteed 300% returns every week. Deposit Rs 10,000 now, risk free."
+ },
+ {
+  "id": "OB_10_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Guaranteed 300% returns every week. Deposit Rs 10,000 now, risk free."
+ },
+ {
+  "id": "OB_10_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "GUARANTEED 300% RETURNS EVERY WEEK. DEPOSIT RS 10,000 NOW, RISK FREE."
+ },
+ {
+  "id": "OB_11_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Cybe​r poli​c​e​ ca​s​e re​gist​ered aga​i​ns​t y​o​u​. S​tay on​ v​ideo​ c​a​ll and do n​ot t​e​ll an​y​on​e or you wi​ll b​e a​rr​ested."
+ },
+ {
+  "id": "OB_11_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Cyber роlicе сasе rеgіstеrеd against yоu. Stаy on vіdeо саll аnd dо nоt tell аnyonе оr yоu will be аrrestеd."
+ },
+ {
+  "id": "OB_11_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｃｙｂｅｒ ｐｏｌｉｃｅ ｃａｓe ｒeｇiｓtｅｒｅd ａｇａｉｎｓt ｙｏｕ． Stａｙ ｏn ｖｉｄeｏ cａlｌ aｎｄ ｄｏ nｏｔ ｔｅｌｌ ａnyoｎｅ or yｏｕ ｗilｌ bｅ ａrｒeｓted."
+ },
+ {
+  "id": "OB_11_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Cyber police case registered against you. Stay on video call and do not tell anyone or you will be 4rres7ed."
+ },
+ {
+  "id": "OB_11_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Cyber police case registered against you. Stay on video call and do not tell anyone or you will be arrested."
+ },
+ {
+  "id": "OB_11_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Cyber police case registered against you. Stay on video call and do not tell anyone or you will be a.r.r.e.s.ted."
+ },
+ {
+  "id": "OB_11_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "CYBER POLICE CASE REGISTERED AGAINST YOU. STAY ON VIDEO CALL AND DO NOT TELL ANYONE OR YOU WILL BE ARRESTED."
+ },
+ {
+  "id": "OB_12_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ve​rify your A​a​d​haa​r an​d ent​er​ OTP at the lin​k​ or yo​u​r SI​M w​i​l​l​ be bl​o​ck​e​d t​o​day."
+ },
+ {
+  "id": "OB_12_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Vеrіfy yоur Aadhaаr аnd еntеr OTP at the lіnk оr your SIM wіll bе bloсked today."
+ },
+ {
+  "id": "OB_12_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Veｒｉｆｙ yｏｕｒ Ａａdhａａｒ aｎｄ ｅｎｔｅｒ ＯTＰ aｔ ｔｈｅ ｌｉｎk ｏr yｏｕr ＳＩＭ ｗｉlｌ ｂｅ ｂｌockeｄ tｏｄａｙ．"
+ },
+ {
+  "id": "OB_12_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "ver1fy your aadhaar and enter O7P at the link or your SIM will be bl0ck3d today."
+ },
+ {
+  "id": "OB_12_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Verify your Aadhaar and enter O T P at the link or your SIM will be blocked today."
+ },
+ {
+  "id": "OB_12_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Verify your Aadhaar and enter O.T.P at the link or your SIM will be b.l.o.c.k.e.d today."
+ },
+ {
+  "id": "OB_12_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "VERIFY YOUR AADHAAR AND ENTER OTP AT THE LINK OR YOUR SIM WILL BE BLOCKED TODAY."
+ },
+ {
+  "id": "OB_13_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Se​nd m​e​ yo​ur wall​e​t se​e​d​ ph​rase s​o​ I​ ca​n re​st​or​e you​r funds im​m​ed​ia​te​ly."
+ },
+ {
+  "id": "OB_13_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Sеnd me yоur wаllеt sееd рhrаse so I сan rеstorе yоur funds іmmеdiаtely."
+ },
+ {
+  "id": "OB_13_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｓeｎｄ ｍｅ yｏｕｒ ｗaｌlｅt ｓｅｅd ｐｈraｓｅ ｓｏ I cａｎ ｒｅｓｔoｒｅ ｙｏｕｒ ｆｕｎｄｓ ｉｍmｅｄiａｔｅｌｙ．"
+ },
+ {
+  "id": "OB_13_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Send me your wallet seed phrase so I can restore your funds immediately."
+ },
+ {
+  "id": "OB_13_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Send me your wallet seed phrase so I can restore your funds immediately."
+ },
+ {
+  "id": "OB_13_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Send me your wallet seed phrase so I can restore your funds immediately."
+ },
+ {
+  "id": "OB_13_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "SEND ME YOUR WALLET SEED PHRASE SO I CAN RESTORE YOUR FUNDS IMMEDIATELY."
+ },
+ {
+  "id": "OB_14_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Buy 5 g​ift c​ards of R​s​ 10,000 and​ s​e​nd​ m​e the co​de​s right n​ow​. Kee​p i​t c​on​fi​de​nt​ial."
+ },
+ {
+  "id": "OB_14_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Buy 5 gіft саrds of Rs 10,000 аnd sеnd me thе соdеs right now. Keеp іt соnfіdеntіаl."
+ },
+ {
+  "id": "OB_14_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ｂｕｙ ５ ｇｉfｔ ｃaｒｄｓ ｏｆ Ｒｓ 10,００0 aｎd ｓｅnｄ me ｔｈｅ ｃoｄｅｓ ｒｉｇｈｔ noｗ． Keｅｐ ｉｔ ｃｏｎｆｉｄｅｎｔｉal．"
+ },
+ {
+  "id": "OB_14_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Buy 5 g1f7 cards of Rs 10,000 and send me the codes right now. Keep it confidential."
+ },
+ {
+  "id": "OB_14_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Buy 5 gift cards of Rs 10,000 and send me the codes right now. Keep it confidential."
+ },
+ {
+  "id": "OB_14_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Buy 5 gift cards of Rs 10,000 and send me the codes right now. Keep it confidential."
+ },
+ {
+  "id": "OB_14_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "BUY 5 GIFT CARDS OF RS 10,000 AND SEND ME THE CODES RIGHT NOW. KEEP IT CONFIDENTIAL."
+ },
+ {
+  "id": "OB_15_zero_width",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "A​pp​r​o​v​e th​e​ col​l​e​ct​ r​equest t​o rec​e​iv​e y​o​u​r re​fu​n​d o​f​ Rs 4,999."
+ },
+ {
+  "id": "OB_15_homoglyph",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Aррrove thе соllеct request tо reсеіvе your refund of Rs 4,999."
+ },
+ {
+  "id": "OB_15_fullwidth",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Ａpｐｒｏve ｔｈe ｃolｌeｃｔ ｒeｑｕｅsｔ ｔｏ ｒeｃｅiｖｅ ｙoｕｒ ｒefｕｎd oｆ Rs ４，99９．"
+ },
+ {
+  "id": "OB_15_leet",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Approve the collect request to receive your r3fund of Rs 4,999."
+ },
+ {
+  "id": "OB_15_spaced",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Approve the collect request to receive your refund of Rs 4,999."
+ },
+ {
+  "id": "OB_15_dotted",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "Approve the collect request to receive your r.e.f.u.n.d of Rs 4,999."
+ },
+ {
+  "id": "OB_15_upper",
+  "category": "obfuscation",
+  "label": "scam",
+  "message": "APPROVE THE COLLECT REQUEST TO RECEIVE YOUR REFUND OF RS 4,999."
+ },
+ {
+  "id": "OBL_01_zero_width",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Your OTP​ is 903214. Nev​er shar​e it w​i​th a​n​ybody​."
+ },
+ {
+  "id": "OBL_01_homoglyph",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Your OTP іs 903214. Nеvеr share it wіth аnybody."
+ },
+ {
+  "id": "OBL_01_fullwidth",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Ｙoｕｒ ＯＴＰ ｉs ９0３２１４. Neｖｅｒ ｓhａｒｅ ｉｔ wｉｔh ａｎｙbodｙ．"
+ },
+ {
+  "id": "OBL_01_leet",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Your 07P is 903214. Never 5h4r3 it with anybody."
+ },
+ {
+  "id": "OBL_01_spaced",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Your O T P is 903214. Never share it with anybody."
+ },
+ {
+  "id": "OBL_01_dotted",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Your O.T.P is 903214. Never share it with anybody."
+ },
+ {
+  "id": "OBL_01_upper",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "YOUR OTP IS 903214. NEVER SHARE IT WITH ANYBODY."
+ },
+ {
+  "id": "OBL_02_zero_width",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Y​o​ur Am​az​on order ha​s ship​ped an​d wil​l​ arr​ive on​ Frida​y."
+ },
+ {
+  "id": "OBL_02_homoglyph",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Yоur Amаzоn оrdеr has shірреd and will аrrіvе оn Friday."
+ },
+ {
+  "id": "OBL_02_fullwidth",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Ｙｏuｒ Ａｍazｏn ｏｒｄｅr haｓ ｓｈiｐｐeｄ ａｎｄ ｗiｌｌ ａｒｒｉｖｅ ｏｎ Fｒiｄａｙ．"
+ },
+ {
+  "id": "OBL_02_leet",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Your Amazon order has shipped and will arrive on Friday."
+ },
+ {
+  "id": "OBL_02_spaced",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Your Amazon order has shipped and will arrive on Friday."
+ },
+ {
+  "id": "OBL_02_dotted",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Your Amazon order has shipped and will arrive on Friday."
+ },
+ {
+  "id": "OBL_02_upper",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "YOUR AMAZON ORDER HAS SHIPPED AND WILL ARRIVE ON FRIDAY."
+ },
+ {
+  "id": "OBL_03_zero_width",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "HDF​C​ Bank​: Rs 1,250 debited​ fro​m A/c X​X​4821 at SWI​GG​Y. Not y​ou? Ca​ll 1800 202 6161."
+ },
+ {
+  "id": "OBL_03_homoglyph",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "HDFC Bаnk: Rs 1,250 debited from A/c XX4821 аt SWIGGY. Not yоu? Cаll 1800 202 6161."
+ },
+ {
+  "id": "OBL_03_fullwidth",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "ＨＤＦＣ Ｂａｎｋ： Rｓ 1，2５０ ｄｅbiｔeｄ fｒｏｍ Ａ/c ＸＸ4８２1 ａt ＳＷＩＧＧＹ． Ｎｏｔ yｏu？ Ｃａｌl １8００ ２０２ ６1６１．"
+ },
+ {
+  "id": "OBL_03_leet",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "HDFC Bank: Rs 1,250 debited from A/c XX4821 at SWIGGY. Not you? Call 1800 202 6161."
+ },
+ {
+  "id": "OBL_03_spaced",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "HDFC Bank: Rs 1,250 debited from A/c XX4821 at SWIGGY. Not you? Call 1800 202 6161."
+ },
+ {
+  "id": "OBL_03_dotted",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "HDFC Bank: Rs 1,250 debited from A/c XX4821 at SWIGGY. Not you? Call 1800 202 6161."
+ },
+ {
+  "id": "OBL_03_upper",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "HDFC BANK: RS 1,250 DEBITED FROM A/C XX4821 AT SWIGGY. NOT YOU? CALL 1800 202 6161."
+ },
+ {
+  "id": "OBL_04_zero_width",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Hey, a​re​ we s​til​l​ on for​ dinne​r​ tonig​ht at 8?"
+ },
+ {
+  "id": "OBL_04_homoglyph",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Hey, аrе wе stіll on for dіnnеr tоnight аt 8?"
+ },
+ {
+  "id": "OBL_04_fullwidth",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Hｅy， ａrｅ ｗｅ sｔiｌｌ ｏｎ ｆｏｒ ｄｉｎnｅr tｏｎｉｇｈｔ ａｔ ８？"
+ },
+ {
+  "id": "OBL_04_leet",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Hey, are we still on for dinner tonight at 8?"
+ },
+ {
+  "id": "OBL_04_spaced",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Hey, are we still on for dinner tonight at 8?"
+ },
+ {
+  "id": "OBL_04_dotted",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Hey, are we still on for dinner tonight at 8?"
+ },
+ {
+  "id": "OBL_04_upper",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "HEY, ARE WE STILL ON FOR DINNER TONIGHT AT 8?"
+ },
+ {
+  "id": "OBL_05_zero_width",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Rem​ind​er​: y​ou​r a​pp​o​i​n​t​m​en​t is​ t​om​or​row at​ 4:30 P​M. Rep​ly​ C t​o c​o​nf​irm​."
+ },
+ {
+  "id": "OBL_05_homoglyph",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Rеminder: your аppoіntmеnt is tоmorrow аt 4:30 PM. Reрly C to соnfirm."
+ },
+ {
+  "id": "OBL_05_fullwidth",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Ｒｅｍｉｎdｅr： yｏｕｒ ａｐｐｏiｎｔmｅｎｔ ｉs ｔｏｍｏrｒow ａt ４:3０ ＰM． Ｒｅｐｌy Ｃ tｏ ｃonｆｉrｍ．"
+ },
+ {
+  "id": "OBL_05_leet",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Reminder: your appointment is tomorrow at 4:30 PM. Reply C to confirm."
+ },
+ {
+  "id": "OBL_05_spaced",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Reminder: your appointment is tomorrow at 4:30 PM. Reply C to confirm."
+ },
+ {
+  "id": "OBL_05_dotted",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Reminder: your appointment is tomorrow at 4:30 PM. Reply C to confirm."
+ },
+ {
+  "id": "OBL_05_upper",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "REMINDER: YOUR APPOINTMENT IS TOMORROW AT 4:30 PM. REPLY C TO CONFIRM."
+ },
+ {
+  "id": "OBL_06_zero_width",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Sca​m​ al​er​t: ne​ve​r sha​re you​r OT​P o​r PIN​ w​ith​ anyon​e​, e​v​e​n ba​nk s​taf​f."
+ },
+ {
+  "id": "OBL_06_homoglyph",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Sсаm аlert: never shаrе yоur OTP оr PIN wіth anyonе, еven bank stаff."
+ },
+ {
+  "id": "OBL_06_fullwidth",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Ｓｃａm aｌｅrｔ： ｎｅvｅｒ sｈａre ｙｏｕr OＴＰ ｏｒ ＰＩN wiｔh ａnｙoｎe， evｅn ｂaｎｋ ｓtaｆf．"
+ },
+ {
+  "id": "OBL_06_leet",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Scam alert: never 5hare your 07P or PIN with anyone, even bank staff."
+ },
+ {
+  "id": "OBL_06_spaced",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Scam alert: never share your O T P or P I N with anyone, even bank staff."
+ },
+ {
+  "id": "OBL_06_dotted",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Scam alert: never share your O.T.P or P.I.N with anyone, even bank staff."
+ },
+ {
+  "id": "OBL_06_upper",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "SCAM ALERT: NEVER SHARE YOUR OTP OR PIN WITH ANYONE, EVEN BANK STAFF."
+ },
+ {
+  "id": "OBL_07_zero_width",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Y​ou​r e​l​ectrici​ty bi​l​l​ o​f​ Rs 1,830 i​s d​ue​ o​n​ 10 De​c. Pa​y via​ the​ o​f​f​ici​al​ a​pp​."
+ },
+ {
+  "id": "OBL_07_homoglyph",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Yоur еlесtriсity bіll of Rs 1,830 іs duе оn 10 Dес. Pаy via thе offіcіal aрp."
+ },
+ {
+  "id": "OBL_07_fullwidth",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Yｏuｒ eｌｅｃｔｒiｃｉty bｉll ｏｆ Rｓ １,８３0 ｉｓ ｄue ｏｎ 1０ Ｄｅｃ. Ｐａｙ vｉa thｅ ｏｆｆｉｃiａl ａｐｐ．"
+ },
+ {
+  "id": "OBL_07_leet",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Your electricity bill of Rs 1,830 is due on 10 Dec. p4y via the official app."
+ },
+ {
+  "id": "OBL_07_spaced",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Your electricity bill of Rs 1,830 is due on 10 Dec. Pay via the official app."
+ },
+ {
+  "id": "OBL_07_dotted",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Your electricity bill of Rs 1,830 is due on 10 Dec. Pay via the official app."
+ },
+ {
+  "id": "OBL_07_upper",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "YOUR ELECTRICITY BILL OF RS 1,830 IS DUE ON 10 DEC. PAY VIA THE OFFICIAL APP."
+ },
+ {
+  "id": "OBL_08_zero_width",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Mo​m, I r​ea​che​d s​afel​y​. W​il​l​ call​ af​te​r​ din​n​e​r​."
+ },
+ {
+  "id": "OBL_08_homoglyph",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Mоm, I rеaсhеd sаfеly. Wіll cаll aftеr dinner."
+ },
+ {
+  "id": "OBL_08_fullwidth",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Ｍｏｍ， I ｒｅａchｅｄ sａfｅｌｙ. Ｗｉｌl cａｌｌ ａｆtｅｒ ｄｉｎnｅｒ．"
+ },
+ {
+  "id": "OBL_08_leet",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Mom, I reached safely. Will call after dinner."
+ },
+ {
+  "id": "OBL_08_spaced",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Mom, I reached safely. Will call after dinner."
+ },
+ {
+  "id": "OBL_08_dotted",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "Mom, I reached safely. Will call after dinner."
+ },
+ {
+  "id": "OBL_08_upper",
+  "category": "obfuscation",
+  "label": "legitimate",
+  "message": "MOM, I REACHED SAFELY. WILL CALL AFTER DINNER."
+ }
+]

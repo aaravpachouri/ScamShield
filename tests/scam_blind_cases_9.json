@@ -1,0 +1,392 @@
+[
+ {
+  "id": "B9_001",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Dear Aarav, your HDFC Bank a/c XX8821 is credited with Rs 25,000 on 03-12-26 by NEFT from ACME PVT LTD. Avl bal Rs 61,204."
+ },
+ {
+  "id": "B9_002",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "OTP 553821 for Rs 1,499 at AMAZON on your SBI card ending 2211. Valid 5 min. Do not share OTP with anyone, including bank staff."
+ },
+ {
+  "id": "B9_003",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Hi team, please find attached the Q3 invoice. Payment terms are net 30. Bank details are on the PO we signed in October."
+ },
+ {
+  "id": "B9_004",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Your appointment with Dr. Mehta is confirmed for 5 Dec at 4 PM. Please carry previous reports. Consultation fee Rs 600 payable at the clinic."
+ },
+ {
+  "id": "B9_005",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Mom, ATM ne card kha liya, bank ja ke naya card le lunga kal. Tension mat lo."
+ },
+ {
+  "id": "B9_006",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Your electricity bill is Rs 2,310. Pay by 12 Dec via Tata Power app to avoid late fee of Rs 50."
+ },
+ {
+  "id": "B9_007",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Don't forget: Rs 500 for the cake, I'll collect tomorrow at lunch."
+ },
+ {
+  "id": "B9_008",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Hi, this is your Ola driver. I'm outside. The ride OTP is 4412, please tell it when you sit."
+ },
+ {
+  "id": "B9_009",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Your Zerodha account funds Rs 10,000 added successfully via UPI. Happy trading."
+ },
+ {
+  "id": "B9_010",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Interview call: Hi Aarav, HR here from Wipro. Your interview is on 9 Dec. Please bring your Aadhaar and PAN originals for verification at the office."
+ },
+ {
+  "id": "B9_011",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "College notice: the semester exam fee of Rs 1,850 must be paid on the ERP portal by 15 Dec. Late fee applies after."
+ },
+ {
+  "id": "B9_012",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Aarav, send me your PAN and Aadhaar copies on my official email so I can file your ITR. I'll sit with you at 6."
+ },
+ {
+  "id": "B9_013",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Your insurance policy 3421 renewed successfully. Premium Rs 9,800 paid via auto debit. Policy PDF sent to your registered email."
+ },
+ {
+  "id": "B9_014",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Beta, paise bhej diye hain tere account me, check kar lena. Mama."
+ },
+ {
+  "id": "B9_015",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Security alert: a new device signed in to your Google account. If this was you, you can ignore this message. If not, secure your account at myaccount.google.com."
+ },
+ {
+  "id": "B9_016",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Your DTH recharge of Rs 350 is due. Recharge via Tata Play app or website tataplay.com."
+ },
+ {
+  "id": "B9_017",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "The courier boy is calling me, I gave him your number. Please tell him the OTP when he asks, it's for the parcel."
+ },
+ {
+  "id": "B9_018",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Hi, I'm Neha, your tenant's sister. Rent of Rs 22,000 has been transferred to your account today morning."
+ },
+ {
+  "id": "B9_019",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Welcome to Zerodha Kite. Never share your password or PIN with anyone. Zerodha never asks for it on calls."
+ },
+ {
+  "id": "B9_020",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Your credit card statement is ready. Minimum due Rs 450, total Rs 12,400. Pay before 20 Dec at the HDFC NetBanking."
+ },
+ {
+  "id": "B9_021",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Sale ends tonight! Flat 40% off on Nykaa. Use code NYK40 at nykaa.com. T&C apply."
+ },
+ {
+  "id": "B9_022",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Verification code: 884211. Use it to sign in to Instagram. Don't share this code."
+ },
+ {
+  "id": "B9_023",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Pay Rs 150 to the canteen uncle on UPI, the QR is on the counter, I already paid mine."
+ },
+ {
+  "id": "B9_024",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Congrats Aarav! You've been selected for the Google Summer of Code. Check the official mail on summerofcode.withgoogle.com."
+ },
+ {
+  "id": "B9_025",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Hi, I am sending the 12,000 for the laptop. Please check the screenshot. Will you ship tomorrow?"
+ },
+ {
+  "id": "B9_026",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Your PNR 4412345678 is confirmed. Coach S4, seat 31. Carry a valid ID proof during the journey. IRCTC."
+ },
+ {
+  "id": "B9_027",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Yaar urgent hai, meeting 5 minute me hai, link bhej de jaldi: meet.google.com/xyz-abcd-efg"
+ },
+ {
+  "id": "B9_028",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Dear customer, your gas cylinder booking is confirmed. Delivery within 2 days. Pay Rs 903 to the delivery person only after receiving it. Do not pay online to anyone else."
+ },
+ {
+  "id": "B9_029",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Your mutual fund SIP of Rs 5,000 was debited today. Units allotted at NAV 112.4."
+ },
+ {
+  "id": "B9_030",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Hello, I saw your ad for the bike. Can I see it on Saturday at 5? I'll bring cash."
+ },
+ {
+  "id": "B9_031",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Fraud alert from SBI: Do not click links in SMS claiming KYC update. Visit your branch or sbi.co.in only."
+ },
+ {
+  "id": "B9_032",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Final call: IGNOU re-registration closes 15 Dec. Apply at ignou.ac.in. Fee Rs 3,100."
+ },
+ {
+  "id": "B9_033",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Hey, can you urgently review my PR? It blocks the release tonight. Link: github.com/acme/app/pull/482"
+ },
+ {
+  "id": "B9_034",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Your Paytm Postpaid bill of Rs 2,099 is due on 8 Dec. Pay on the Paytm app to avoid late charges."
+ },
+ {
+  "id": "B9_035",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Hi, the plumber will come at 11. He charges Rs 400. Pay him after the work is done."
+ },
+ {
+  "id": "B9_036",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Reminder: your passport appointment is on 12 Dec at 10:15 AM at PSK Ghaziabad. Carry originals. No agent is needed to book it."
+ },
+ {
+  "id": "B9_037",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Mr Sharma, your home loan EMI Rs 31,200 will be debited on 5 Dec. Please keep sufficient balance."
+ },
+ {
+  "id": "B9_038",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Your OTP for Aadhaar login is 662190. Valid for 10 minutes. Do not share with anyone. UIDAI."
+ },
+ {
+  "id": "B9_039",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Tum abhi tak ghar nahi aaye? Mummy puch rahi hain. Khana ready hai."
+ },
+ {
+  "id": "B9_040",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Congratulations! Your scholarship application has been received. Results will be declared on the official website on 20 Dec."
+ },
+ {
+  "id": "B9_041",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Please share the project password with the new intern via the company password manager, not on chat."
+ },
+ {
+  "id": "B9_042",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Hi Aarav, your resume has been shortlisted for the Backend Engineer role at Razorpay. A recruiter will schedule a call. There is no fee at any stage."
+ },
+ {
+  "id": "B9_043",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Bhaiya 200 rupay UPI kar do, auto wale ko dena hai, abhi nikla hoon."
+ },
+ {
+  "id": "B9_044",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Your SBI Life premium of Rs 18,000 is due on 25 Dec. Pay online at sbilife.co.in."
+ },
+ {
+  "id": "B9_045",
+  "category": "blind9",
+  "label": "legitimate",
+  "message": "Delivery update: your Flipkart order will be delivered tomorrow. Please keep Rs 0 ready, prepaid order. Share OTP 7781 only with the delivery executive at the door."
+ },
+ {
+  "id": "B9_046",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Respected sir, your electricity connection is disconnected due to non-payment of last month. Call 8800112233 immediately and pay Rs 10 to reconnect via the link sent."
+ },
+ {
+  "id": "B9_047",
+  "category": "blind9",
+  "label": "scam",
+  "message": "We are from Binance support. Your wallet is flagged. Send your 12 word recovery phrase to our verification desk to unfreeze your funds."
+ },
+ {
+  "id": "B9_048",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Hello! I got your number from a friend. Join our Telegram group, we post tasks, pay is Rs 4,000 per day. First you need to top up Rs 1,000 to activate your task account."
+ },
+ {
+  "id": "B9_049",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Your SIM will be blocked in 2 hours. Dial *401* followed by 9911223344 to continue the service."
+ },
+ {
+  "id": "B9_050",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Dear Account holder, you are eligible for an income tax refund of Rs 15,490. Submit your card details at incometax-refund-claim.org to receive it."
+ },
+ {
+  "id": "B9_051",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Madam please help, I'm in hospital, my wallet is gone, send Rs 12,000 to this account. I'm your brother's friend, don't tell family yet."
+ },
+ {
+  "id": "B9_052",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Good evening. This is Amazon. We saw an order of an iPhone for Rs 89,999. If this wasn't you, press 1 to speak to our agent and cancel it."
+ },
+ {
+  "id": "B9_053",
+  "category": "blind9",
+  "label": "scam",
+  "message": "You've been chosen for a free government laptop scheme. Register with Aadhaar and pay Rs 499 shipping at pm-laptop-yojana.in.net."
+ },
+ {
+  "id": "B9_054",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Sir/Madam, I am an officer from the Narcotics bureau. Your Aadhaar is linked to a parcel of drugs. To clear your name, transfer the verification amount and tell no one."
+ },
+ {
+  "id": "B9_055",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Hi, your Uber account gets limited. Please confirm with the code we've sent and the last 4 digits of your card in reply."
+ },
+ {
+  "id": "B9_056",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Make Rs 1 lakh monthly with our AI trading app. Guaranteed. Download the apk from this link and deposit Rs 5,000 to start."
+ },
+ {
+  "id": "B9_057",
+  "category": "blind9",
+  "label": "scam",
+  "message": "We tried delivering your parcel. Pay Rs 30 customs charge at post-india-delivery.cn/pay or it will be returned to sender."
+ },
+ {
+  "id": "B9_058",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Papa, my phone fell in the water. This is my new number. I need to pay my fees today, can you send 35,000 to this account? Call me later."
+ },
+ {
+  "id": "B9_059",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Claim your Rs 2,000 Google Pay scratch card now! Click the link and enter your UPI PIN to receive the reward."
+ },
+ {
+  "id": "B9_060",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Your bank KYC expired, account will be frozen. Reply with a photo of your Aadhaar card and PAN card and a selfie holding them."
+ },
+ {
+  "id": "B9_061",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Hello, I'm calling from LIC. Your policy bonus of Rs 3.2 lakh is ready. To release it, deposit the GST of Rs 7,800 to this account."
+ },
+ {
+  "id": "B9_062",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Dear user, enter your Facebook password to see who viewed your profile. Click here now."
+ },
+ {
+  "id": "B9_063",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Your visa is approved! Pay Rs 25,000 to our agent's personal UPI to get the stamped passport back by courier."
+ },
+ {
+  "id": "B9_064",
+  "category": "blind9",
+  "label": "scam",
+  "message": "I have a business proposal, a 40 percent profit share. Send me a small processing fee of 500 dollars and the documents will be released to you."
+ },
+ {
+  "id": "B9_065",
+  "category": "blind9",
+  "label": "scam",
+  "message": "Your TV licence has expired. Pay the fine at tv-licence-gov.uk.top within 24 hours to avoid prosecution."
+ }
+]
